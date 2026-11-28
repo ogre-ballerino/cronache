@@ -5,3 +5,5 @@ estratto: Il padre della psicoanalisi, mentore di HP Lawrence. Gli appare nelle 
 ---
 
 [[HP Lawrence]] lo incontra ogni settimana, e si sente sempre più lontano dalle sue posizioni (capitolo [[La casa di Hans Traeumer]]). Nelle [[Terre del Sogno]] gli appare con una spiegazione per la sua rabbia verso i vecchi, "perché tuo nonno ti metteva in punizione", prima che il suo volto diventi quello di HP (capitolo [[La cattedrale di muschio]]).
+
+Davanti al caso di [[Chung]] propone la lobotomia; Lawrence la rifiuta.

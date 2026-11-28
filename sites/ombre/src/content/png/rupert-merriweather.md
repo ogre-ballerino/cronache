@@ -10,3 +10,5 @@ Da giovane, con [[Marion Allen]] e altri compagni di scuola, tenne sedute spirit
 Anziano e malato, nel capitolo [[La scatola di Rupert]] convoca il gruppo al [[St. Mary's Teaching Hospital]] e consegna lettera, atto di proprietà, chiave, sarcofago e diario: è l'ultimo rimasto, e alla sua morte la cosa si libererà.
 
 Decenni prima doveva lasciare [[Arkham]] con [[Agatha Fletcher|Agatha]], ma la lasciò ad aspettarlo sul pontile. Nei suoi tarocchi è la carta del Diavolo; nello Specchio di Luce Pura, Agatha porta fiori sulla sua tomba.
+
+Suo figlio [[Bertrand Merriweather|Bertrand]] finanzia [[The Law Initiative]], il gruppo di ricerca di [[HP Lawrence]].

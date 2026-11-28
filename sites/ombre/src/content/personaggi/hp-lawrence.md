@@ -2,17 +2,23 @@
 titolo: HP Lawrence
 professione: Psicoanalista
 stato: vivo
-estratto: Psicoanalista allievo di Freud, veterano della Somme e terapeuta dei compagni. Le sue teorie sull'invisibile lo rendono lo zimbello di Boston; teme la vecchiaia più di ogni altra cosa.
+estratto: Psicoanalista allievo di Freud, veterano della Somme, dove lavorava nelle comunicazioni radio, e terapeuta dei compagni. Le sue teorie sull'invisibile lo rendono lo zimbello di Boston; teme la vecchiaia più di ogni altra cosa.
 immagine: /images/personaggi/hp-lawrence.webp
 ---
 
-Il dottor Lawrence, per gli amici Dr Law, ha combattuto sulla Somme, dove ha perso l'amico Antoine. Ogni settimana si confronta con il suo mentore, [[Sigmund Freud|Sigmund]], ma è sempre più lontano dall'ortodossia psicoanalitica.
+Il dottor Lawrence, per gli amici Dr Law, è stato sulla Somme, dove ha perso l'amico Antoine. Non era un soldato semplice: lavorava nelle comunicazioni radio, e non è mai stato in prima linea. Ogni settimana si confronta con il suo mentore, [[Sigmund Freud|Sigmund]], ma è sempre più lontano dall'ortodossia psicoanalitica.
 
-Dopo la fattoria tiene un diario e riceve uno a uno i compagni: [[Rita Peacock]], [[Agatha Fletcher]], [[Madame Jade]] (capitolo [[La casa di Hans Traeumer]]). Il 15 aprile 1920 presenta alla [[Boston Psychoanalytic Society]] *Unseen Currents: Psychoanalysis and the Invisible World*, ed è deriso. A fine serata uno sconosciuto con gli occhiali da sole gli lascia il biglietto di [[Hans Traeumer|Hans]]. Più tardi, alla stessa società, scopre i contatti tra Hans e [[Chung]].
+Il trauma della guerra gli ha aperto uno spiraglio verso l'ignoto. Ad [[Arkham]] il caso di [[Chung]], di cui sa solo che è scomparsa e di cui ha il [[Il diario di Chung|diario]] fin dall'inizio, con le pagine che si disfano in incubi e frasi senza senso, lo incuriosisce sugli aspetti della follia; quando Freud propone la lobotomia, Lawrence la rifiuta. La svolta è la [[Fattoria fuori Arkham|fattoria]] di [[Rupert Merriweather]]: lì vede un cadavere tornare in vita e fa la sua prima esperienza di quello che chiama un universo parallelo, e decide di approfondire.
+
+Annota tutto sul suo taccuino personale, da bravo psicologo. Dopo la fattoria riceve uno a uno i compagni, per rafforzare la sua tesi: [[Rita Peacock]] l'8 marzo 1920, [[Agatha Fletcher]] il 13 marzo, [[Madame Jade]] a metà aprile (capitolo [[La casa di Hans Traeumer]]). Dall'incontro con Jade nasce l'ultimo capitolo, *Unseen Currents: Psychoanalysis and the Invisible World*, che dà il nome a tutta la ricerca, un testo di poche pagine. Il 15 aprile 1920 lo presenta alla [[Boston Psychoanalytic Society]], ed è deriso. A fine serata uno sconosciuto con gli occhiali da sole gli lascia il biglietto di [[Hans Traeumer|Hans]]. Più tardi, alla stessa società, scopre i contatti tra Hans e [[Chung]].
+
+La tesi di *Unseen Currents* è che alcuni fenomeni che la psichiatria chiama follia non sono solo malattia: possono essere la percezione di qualcosa di reale, un mondo invisibile che corre accanto al nostro. Le "correnti invisibili" sono emozioni e forze esterne capaci di alterare la percezione del vissuto. La cura non sopprime la visione: la ascolta, la documenta e distingue ciò che è proiezione da ciò che viene da fuori. Per questo il diario del paziente è centrale.
+
+Dopo la derisione alla Society fonda [[The Law Initiative]], un piccolo gruppo di studio che porta avanti la stessa tesi in privato; tra i membri, [[Bertrand Merriweather]] e [[Mabel Thorne]].
 
 Nello Specchio di Luce Pura vede Chung e Jade insieme. Nel sogno del capitolo [[Lo specchio d'opale]] la trincea torna a prendersi l'università, e sotto i suoi piedi c'è la faccia di Antoine. Da allora il suo terrore è invecchiare.
 
-Apre la sua porta nelle [[Terre del Sogno]], cerca di dominare la rabbia verso i vecchi davanti a un'apparizione di Freud, affida il suo diario a Jade e sopravvive ai morsi di [[Qal'Lith]].
+Apre la sua porta nelle [[Terre del Sogno]], cerca di dominare la rabbia verso i vecchi davanti a un'apparizione di Freud, affida il suo diario a Jade e sopravvive ai morsi di [[Qal'Lith]]. Quando Jade lo accusa di pazzia, scrive sul retro del diario un messaggio: va recapitato a [[Bertrand Merriweather|Bertrand]] e a [[Mabel Thorne|Mabel]].
 
 Nel sogno porta con sé una fotografia della guerra: lui, sorridente, tra i commilitoni davanti alle tende. Nel capitolo [[La cattedrale di muschio]] la depone nell'urna sull'altare, e nella foto compare l'acqua.
 
