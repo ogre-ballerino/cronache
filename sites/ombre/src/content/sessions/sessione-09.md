@@ -3,10 +3,10 @@ titolo: Il volto nello specchio
 numero: 9
 stagione: 2
 data: 2026-11-28
-estratto: Il sabato dopo la Weiße Maus. Belzoni si unisce al gruppo con un biglietto anonimo, Valdémar apre a HP una visione che lo fa marcire allo specchio, e Kurt Weber dà un nome alla dea di Anita Berber, Arakti, e reclama Salem.
+estratto: Il sabato dopo la Weiße Maus. Belzoni si unisce al gruppo con un biglietto anonimo, Valdémar apre a HP una visione che lo fa marcire allo specchio, e Kurt Weber dà un nome alla dea di Anita Berber, Har-akhti, e reclama Salem.
 luoghiVisitati: [Hotel Savoy, Diakonie di Kreuzberg, Studio di Valdémar, Antiquitäten und Kuriositäten]
 anteprima: /images/sessioni/sessione-09.png
-tag: [arakti, fraternitas saturni]
+tag: [har-akhti, fraternitas saturni]
 promemoria:
   lettera: |
     Ieri sera, in un negozio che c'è solo quando vuole, due persone hanno discusso di chi fosse il mio padrone. Una aveva un bastone, l'altra diciassette anni e occhi molto più vecchi.
@@ -19,7 +19,7 @@ promemoria:
 
     Nel pomeriggio l'ipnotizzatore Valdémar tiene per mano HP e Agatha, e HP si vede marcire davanti a uno specchio, finché nel vetro non compare un volto di donna bellissimo, che gli dice di vederlo. A cena Hans sente nominare l'oasi di Siwa e fugge dal ristorante.
 
-    A notte fonda, da Kurt Weber, la dea ha un nome: Arakti. E Kurt, accarezzando Salem, dice che il gatto è anche un po' suo.
+    A notte fonda, da Kurt Weber, la dea ha un nome: Har-akhti. E Kurt, accarezzando Salem, dice che il gatto è anche un po' suo.
 ---
 
 ## Il giorno dopo
@@ -124,15 +124,15 @@ Agatha minaccia di rompere lo specchio, ma a Kurt lo specchio non serve. HP prop
 
 Kurt non vuole minacciarla, ma non tollera di essere trattato così nel suo negozio, e il tempo dei giochi è finito. Se la signora si crede in grado di affrontare certe conoscenze, guardi. Le mostra una sfera di cristallo piena di fumo nero: Agatha vi vede tentacoli, ombre indefinite, città, creature e forme che vanno oltre le tre dimensioni. Regge. Kurt ne è sorpreso: forse li ha sottovalutati. Le restituirà il gatto, ma sappia che ormai Salem è anche un po' suo, e che in un modo o nell'altro lui avrà sempre un contatto con Salem, e con loro.
 
-## Arakti
+## Har-akhti
 
 Poi indica una statua: un corpo di leone e un volto di donna. Hanno già sentito il nome di Astarte, dice, o di Lilith, come la chiamavano altri. Il caos ha mille volti, e quello è il suo volto femminile. Ogni cultura che l'ha incontrata le ha dato un nome, e l'ha descritta con il vocabolario che aveva: non sinonimi, ma testimonianze diverse dello stesso incontro, in secoli e continenti diversi. Astarte, la regina del cielo dei Fenici e dei Cananei, dea dell'amore e della guerra nello stesso respiro, la colomba e la leonessa, i cui riti erano seduzione organizzata. Lilith, la prima donna, che rifiutò di stare sotto e pronunciò il nome ineffabile per andarsene: il piacere dato di notte e la morte presa in cambio, il desiderio come porta e il marciume come casa.
 
-Ma il nome più antico, quello con cui si chiama lei stessa, è [[Arakti]]: la signora dei riti della magia sessuale, la più seducente dei quattro culti, che prende gli occhi di chi la guarda troppo a lungo e fa marcire la carne di chi la tocca. HP capisce: alla Weiße Maus l'ha toccata. Alla faccia, pensano, dell'avvertimento della [[La lettera di Kurt Weber|lettera]]: chi va a guardare deve sapere dove non mettere le mani. L'indomani, con Anita, nessuno dovrà toccare nessuno.
+Ma il nome più antico, quello con cui si chiama lei stessa, è [[Har-akhti]]: la signora dei riti della magia sessuale, la più seducente dei quattro culti, che prende gli occhi di chi la guarda troppo a lungo e fa marcire la carne di chi la tocca. HP capisce: alla Weiße Maus l'ha toccata. Alla faccia, pensano, dell'avvertimento della [[La lettera di Kurt Weber|lettera]]: chi va a guardare deve sapere dove non mettere le mani. L'indomani, con Anita, nessuno dovrà toccare nessuno.
 
 > la seduzione che non si sottomette
 
-Kurt sospettava che la danza fosse un rituale in onore di Astarte, ma non pensava che fosse già così potente. Ha visto gli effetti su di loro e su altre persone a Berlino, e crede che il terzo manufatto sia più vicino di quanto pensino. Ma Arakti è circondata da un culto: non è più una singola entità, e non tutti cercano di riportare l'equilibrio. Ci sono molti giocatori su questa scacchiera. Agatha si ricorda che Kurt appartiene ai [[Barbagianni]], un ordine che combatte i culti, e quella neutralità ostinata la innervosisce.
+Kurt sospettava che la danza fosse un rituale in onore di Astarte, ma non pensava che fosse già così potente. Ha visto gli effetti su di loro e su altre persone a Berlino, e crede che il terzo manufatto sia più vicino di quanto pensino. Ma Har-akhti è circondata da un culto: non è più una singola entità, e non tutti cercano di riportare l'equilibrio. Ci sono molti giocatori su questa scacchiera. Agatha si ricorda che Kurt appartiene ai [[Barbagianni]], un ordine che combatte i culti, e quella neutralità ostinata la innervosisce.
 
 ## Le domande di Kurt
 

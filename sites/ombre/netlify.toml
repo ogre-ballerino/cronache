@@ -18,6 +18,11 @@
   to = "/png/kurt-weber/"
   status = 301
 
+[[redirects]]
+  from = "/png/arakti"
+  to = "/png/har-akhti/"
+  status = 301
+
 # Cronologia was merged into Capitoli.
 [[redirects]]
   from = "/cronologia"

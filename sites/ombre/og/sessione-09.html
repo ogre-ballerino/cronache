@@ -27,6 +27,7 @@
           <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="worn" /></feMerge>
         </filter>
         <clipPath id="glass"><ellipse cx="930" cy="280" rx="128" ry="196" /></clipPath>
+        <clipPath id="halo"><rect x="780" y="80" width="300" height="220" /></clipPath>
       </defs>
 
       <g filter="url(#ink)">
@@ -48,14 +49,12 @@
           <!-- the glass: light behind her -->
           <g clip-path="url(#glass)" data-sky="60 520" data-left="790" data-width="290" data-seed="93" stroke="#d8cfb6" fill="none" stroke-linecap="round"></g>
           <g clip-path="url(#glass)">
-            <circle cx="930" cy="230" r="92" fill="none" stroke="#b0904e" stroke-width="5" />
-            <circle cx="930" cy="230" r="104" fill="none" stroke="#b0904e" stroke-width="1.6" />
-            <!-- her: head, long hair and bare shoulders; no features but the eyes -->
-            <path fill="#0e1715" d="M930 168 C896 168 878 196 880 234 C882 268 876 300 864 330 C854 352 846 366 836 380 C872 372 896 360 908 344 L908 362 C870 372 836 392 818 430 C806 456 800 486 796 520 H1064 C1060 486 1054 456 1042 430 C1024 392 990 372 952 362 L952 344 C964 360 988 372 1024 380 C1014 366 1006 352 996 330 C984 300 978 268 980 234 C982 196 964 168 930 168 Z" />
-            <g stroke="#d8cfb6" stroke-width="1.1" fill="none" stroke-linecap="round">
-              <path d="M892 206 C886 250 884 300 866 344 M904 192 C896 240 896 300 884 350 M968 206 C974 250 976 300 994 344 M956 192 C964 240 964 300 976 350" />
-              <path d="M836 470 C860 452 900 446 930 446 C960 446 1000 452 1024 470" stroke-width="1.4" />
+            <g clip-path="url(#halo)">
+              <circle cx="930" cy="230" r="92" fill="none" stroke="#b0904e" stroke-width="5" />
+              <circle cx="930" cy="230" r="104" fill="none" stroke="#b0904e" stroke-width="1.6" />
             </g>
+            <!-- her, a shadow: hair falling onto the shoulders; only the face and the eyes show -->
+            <path fill="#0e1715" d="M930 170 C896 170 880 196 880 232 C880 262 886 286 882 304 C880 314 874 322 866 326 C848 328 830 334 820 346 C808 360 803 384 801 412 C799 450 797 490 796 520 H1064 C1063 490 1061 450 1059 412 C1057 384 1052 360 1040 346 C1030 334 1012 328 994 326 C986 322 980 314 978 304 C974 286 980 262 980 232 C980 196 964 170 930 170 Z" />
             <path d="M930 196 C904 196 896 222 898 246 C900 274 914 292 930 292 C946 292 960 274 962 246 C964 222 956 196 930 196 Z" fill="none" stroke="#d8cfb6" stroke-width="1.5" />
             <path d="M906 238 Q917 229 928 238 Q917 245 906 238 Z M932 238 Q943 229 954 238 Q943 245 932 238 Z" fill="#b0904e" />
           </g>

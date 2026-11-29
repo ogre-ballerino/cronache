@@ -26,14 +26,14 @@ Alistair sceglie di restare nel sogno. Al risveglio Hans, senza più alcun ricor
 
 È il 26 agosto 1925. Jade riporta la sorella in Inghilterra; gli altri hanno qualche giorno a Berlino prima della nave per l'America. Il [[Der Berliner Bote|giornale]] annuncia che parte della collezione egizia del [[Museo di Etnologia]] sta per partire per gli Stati Uniti, in casse pagate, scopre Hans, dal [[Barone Grünau|barone Grünau]]. Una [[La lettera di Kurt Weber|lettera di Kurt Weber]] porta il gruppo alla [[Weiße Maus]], dove conosce [[Giovanni Belzoni]] e [[Albin Grau]], e dove la danza di [[Anita Berber]] trascina tutta la sala, loro compresi, in un baccanale: un incantesimo di magia sessuale e di sangue. Solo Grau e il barone ne restano fuori.
 
-## Arakti
+## Har-akhti
 
-Il mattino dopo [[Giovanni Belzoni]] si unisce al gruppo: anche lui è stato mandato alla Weiße Maus da un [[Il biglietto di Belzoni|biglietto senza firma]], nella stessa calligrafia di quelli che portarono HP a Hans e il gruppo da Kurt. L'ipnotizzatore [[Victor Valdémar]] rivela che il barone e Grau sono legati alla [[Fraternitas Saturni]], una loggia di rituali sessuali, e la sua seduta mostra a HP un volto di donna nello specchio. Le casse del museo vengono dall'[[Oasi di Siwa]], e il nome basta a far fuggire Hans in preda al terrore. Da Kurt la dea della danza ha un nome, [[Arakti]], il volto femminile del Caos Strisciante, circondata da un culto; e Kurt, come prezzo dello Specchio di Luce Pura, reclama [[Salem]].
+Il mattino dopo [[Giovanni Belzoni]] si unisce al gruppo: anche lui è stato mandato alla Weiße Maus da un [[Il biglietto di Belzoni|biglietto senza firma]], nella stessa calligrafia di quelli che portarono HP a Hans e il gruppo da Kurt. L'ipnotizzatore [[Victor Valdémar]] rivela che il barone e Grau sono legati alla [[Fraternitas Saturni]], una loggia di rituali sessuali, e la sua seduta mostra a HP un volto di donna nello specchio. Le casse del museo vengono dall'[[Oasi di Siwa]], e il nome basta a far fuggire Hans in preda al terrore. Da Kurt la dea della danza ha un nome, [[Har-akhti]], il volto femminile del Caos Strisciante, circondata da un culto; e Kurt, come prezzo dello Specchio di Luce Pura, reclama [[Salem]].
 
 ## Questioni aperte
 
-- **Arakti.** Chi è il culto che circonda [[Arakti]], e qual è il ruolo di [[Henri Châtin-Hofmann]], su cui lo Specchio dell'Equilibrio sposta la luce di [[Anita Berber]]? Che cosa troveranno all'Hotel Adlon, domenica mattina?
-- **Il terzo manufatto.** Se dietro ogni avatar c'è un oggetto, qual è quello di Arakti, che [[Kurt Weber|Kurt]] dice più vicino di quanto pensino?
+- **Har-akhti.** Chi è il culto che circonda [[Har-akhti]], e qual è il ruolo di [[Henri Châtin-Hofmann]], su cui lo Specchio dell'Equilibrio sposta la luce di [[Anita Berber]]? Che cosa troveranno all'Hotel Adlon, domenica mattina?
+- **Il terzo manufatto.** Se dietro ogni avatar c'è un oggetto, qual è quello di Har-akhti, che [[Kurt Weber|Kurt]] dice più vicino di quanto pensino?
 - **La Fraternitas Saturni.** Che cosa lega il [[Barone Grünau|barone Grünau]], [[Albin Grau]] e la [[Fraternitas Saturni]] alla danza, e perché lo stemma sull'anello del barone è quasi, ma non del tutto, il simbolo della loggia?
 - **I reperti di Siwa.** Che cosa c'è davvero nelle casse dall'[[Oasi di Siwa]] che partono sulla Mauretania, a partire dal "vaso cerimoniale", e chi paga davvero il loro viaggio?
 - **Il marchio sul collo.** Perché la donna con cui [[HP Lawrence|HP]] ha passato la notte porta impresso a fuoco uno dei simboli del sarcofago?

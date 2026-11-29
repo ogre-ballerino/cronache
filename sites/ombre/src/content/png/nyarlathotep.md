@@ -9,4 +9,4 @@ Nominato dai geroglifici del sarcofago (capitolo [[La scatola di Rupert]]) e dal
 
 > Volgi lo sguardo ai cieli e osserva mille stelle che fissano dall'algida profondità dello spazio. Sia lodato il suo nome.
 
-Nel capitolo [[Il volto nello specchio]] [[Giovanni Belzoni]] riconosce il simbolo centrale del sarcofago come legato al Caos Strisciante, e dice di averlo già incontrato in Egitto. Per [[Kurt Weber|Kurt]] il caos non ha quattro volti ma infiniti; [[Arakti]], che altri chiamarono Astarte e Lilith, è il suo volto femminile.
+Nel capitolo [[Il volto nello specchio]] [[Giovanni Belzoni]] riconosce il simbolo centrale del sarcofago come legato al Caos Strisciante, e dice di averlo già incontrato in Egitto. Per [[Kurt Weber|Kurt]] il caos non ha quattro volti ma infiniti; [[Har-akhti]], che altri chiamarono Astarte e Lilith, è il suo volto femminile.
