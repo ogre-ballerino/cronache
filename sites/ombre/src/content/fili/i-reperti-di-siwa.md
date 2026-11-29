@@ -1,0 +1,12 @@
+---
+titolo: I reperti di Siwa
+tipo: mistero
+capitolo: 8
+estratto: Una collezione egizia inedita, che viene dall'oasi di Siwa e comprende un "vaso cerimoniale", parte da Berlino sulla Mauretania, pagata per intero dal barone Grünau. Che cosa c'è davvero nelle casse, e chi paga davvero il viaggio?
+---
+
+Che cosa c'è davvero nelle casse che partono per l'America, e chi paga davvero il loro viaggio?
+
+Nel capitolo [[La danza di Astarte]] il *[[Der Berliner Bote|Berliner Bote]]* annuncia che parte della collezione egizia del [[Museo di Etnologia]] sta per partire per l'America, grazie a mecenati americani. Al museo [[Hans Traeumer|Hans]] e [[Agatha Fletcher|Agatha]] trovano una sala transennata e un guardiano che parla di pezzi inediti, di curatori contrari e di grande riserbo. Il direttore, [[Heinrich Müller]], si lascia sfuggire che a volere il trasferimento, e a pagarlo per intero, è stato il [[Barone Grünau|barone Grünau]]. Le casse partono lunedì, sulla Mauretania.
+
+Nel capitolo [[Il volto nello specchio]] [[Giovanni Belzoni|Belzoni]] scopre che le casse sono già partite per Amburgo. Contengono papiri, mummie umane e animali e un vaso che i registri chiamano soltanto "vaso cerimoniale", e vengono tutte dall'[[Oasi di Siwa]], dove sarebbe nata una setta devota ad Astarte, i Borboriti. A quel nome Hans fugge in preda al terrore. [[Kurt Weber|Kurt]] chiede agli investigatori se i finanziatori ufficiali siano davvero abbastanza ricchi da permettersi quello che pagano. Belzoni è convinto che i reperti siano la chiave, e vorrebbe un biglietto per la Mauretania.

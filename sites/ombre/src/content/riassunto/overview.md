@@ -29,17 +29,3 @@ Alistair sceglie di restare nel sogno. Al risveglio Hans, senza più alcun ricor
 ## Har-akhti
 
 Il mattino dopo [[Giovanni Belzoni]] si unisce al gruppo: anche lui è stato mandato alla Weiße Maus da un [[Il biglietto di Belzoni|biglietto senza firma]], nella stessa calligrafia di quelli che portarono HP a Hans e il gruppo da Kurt. L'ipnotizzatore [[Victor Valdémar]] rivela che il barone e Grau sono legati alla [[Fraternitas Saturni]], una loggia di rituali sessuali, e la sua seduta mostra a HP un volto di donna nello specchio. Le casse del museo vengono dall'[[Oasi di Siwa]], e il nome basta a far fuggire Hans in preda al terrore. Da Kurt la dea della danza ha un nome, [[Har-akhti]], il volto femminile del Caos Strisciante, circondata da un culto; e Kurt, come prezzo dello Specchio di Luce Pura, reclama [[Salem]].
-
-## Questioni aperte
-
-- **Har-akhti.** Chi è il culto che circonda [[Har-akhti]], e qual è il ruolo di [[Henri Châtin-Hofmann]], su cui lo Specchio dell'Equilibrio sposta la luce di [[Anita Berber]]? Che cosa troveranno all'Hotel Adlon, domenica mattina?
-- **Il terzo manufatto.** Se dietro ogni avatar c'è un oggetto, qual è quello di Har-akhti, che [[Kurt Weber|Kurt]] dice più vicino di quanto pensino?
-- **La Fraternitas Saturni.** Che cosa lega il [[Barone Grünau|barone Grünau]], [[Albin Grau]] e la [[Fraternitas Saturni]] alla danza, e perché lo stemma sull'anello del barone è quasi, ma non del tutto, il simbolo della loggia?
-- **I reperti di Siwa.** Che cosa c'è davvero nelle casse dall'[[Oasi di Siwa]] che partono sulla Mauretania, a partire dal "vaso cerimoniale", e chi paga davvero il loro viaggio?
-- **Il marchio sul collo.** Perché la donna con cui [[HP Lawrence|HP]] ha passato la notte porta impresso a fuoco uno dei simboli del sarcofago?
-- **I biglietti senza firma.** Chi scrive, con la stessa mano, i biglietti che hanno mandato HP da Hans, il gruppo da Kurt e [[Giovanni Belzoni|Belzoni]] alla [[Weiße Maus]]? Ed è lo stesso uomo con gli occhiali da sole di Boston?
-- **Chi tira i fili.** Chi ha interesse che il gruppo trovi i manufatti? Perché [[Bertrand Merriweather]] finanzia la ricerca di HP, ed è davvero morto [[Rupert Merriweather|Rupert]]?
-- **[[Salem]].** Che cosa vuole Nomearod, il gatto di Saturno che lo abita, e che cosa intende Kurt quando dice che Salem è anche un po' suo?
-- **La spedizione del 1865.** Che cosa è successo in Egitto, che [[Hans Traeumer|Hans]] non ricorda e che il nome di Siwa basta a riportargli addosso come terrore? Che fine hanno fatto [[Evelyn Hayes]] e [[Simon Fairbanks]], e chi finanziò davvero la spedizione?
-- **La notte di HP.** Chi ha scritto, con la sua calligrafia, la pagina del taccuino?
-- **[[Chung]].** È davvero lei, quella che è tornata dal sogno nel corpo di [[Rita Peacock|Rita]]?
