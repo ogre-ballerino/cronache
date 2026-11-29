@@ -118,7 +118,14 @@ a {
   border-bottom: 1px solid rgba(176, 144, 78, 0.3);
 }
 
-@media (max-width: 640px) {
+/* Tablets: tighter, like the masthead, so all eight entries keep to one line; below 760px the header centres. */
+@media (max-width: 900px) {
+  .site-nav {
+    column-gap: 1.1rem;
+  }
+}
+
+@media (max-width: 760px) {
   .site-header {
     padding-top: 1.5rem;
     justify-content: center;
@@ -185,7 +192,7 @@ a {
   margin-top: 2.5rem;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 760px) {
   .cast-grid {
     --cast-columns: 2;
     --cast-gap: 1.25rem;
