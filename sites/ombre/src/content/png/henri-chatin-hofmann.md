@@ -3,6 +3,9 @@ titolo: Henri Châtin-Hofmann
 ruolo: Ballerino, marito di Anita Berber
 stato: vivo
 luogo: Berlino
+legami:
+  - chi: Anita Berber
+    come: moglie e compagna di danza
 estratto: Ballerino e marito di Anita Berber, con cui danza alla Weiße Maus. Attraverso lo Specchio dell'Equilibrio, la luce che avvolge Anita in una fotografia si sposta su di lui.
 ---
 

@@ -2,6 +2,19 @@
 titolo: HP Lawrence
 professione: Psicoanalista
 stato: vivo
+legami:
+  - chi: Sigmund Freud
+    come: suo mentore, da cui si allontana
+  - chi: The Law Initiative
+    come: l'ha fondata dopo la derisione a Boston
+  - chi: Bertrand Merriweather
+    come: finanzia la sua ricerca; comincia a dubitarne
+  - chi: Mabel Thorne
+    come: la sua stagista, estremamente intelligente
+  - chi: Har-akhti
+    come: l'ha toccata; lei gli ha detto di vederlo
+  - chi: Erich Fromm
+    come: collega a Berlino, che gli ha ridato un po' di pace
 estratto: Psicoanalista allievo di Freud, veterano della Somme, dove lavorava nelle comunicazioni radio, e terapeuta dei compagni. Le sue teorie sull'invisibile lo rendono lo zimbello di Boston; teme la vecchiaia più di ogni altra cosa.
 immagine: /images/personaggi/hp-lawrence.webp
 ---

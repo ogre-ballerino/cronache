@@ -2,6 +2,9 @@
 titolo: Aza'ghul
 ruolo: Djinn Seduttore, avatar di Nyarlathotep
 stato: sconosciuto
+legami:
+  - chi: Nyarlathotep
+    come: è un suo avatar
 estratto: Il Djinn Seduttore, avatar di Nyarlathotep e suo intermediario sulla Terra. Invisibile, si lascia vedere solo con la polvere di Ibn-Ghazi. Il suo simbolo è sul diario.
 ---
 

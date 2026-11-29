@@ -2,6 +2,11 @@
 titolo: Erich Fromm
 ruolo: Psicoanalista
 luogo: Berlino
+legami:
+  - chi: Sigmund Freud
+    come: suo maestro, da cui si è allontanato
+  - chi: HP Lawrence
+    come: ne ha letto gli scritti, passati da Freud
 estratto: Giovane psicoanalista della scuola di Freud, con uno studio alla Charité. Per lui la mente la formano l'ambiente, l'economia e la storia più della biologia.
 ---
 

@@ -2,6 +2,13 @@
 titolo: Madame Jade
 professione: Medium
 stato: ritirata
+legami:
+  - chi: Chung
+    come: sua sorella, ritrovata nel corpo di Rita e riportata a casa
+  - chi: HP Lawrence
+    come: si è confidata con lui; le ha affidato il diario di Chung
+  - chi: Rita Peacock
+    come: divideva con lei la stanza a Berlino
 estratto: Medium cresciuta in un tempio Shaolin, in crisi con il buddhismo, cerca la verità sulla scomparsa della sorella Chung. La ritrova nel corpo di Rita e la riporta in Inghilterra.
 immagine: /images/personaggi/madame-jade.webp
 ---

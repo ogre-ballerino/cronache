@@ -4,6 +4,11 @@ ruolo: Finanziatore della Law Initiative
 stato: vivo
 fazione: The Law Initiative
 luogo: Boston
+legami:
+  - chi: Rupert Merriweather
+    come: suo padre
+  - chi: HP Lawrence
+    come: ne finanzia la ricerca
 estratto: Il figlio di Rupert Merriweather, che finanzia The Law Initiative, il gruppo di ricerca di HP Lawrence.
 ---
 

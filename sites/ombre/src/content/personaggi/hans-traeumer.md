@@ -3,6 +3,15 @@ titolo: Hans Traeumer
 professione: Linguista
 sottotitolo: nel corpo di Alistair
 stato: vivo
+legami:
+  - chi: Alistair
+    come: vive nel suo corpo
+  - chi: Evelyn Hayes
+    come: fu il linguista della sua spedizione del 1865
+  - chi: Chung
+    come: in contatto con lei per un anno
+  - chi: Heinrich Müller
+    come: conosciuto di notte all'Eldorado
 estratto: Celebre linguista della spedizione del 1865, uno dei pochi tornati dall'Egitto. Liberato da un bozzolo nel sogno, si risveglia nel corpo di Alistair, con la mente di un novantenne e nessun ricordo della spedizione.
 immagine: /images/personaggi/hans-traeumer.webp
 ---

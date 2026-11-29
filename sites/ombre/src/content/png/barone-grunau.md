@@ -2,6 +2,11 @@
 titolo: Barone Grünau
 ruolo: Mecenate dei reperti egizi
 luogo: Berlino
+legami:
+  - chi: Fraternitas Saturni
+    come: ne fa parte, secondo Valdémar
+  - chi: Heinrich Müller
+    come: gli ha imposto il trasferimento dei reperti egizi
 estratto: L'aristocratico tedesco che ha voluto e pagato il trasferimento dei reperti egizi del museo di etnologia in America. Alla Weiße Maus la danza di Astarte non lo tocca.
 ---
 

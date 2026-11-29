@@ -2,6 +2,13 @@
 titolo: Albin Grau
 ruolo: L'uomo dietro Nosferatu
 luogo: Weiße Maus
+legami:
+  - chi: Agatha Fletcher
+    come: sua ammiratrice, gli ha letto i tarocchi
+  - chi: Gregor Gregorius
+    come: compare con lui sulle Magische Briefe
+  - chi: Fraternitas Saturni
+    come: frequenta la sua libreria, Inveha
 estratto: L'uomo dietro Nosferatu, film pieno di simboli esoterici che al botteghino è andato male. Alla Weiße Maus è uno dei due spettatori che la danza di Astarte non tocca.
 ---
 

@@ -2,6 +2,11 @@
 titolo: Anita Berber
 ruolo: Ballerina
 luogo: Weiße Maus
+legami:
+  - chi: Henri Châtin-Hofmann
+    come: marito e compagno di danza
+  - chi: Har-akhti
+    come: secondo Kurt, la dea della sua Astarte
 estratto: La ballerina più scandalosa di Berlino, ventisei anni, tra droga, processi e danze nude. Alla Weiße Maus la sua Astarte trascina tutta la sala, investigatori compresi, in un baccanale.
 ---
 

@@ -2,6 +2,13 @@
 titolo: Qal'Lith
 ruolo: La Tessitrice di Incubi, avatar di Nyarlathotep
 stato: morta
+legami:
+  - chi: Nyarlathotep
+    come: è un suo avatar
+  - chi: Rita Peacock
+    come: l'ha divorata nel sogno
+  - chi: Agatha Fletcher
+    come: l'ha uccisa con lo Specchio di Luce Pura
 estratto: "La Tessitrice di Incubi: un ragno per metà donna che intrappola le persone nei sogni e si nutre di angosce. Divora Rita prima che Agatha la uccida con lo Specchio di Luce Pura."
 ---
 

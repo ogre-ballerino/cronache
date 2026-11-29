@@ -2,6 +2,11 @@
 titolo: Heinrich Müller
 ruolo: Direttore del museo di etnologia
 luogo: Museo di Etnologia
+legami:
+  - chi: Hans Traeumer
+    come: conosciuto di notte all'Eldorado
+  - chi: Barone Grünau
+    come: ha voluto il trasferimento che lui non approva
 estratto: Il direttore del museo di etnologia di Berlino, contrario al trasferimento dei reperti egizi in America. Hans lo conosce all'Eldorado.
 ---
 

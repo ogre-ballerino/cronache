@@ -2,6 +2,13 @@
 titolo: Nyarlathotep
 ruolo: Il Caos Strisciante
 stato: sconosciuto
+legami:
+  - chi: Aza'ghul
+    come: suo avatar, il Djinn Seduttore
+  - chi: Qal'Lith
+    come: suo avatar, la Tessitrice di Incubi
+  - chi: Har-akhti
+    come: suo avatar, il volto femminile
 estratto: Il Caos Strisciante, mutaforma dai mille avatar. Il suo nome torna sul sarcofago, nella tesi di Evelyn Hayes e nell'Antiquarium Tenebris.
 ---
 

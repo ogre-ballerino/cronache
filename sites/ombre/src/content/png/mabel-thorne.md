@@ -4,6 +4,9 @@ ruolo: Stagista della Law Initiative
 stato: viva
 fazione: The Law Initiative
 luogo: Boston
+legami:
+  - chi: HP Lawrence
+    come: lavora per la sua Law Initiative
 estratto: Giovane studentessa di psicologia, una specie di stagista della Law Initiative. HP Lawrence la considera estremamente intelligente.
 ---
 

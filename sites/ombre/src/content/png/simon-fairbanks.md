@@ -2,6 +2,9 @@
 titolo: Simon Fairbanks
 ruolo: Assistente di Evelyn Hayes
 stato: sconosciuto
+legami:
+  - chi: Evelyn Hayes
+    come: ne fu l'assistente, anche nella spedizione
 estratto: Studente e assistente di Evelyn Hayes, partecipò alla spedizione in Egitto del 1865. Non finì mai gli studi.
 ---
 

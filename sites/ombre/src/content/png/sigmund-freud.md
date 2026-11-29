@@ -1,6 +1,11 @@
 ---
 titolo: Sigmund Freud
 ruolo: Mentore di HP Lawrence
+legami:
+  - chi: HP Lawrence
+    come: suo allievo, sempre più lontano
+  - chi: Erich Fromm
+    come: suo allievo, che se n'è allontanato
 estratto: Il padre della psicoanalisi, mentore di HP Lawrence. Gli appare nelle Terre del Sogno mentre cerca di dominare la sua rabbia.
 ---
 

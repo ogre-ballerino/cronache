@@ -2,6 +2,11 @@
 titolo: Marion Allen
 ruolo: Nipote di Randolph Allen
 stato: morto
+legami:
+  - chi: Randolph Allen
+    come: ne è il nipote
+  - chi: Rupert Merriweather
+    come: lo guidò nelle sedute alla fattoria
 estratto: Guidò Rupert Merriweather e i suoi compagni nelle sedute spiritiche alla fattoria fuori Arkham. Nipote di Randolph Allen, è partito per New Orleans.
 ---
 

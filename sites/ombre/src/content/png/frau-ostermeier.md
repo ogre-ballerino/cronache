@@ -3,6 +3,9 @@ titolo: Frau Ostermeier
 ruolo: Diaconessa
 stato: viva
 luogo: Diakonie di Kreuzberg
+legami:
+  - chi: HP Lawrence
+    come: lo ha accolto nel ricovero e gli ha reso la macchina fotografica
 estratto: La diaconessa che regge il ricovero della Diakonie di Kreuzberg, dove HP si sveglia dopo la Weiße Maus. Ha visto guerra, fame e inflazione, e tutto spiega con la mancanza di Dio.
 ---
 

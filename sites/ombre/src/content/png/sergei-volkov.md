@@ -2,6 +2,11 @@
 titolo: Sergei Volkov
 ruolo: Membro della spedizione del 1865
 stato: morto
+legami:
+  - chi: Evelyn Hayes
+    come: partecipò alla sua spedizione
+  - chi: Rita Peacock
+    come: ne ha ritrovato le tracce
 estratto: Ex soldato russo, congedato con disonore per aver picchiato un commilitone che aveva offeso lo zar. Membro della spedizione del 1865; il suo ultimo indirizzo è un cimitero ortodosso.
 ---
 
