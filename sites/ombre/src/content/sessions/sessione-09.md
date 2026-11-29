@@ -66,11 +66,19 @@ Al ritorno il controllore li becca. HP si fa passare per il medico che accompagn
 
 ## Valdémar
 
+![Un annuncio viola e oro incorniciato da serpenti intrecciati, sotto una falce di luna raggiante: «Valdemar! Berlin · Charlottenburg · Kantstrasse 87 · III Stock. Hellseher · Astrolog · Handleser · Kartenleger». Sedute medianiche private e di gruppo, tarocchi, lettura del palmo, chiromanzia e fisionomia, guarigione spiritica, consulti riservati su affari, amore e testamenti. Riceve dal martedì al sabato, ore 15–20, su appuntamento; primo consulto 20 marchi, seduta di gruppo 5 marchi a persona. «Il primo consulto è una prova: se non vedo, non prendo nulla.» Per gli appuntamenti: portinaio della galleria, scala B](/images/indizi/annuncio-valdemar.jpg)
+
+L'annuncio di Valdémar.
+
 Lo [[Studio di Valdémar]] è al terzo piano di un palazzo, scala B. Si sale tra una galleria di vecchi ritratti fotografici di famiglie borghesi di fine Ottocento, tra cui quelli in posa con un morto, fino a un portinaio con un registro e a una scaletta stretta e ripida. In cima, due porte; alla destra apre [[Victor Valdémar]]: sulla cinquantina, più alto di un metro e novanta, magro, con le mani pulitissime e una camicia nera abbottonata fino al collo. Ha origini indiane, e parla inglese con un accento tedesco. Si presenta come ipnotizzatore professionista, astrologo, esperto di sedute spiritiche, di chiromanzia, di tarocchi e di temi natali.
 
 Il suo studio è una pacchianata: una tovaglia viola a stelline, la sfera di cristallo, acchiappasogni, sonagli, incenso e musica. HP gli dice apertamente di essere scettico, e lo sfida: lui vuole capire se quello che vede è una fandonia, Valdémar se tutto quel ciarpame vale più del marketing. Chiudendo gli occhi e ascoltando solo la sua voce, HP si convince che non è un ciarlatano: ha soltanto una faccia da ciarlatano per vendersi meglio. Valdémar apprezza la trasparenza, e li porta oltre una tenda, in una stanza d'angolo piena di finestre, vuota se non per un tavolo rotondo e quattro sedie. È lì, dice, che va davvero oltre la cortina di fumo: l'incenso serve ai clienti che vogliono sapere se la moglie li tradisce.
 
 Negli angoli ci sono pile di libri, e degli opuscoli freschi di stampa: le *Magische Briefe*, lettere magiche, di [[Gregor Gregorius]], dedicate alla magia degli specchi e dei cristalli, alla magia della scissione e alla magia satanica. Sulla quarta di copertina, accanto al nome dell'autore, c'è quello di Albin Grau, e in fondo l'indirizzo di una libreria esoterica, [[Inveha]]. Valdémar non conosce Grau di persona, ma sa che frequenta la libreria, e che libreria e opuscoli li pubblica una loggia, la [[Fraternitas Saturni]]: ufficialmente si occupa di diffondere la conoscenza di ciò che la scienza non sa spiegare, in realtà è un club privato di persone agiate che si divertono con i rituali, soprattutto sessuali. Il barone Grünau ne fa parte. Gregor Gregorius è il nome d'arte di un editore, e lavora alla libreria. Per Valdémar la Fraternitas è soprattutto ciondoli; ma non ha mai visto i loro rituali.
+
+![Un cerchio nero che racchiude un triangolo con il glifo di Saturno al centro e tre punti in ciascun angolo di base](/images/indizi/simbolo-fraternitas-saturni.jpg)
+
+Il simbolo della Fraternitas Saturni, sugli opuscoli.
 
 ## La seduta
 
