@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import EntryLayout from '../../layouts/EntryLayout.astro';
+import Legami from '../../components/Legami.astro';
 import { entryCard, ogImage } from '../../lib/og';
 
 export async function getStaticPaths() {
@@ -28,4 +29,5 @@ const meta = [ruolo, luogo && !ruolo?.includes(luogo) && luogo, fazione].filter(
   og={ogImage(entry.data, entryCard('png', entry.id, entry.data.titolo))}
 >
   <Content />
+  <Legami legami={entry.data.legami} />
 </EntryLayout>

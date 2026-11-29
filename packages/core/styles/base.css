@@ -686,6 +686,26 @@ main {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
+/* A character's ties: who, then how, in the margin's muted italic. */
+.entry-content .ties {
+  list-style: none;
+  padding: 0;
+}
+
+.ties li + li {
+  margin-top: 0.3rem;
+}
+
+.ties-how {
+  color: var(--color-ink-muted);
+  font-style: italic;
+}
+
+.ties-how::before {
+  content: ' — ';
+  font-style: normal;
+}
+
 /* Hovering or focusing a wikilink shows the entry's card. */
 .link-preview {
   position: absolute;

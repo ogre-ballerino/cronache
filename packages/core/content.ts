@@ -48,6 +48,11 @@ const loot = z
   })
   .strict();
 
+// `chi`: an entity's titolo, linked like a wikilink when it resolves; `come`: the tie, in a few words.
+const legami = z
+  .array(z.object({ chi: z.string(), come: z.string().transform(curlyQuotes) }).strict())
+  .optional();
+
 // Posted on Discord by the bot (bots/discord) before the next session: plain text, no wikilinks.
 const reminders = z
   .object({ lettera: z.string().transform(curlyQuotes).optional(), recap: z.string().transform(curlyQuotes).optional() })
@@ -82,6 +87,7 @@ export function campaignCollections(extra: CollectionFields = {}) {
         giocatore: z.string().optional(),
         stato: z.enum(STATI_PERSONAGGI as [string, ...string[]]).default('vivo'),
         fazione: z.string().optional(),
+        legami,
       },
       extra.personaggi
     ),
@@ -92,6 +98,7 @@ export function campaignCollections(extra: CollectionFields = {}) {
         stato: z.enum(STATI_PNG as [string, ...string[]]).default('vivo'),
         fazione: z.string().optional(),
         luogo: z.string().optional(),
+        legami,
       },
       extra.png
     ),

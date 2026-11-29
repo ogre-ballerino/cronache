@@ -65,6 +65,7 @@ For each existing entity that appears again:
 - Update frontmatter that changed: `stato` (e.g. `morto`), `luogo`, `ruolo`, `estratto` if it's now misleading.
 - **Append** a paragraph describing the new development. Don't rewrite earlier history.
 - Player characters: note significant personal moments (choices, injuries, items, relationships).
+- `legami`: add a tie when this session created or revealed one that matters (an employer, a debt, a family bond, an enmity), on both entities' pages if it matters to both; reword or remove one that changed (a betrayal, a debt paid, a death on the other side is already shown by the †). A few words each, only what the group knows.
 
 ## 5. Overview and map
 

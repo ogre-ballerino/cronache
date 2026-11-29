@@ -63,6 +63,7 @@ const defaults = {
     otherSessions: 'Altre sessioni',
     loot: 'Bottino',
     lootTaken: 'Bottino raccolto',
+    ties: 'Legami',
     nextSession: 'Prossima sessione',
     followCalendar: 'Segui il calendario',
     sheet: 'Scheda del personaggio',
