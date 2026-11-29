@@ -3,6 +3,11 @@ titolo: Padre di Artemis (nome sconosciuto)
 ruolo: Anziano residente di Goya
 stato: vivo
 luogo: Goya
+legami:
+  - chi: Artemis Baenre
+    come: suo figlio
+  - chi: I Fratelli Banditi
+    come: gli hanno assaltato la casa
 estratto: Anziano residente di Goya, bersaglio della vendetta di alcuni lestofanti per colpa del figlio Artemis.
 ---
 

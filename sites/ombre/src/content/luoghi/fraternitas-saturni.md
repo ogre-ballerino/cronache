@@ -6,3 +6,7 @@ estratto: Una loggia esoterica berlinese che pubblica le Magische Briefe e ha un
 ---
 
 Nel capitolo [[Il volto nello specchio]] [[Victor Valdémar|Valdémar]] la descrive così: sulla carta si occupa di diffondere la conoscenza di ciò che la scienza non sa ancora spiegare, in realtà è un club privato di persone agiate che si divertono con i rituali, soprattutto sessuali; secondo lui, soprattutto ciondoli. Pubblica le *Magische Briefe* di [[Gregor Gregorius]] e ha una libreria esoterica, [[Inveha]], frequentata da [[Albin Grau]]. Ne fa parte il [[Barone Grünau|barone Grünau]], che in una fotografia della [[Weiße Maus]] porta un anello con uno stemma quasi identico al suo simbolo, ma non del tutto. Anche [[Kurt Weber]] la conta tra i suoi clienti.
+
+![Un cerchio nero che racchiude un triangolo con il glifo di Saturno al centro e tre punti in ciascun angolo di base](/images/indizi/simbolo-fraternitas-saturni.jpg)
+
+Il simbolo della loggia, sulle *Magische Briefe*.

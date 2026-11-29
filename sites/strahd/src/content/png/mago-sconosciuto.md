@@ -3,6 +3,11 @@ titolo: Mago sconosciuto
 ruolo: Mago che guidò i contadini contro Strahd
 stato: sconosciuto
 tag: [mistero]
+legami:
+  - chi: Strahd von Zarovich
+    come: lo sfidò e precipitò nel fiume
+  - chi: Padre Donavich
+    come: il figlio di lui seguì la sua spedizione
 estratto: Mago carismatico venuto da lontano che, più di un anno prima dell'arrivo del gruppo, guidò i contadini di Barovia contro Strahd e precipitò nel fiume dopo un duello con lui.
 ---
 

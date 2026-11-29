@@ -1,0 +1,27 @@
+---
+import config from 'virtual:cronache/config';
+import { contentDir } from 'virtual:cronache/paths';
+import { isDead } from '../lib/status.mjs';
+import { getSlugMap, normalize } from '../lib/wikilinks.mjs';
+
+interface Props {
+  legami?: { chi: string; come: string }[];
+}
+const { legami = [] } = Astro.props;
+const slugMap = getSlugMap(contentDir);
+const ties = legami.map(({ chi, come }) => ({ chi, come, entry: slugMap.get(normalize(chi)) }));
+---
+{ties.length > 0 && (
+  <>
+    <h2 id="legami">{config.labels.ties}</h2>
+    <ul class="ties">
+      {ties.map(({ chi, come, entry }) => (
+        <li>
+          {entry ? <a href={entry.url} class="wikilink">{chi}</a> : <span class="ties-name">{chi}</span>}
+          {isDead(entry?.stato) && <span aria-label={entry?.stato}> †</span>}
+          <span class="ties-how">{come}</span>
+        </li>
+      ))}
+    </ul>
+  </>
+)}

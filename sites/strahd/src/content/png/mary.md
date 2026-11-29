@@ -3,6 +3,9 @@ titolo: Mary
 ruolo: Abitante del Villaggio di Barovia
 stato: vivo
 luogo: Villaggio di Barovia
+legami:
+  - chi: Don Matteor
+    come: le ha offerto aiuto
 estratto: Donna in lutto per la figlia, che teneva segregata in casa "per proteggerla".
 ---
 

@@ -2,6 +2,13 @@
 titolo: Har-akhti
 ruolo: La signora dei riti, avatar di Nyarlathotep
 stato: sconosciuto
+legami:
+  - chi: Nyarlathotep
+    come: il suo volto femminile
+  - chi: Anita Berber
+    come: la dea della sua danza
+  - chi: HP Lawrence
+    come: l'ha toccata; gli ha detto di vederlo
 estratto: Il nome più antico della dea che altri chiamarono Astarte e Lilith, il volto femminile del Caos Strisciante. Prende gli occhi di chi la guarda troppo a lungo e fa marcire la carne di chi la tocca.
 ---
 

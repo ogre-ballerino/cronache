@@ -1,0 +1,25 @@
+---
+import { render } from 'astro:content';
+import EntryLayout from '../../layouts/EntryLayout.astro';
+import { ogImage } from '../../lib/og';
+import { getThreads, threadMeta } from '../../lib/fili';
+
+export async function getStaticPaths() {
+  return (await getThreads()).map((thread) => ({ params: { id: thread.entry.id }, props: thread }));
+}
+
+const { entry, ultimo } = Astro.props;
+const { Content } = await render(entry);
+---
+<EntryLayout
+  title={entry.data.titolo}
+  description={entry.data.estratto}
+  meta={threadMeta(entry.data, ultimo)}
+  status={entry.data.stato === 'chiuso' ? 'chiuso' : undefined}
+  tags={entry.data.tag}
+  collection="fili"
+  id={entry.id}
+  og={ogImage(entry.data)}
+>
+  <Content />
+</EntryLayout>

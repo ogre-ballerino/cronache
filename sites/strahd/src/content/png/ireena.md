@@ -2,6 +2,17 @@
 titolo: Ireena
 ruolo: Sorella adottiva di Ismark Kolyanovich
 stato: vivo
+legami:
+  - chi: Ismark Kolyanovich
+    come: fratello adottivo
+  - chi: Kolyan Indirovich
+    come: suo tutore
+  - chi: Strahd von Zarovich
+    come: ossessionato da lei
+  - chi: Izek
+    come: ossessionato da lei; lei lo ignora
+  - chi: Madama Eva
+    come: "l'ha riconosciuta: «lo so chi sei, cara»"
 estratto: Non è figlia naturale del vecchio Borgomastro; oggetto di ossessione sia di Strahd che di Izek.
 ---
 

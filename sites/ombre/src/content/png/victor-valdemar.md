@@ -3,6 +3,11 @@ titolo: Victor Valdémar
 ruolo: Ipnotizzatore
 stato: vivo
 luogo: Studio di Valdémar
+legami:
+  - chi: HP Lawrence
+    come: una seduta con lui e Agatha lo ha fatto fuggire
+  - chi: Fraternitas Saturni
+    come: la considera soprattutto ciondoli
 estratto: Ipnotizzatore, astrologo ed esperto di sedute spiritiche, con una faccia da ciarlatano che nasconde un dono vero. La seduta con HP e Agatha lo spaventa al punto da cacciarli e fuggire.
 ---
 

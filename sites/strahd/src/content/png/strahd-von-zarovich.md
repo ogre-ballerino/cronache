@@ -3,6 +3,15 @@ titolo: Strahd von Zarovich
 ruolo: Signore oscuro di Barovia
 stato: vivo
 luogo: Castello Ravenloft
+legami:
+  - chi: Ireena
+    come: ne è ossessionato
+  - chi: Barone Vargas
+    come: lo odia e ne rivendica il dominio
+  - chi: Mago sconosciuto
+    come: lo ha sconfitto alle cascate
+  - chi: Baba Lysaga
+    come: si fa chiamare sua madre
 estratto: Il conte che domina Barovia, chiamato "il diavolo" dagli abitanti; ossessionato da Ireena.
 ---
 

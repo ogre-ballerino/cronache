@@ -2,6 +2,15 @@
 titolo: Chung
 ruolo: Sorella di Madame Jade
 stato: viva
+legami:
+  - chi: Madame Jade
+    come: sua sorella
+  - chi: Hans Traeumer
+    come: in contatto con lui per un anno
+  - chi: Rita Peacock
+    come: vive nel suo corpo
+  - chi: Qal'Lith
+    come: si nutriva di lei nel sogno
 estratto: La sorella di Madame Jade. Per un anno in contatto con Hans Traeumer, scriveva di incubi da cui non riusciva a svegliarsi. Al risveglio dal sogno è nel corpo di Rita, e Jade la riporta in Inghilterra.
 ---
 

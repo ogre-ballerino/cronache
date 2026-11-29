@@ -5,6 +5,7 @@ import EntryLayout from '../../layouts/EntryLayout.astro';
 import { ogImage } from '../../lib/og';
 import { fullPortrait } from '../../lib/portraits';
 import CharacterLoot from '../../components/CharacterLoot.astro';
+import Legami from '../../components/Legami.astro';
 import { characterMeta } from '../../lib/characters';
 import { sheetPdfName, sheetPdfUrl, sheetsByCharacter, sheetUrl } from '../../lib/schede';
 
@@ -40,5 +41,6 @@ const meta = [characterMeta(entry.data, sheet), entry.data.fazione].filter(Boole
     </p>
   )}
   <Content />
+  <Legami legami={entry.data.legami} />
   <CharacterLoot id={entry.id} />
 </EntryLayout>

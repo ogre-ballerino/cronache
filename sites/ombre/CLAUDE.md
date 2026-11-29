@@ -12,6 +12,7 @@ Companion site for *L'Equilibrio delle Ombre*, an ongoing Call of Cthulhu 7e cam
 - `personaggi/` (investigators): `professione`, `sottotitolo` (optional, shown under the name, e.g. "nel corpo di Alistair"); use the feminine `stato` forms for women.
 - `png/` (comprimari): feminine `stato` forms for women, as above.
 - `handout/` is enabled: sessions and entities link to a handout instead of repeating it.
+- `fili/` is enabled: the open questions are threads there, not a section of the overview.
 
 ## Site-specific notes
 

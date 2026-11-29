@@ -4,6 +4,11 @@ ruolo: Setta segreta
 stato: sconosciuto
 luogo: Vallaki
 tag: [setta, sospetto]
+legami:
+  - chi: Strahd von Zarovich
+    come: la loro casata, forse, un tempo lo serviva
+  - chi: Barone Vargas
+    come: seguono «un capo migliore»; hanno aperto le porte alla rivolta
 estratto: Setta incappucciata riconducibile a una casata locale, di natura ancora poco chiara.
 ---
 

@@ -3,6 +3,11 @@ titolo: Padre Lucian Petrovich
 ruolo: Sacerdote di Vallaki
 stato: morto
 luogo: Chiesa di Vallaki
+legami:
+  - chi: Ismark Kolyanovich
+    come: gli ha dato rifugio in chiesa, con Ireena
+  - chi: Erieth
+    come: l'ha ucciso durante la messa
 estratto: Sacerdote di Vallaki, rifugio di Ismark e Ireena, assassinato da Erieth su ordine del suo patrono.
 ---
 

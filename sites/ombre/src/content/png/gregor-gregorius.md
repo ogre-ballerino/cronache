@@ -4,6 +4,11 @@ ruolo: Autore delle Magische Briefe
 stato: sconosciuto
 fazione: Fraternitas Saturni
 luogo: Inveha
+legami:
+  - chi: Fraternitas Saturni
+    come: ne pubblica gli opuscoli
+  - chi: Albin Grau
+    come: compare con lui sulle Magische Briefe
 estratto: Il nome d'arte dell'editore che firma le Magische Briefe, gli opuscoli esoterici della Fraternitas Saturni. Lavora alla libreria Inveha.
 ---
 

@@ -3,6 +3,11 @@ titolo: Randolph Allen
 ruolo: Finanziatore della spedizione del 1865
 stato: morto
 luogo: New Orleans
+legami:
+  - chi: Evelyn Hayes
+    come: finanziò la sua spedizione e vi partecipò
+  - chi: Marion Allen
+    come: suo nipote
 estratto: "Collezionista di Boston appassionato di Egitto, finanziò la spedizione del 1865. Morì a New Orleans nel 1875: ufficialmente d'infarto, ma di una brutta morte."
 ---
 

@@ -2,6 +2,15 @@
 titolo: Evelyn Hayes
 ruolo: Archeologa, capo della spedizione del 1865
 stato: sconosciuto
+legami:
+  - chi: Randolph Allen
+    come: finanziò la sua spedizione
+  - chi: Hans Traeumer
+    come: linguista della spedizione
+  - chi: Simon Fairbanks
+    come: suo assistente
+  - chi: Sergei Volkov
+    come: membro della spedizione
 estratto: Archeologa, guidò la spedizione in Egitto del 1865. La sua tesi sulla tomba di Nophru-Ka e sui Grandi Antichi fu ridicolizzata dai giornali; dopo la spedizione non pubblicò più nulla.
 ---
 

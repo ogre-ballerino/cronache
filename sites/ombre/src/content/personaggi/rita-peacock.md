@@ -2,6 +2,15 @@
 titolo: Rita Peacock
 professione: Poliziotta
 stato: morta
+legami:
+  - chi: Chung
+    come: ora vive nel suo corpo
+  - chi: Qal'Lith
+    come: l'ha divorata nel sogno
+  - chi: Sergei Volkov
+    come: ne ha ritrovato le tracce nei registri militari
+  - chi: Madame Jade
+    come: divideva con lei la stanza a Berlino
 estratto: Poliziotta ossessionata dalla sorellina morta e da un fratello latitante che non è mai esistito. Muore nel sogno, e nel suo corpo ora c'è Chung.
 immagine: /images/personaggi/rita-peacock.webp
 ---

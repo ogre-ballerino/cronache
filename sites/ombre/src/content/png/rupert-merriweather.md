@@ -2,6 +2,13 @@
 titolo: Rupert Merriweather
 ruolo: Evocatore pentito
 stato: morto
+legami:
+  - chi: Bertrand Merriweather
+    come: suo figlio
+  - chi: Marion Allen
+    come: guidava le sedute alla fattoria
+  - chi: Agatha Fletcher
+    come: la lasciò ad aspettarlo sul pontile
 estratto: Un vecchio morente che affida agli investigatori la scatola con il sarcofago dorato e li supplica di cacciare l'entità che evocò in gioventù.
 ---
 

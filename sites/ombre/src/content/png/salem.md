@@ -2,6 +2,11 @@
 titolo: Salem
 ruolo: Il gatto di Agatha
 stato: sconosciuto
+legami:
+  - chi: Agatha Fletcher
+    come: la sua padrona
+  - chi: Kurt Weber
+    come: dice che il gatto è un po' suo
 estratto: Il gatto di Agatha. Nelle Terre del Sogno parla, libera Alistair e Hans e porta Agatha fuori dal sogno attraverso il portale. Poi qualcosa se ne impossessa.
 ---
 

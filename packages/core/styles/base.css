@@ -349,6 +349,22 @@ main {
   gap: 0 2.5rem;
 }
 
+/* Fili: open threads, then closed ones */
+
+.group-heading {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-sc);
+  font-variant: small-caps;
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: var(--color-rubric);
+}
+
+.card-grid + .group-heading {
+  margin-top: 2.5rem;
+}
+
 .card {
   display: block;
   padding: 1.25rem 0;
@@ -668,6 +684,26 @@ main {
 
 .loot-amount {
   font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* A character's ties: who, then how, in the margin's muted italic. */
+.entry-content .ties {
+  list-style: none;
+  padding: 0;
+}
+
+.ties li + li {
+  margin-top: 0.3rem;
+}
+
+.ties-how {
+  color: var(--color-ink-muted);
+  font-style: italic;
+}
+
+.ties-how::before {
+  content: ' — ';
+  font-style: normal;
 }
 
 /* Hovering or focusing a wikilink shows the entry's card. */

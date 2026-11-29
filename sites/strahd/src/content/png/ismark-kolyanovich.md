@@ -2,6 +2,13 @@
 titolo: Ismark Kolyanovich
 ruolo: Figlio del defunto Borgomastro del Villaggio di Barovia
 stato: vivo
+legami:
+  - chi: Ireena
+    come: sorella adottiva, che protegge
+  - chi: Kolyan Indirovich
+    come: suo padre
+  - chi: Barone Vargas
+    come: lo ha bandito da Vallaki
 estratto: Figlio di Kolyan Indirovich, ha chiesto al gruppo di scortare sua sorella Ireena fuori dal Villaggio di Barovia.
 ---
 

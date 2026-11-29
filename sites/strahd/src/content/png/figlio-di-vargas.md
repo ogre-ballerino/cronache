@@ -4,6 +4,13 @@ ruolo: Figlio segreto del Borgomastro, apprendista di magia proibita
 stato: morto
 luogo: Villa del Borgomastro
 tag: [mistero]
+legami:
+  - chi: Barone Vargas
+    come: suo padre, che lo teneva nascosto
+  - chi: Gertrude
+    come: l'ha uccisa tentando il teletrasporto
+  - chi: Artemis Baenre
+    come: lo ha interrogato e ne ha inscenato il suicidio
 estratto: Figlio segreto di Barone Vargas, scoperto a studiare magia proibita in una soffitta nascosta della villa; ucciso dal gruppo e la sua morte inscenata da suicidio.
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: new-session
-description: Turn a game-session transcript into updates to that campaign's site — writes the new session journal entry and creates/updates every character, NPC, place, handout, the campaign overview and the map it touches. Use when the user pastes a session transcript (usually Italian, often messy speech-to-text), points at a transcript file such as sites/strahd/audio/session-NN.txt, or asks to "add/process/write up the latest session".
+description: Turn a game-session transcript into updates to that campaign's site — writes the new session journal entry and creates/updates every character, NPC, place, handout, open thread, the campaign overview and the map it touches. Use when the user pastes a session transcript (usually Italian, often messy speech-to-text), points at a transcript file such as sites/strahd/audio/session-NN.txt, or asks to "add/process/write up the latest session".
 ---
 
 # New session
@@ -65,11 +65,13 @@ For each existing entity that appears again:
 - Update frontmatter that changed: `stato` (e.g. `morto`), `luogo`, `ruolo`, `estratto` if it's now misleading.
 - **Append** a paragraph describing the new development. Don't rewrite earlier history.
 - Player characters: note significant personal moments (choices, injuries, items, relationships).
+- `legami`: add a tie when this session created or revealed one that matters (an employer, a debt, a family bond, an enmity), on both entities' pages if it matters to both; reword or remove one that changed (a betrayal, a debt paid, a death on the other side is already shown by the †). A few words each, only what the group knows.
 
 ## 5. Overview and map
 
 - Update `src/content/riassunto/overview.md` only if the campaign's overall state changed meaningfully (goal reached, new faction, new region, major death). Append or adjust the relevant section; don't rewrite it.
-- Always review the overview's last section, `## Questioni aperte`: one bullet per mystery or unanswered question, `- **Short topic.** The question?`, with wikilinks, most pressing first. Add the questions this session raised; remove a bullet once play answers it (the answer lives in the session and the narrative above, so no "resolved" list); reword it if the answer is partial. Only questions the group has, or could ask from what it saw: never hint at what the reference material says, and leave out player characters' own secrets. List the changes in the report, since the user knows best what the group considers open.
+- **Open threads.** On sites with `features.fili` in `campaign.config.mjs`, the open questions live in `src/content/fili/` (frontmatter in the root `CLAUDE.md`), not in the overview. Grep `^titolo:` there with the other entities in step 1. Append a paragraph ("Nel capitolo [[<session titolo>]] …") to each thread this session moved; set `stato: chiuso` when play answers it or a debt is paid, and say how in that paragraph. Open a new file for each new mystery, debt, promise, threat or task the group took on. Same rules as below: only what the group knows or could ask, no player character's secrets. List the threads opened, moved and closed in the report.
+- On the other sites, always review the overview's last section, `## Questioni aperte`: one bullet per mystery or unanswered question, `- **Short topic.** The question?`, with wikilinks, most pressing first. Add the questions this session raised; remove a bullet once play answers it (the answer lives in the session and the narrative above, so no "resolved" list); reword it if the answer is partial. Only questions the group has, or could ask from what it saw: never hint at what the reference material says, and leave out player characters' own secrets. List the changes in the report, since the user knows best what the group considers open.
 - If the site has a map, update it as its `CLAUDE.md` describes; don't invent coordinates for new pins — list them in the report so the user can place them.
 
 ## 6. Woodcut

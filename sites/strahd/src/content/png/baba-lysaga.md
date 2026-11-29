@@ -2,6 +2,9 @@
 titolo: Baba Lysaga
 ruolo: Si professa "madre" di Strahd
 stato: vivo
+legami:
+  - chi: Strahd von Zarovich
+    come: si fa chiamare sua madre
 estratto: Figura ambigua che si fa chiamare "la madre di Strahd"; contraria ai druidi, ma di lealtà incerta.
 ---
 

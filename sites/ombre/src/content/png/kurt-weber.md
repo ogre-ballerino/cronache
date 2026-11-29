@@ -3,6 +3,17 @@ titolo: Kurt Weber
 ruolo: Antiquario
 luogo: Antiquitäten und Kuriositäten
 fazione: Barbagianni
+legami:
+  - chi: Barbagianni
+    come: ne porta il tatuaggio, ma si dice neutrale
+  - chi: Agatha Fletcher
+    come: le ha sostituito il dito con quello di una scimmia
+  - chi: Salem
+    come: dice che il gatto è un po' suo
+  - chi: Fraternitas Saturni
+    come: tra i suoi clienti
+  - chi: Anita Berber
+    come: ha usato il gruppo per verificare i suoi sospetti su di lei
 estratto: Il giovane proprietario di Antiquitäten und Kuriositäten. Sostituisce il dito perduto di Agatha con quello di una scimmia e vende lo Specchio di Luce Pura in cambio di una cortesia.
 ---
 

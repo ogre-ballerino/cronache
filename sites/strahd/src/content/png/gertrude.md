@@ -3,6 +3,9 @@ titolo: Gertrude
 ruolo: Serva della Villa del Borgomastro
 stato: morto
 luogo: Villa del Borgomastro
+legami:
+  - chi: Figlio di Vargas (nome sconosciuto)
+    come: l'ha uccisa nei suoi esperimenti
 estratto: Serva della villa, fece entrare un nobile incappucciato sconosciuto; una delle vittime dei tentativi magici del figlio di Vargas.
 ---
 

@@ -3,6 +3,11 @@ titolo: I Fratelli Banditi
 ruolo: Setta necromantica di lestofanti
 stato: sconosciuto
 luogo: Goya
+legami:
+  - chi: Padre di Artemis (nome sconosciuto)
+    come: ne hanno assaltato la casa
+  - chi: Erieth
+    come: il suo patrono vuole l'anello di uno di loro
 estratto: Tre fratelli lestofanti legati a una setta necromantica, riconoscibili da un tatuaggio sul collo; origine della missione del gruppo.
 ---
 

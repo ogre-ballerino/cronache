@@ -16,7 +16,7 @@ export default defineCampaign({
     '@fontsource/reenie-beanie/400.css',
     './src/styles/theme.css',
   ],
-  features: { handout: true, schede: 'coc7e' },
+  features: { handout: true, fili: true, schede: 'coc7e' },
   about: ogreBallerinoAbout(name),
   umami: ogreBallerinoUmami('4e1d5a17-28bf-4430-afa5-701ffe753d37'),
   footer: {
@@ -75,8 +75,8 @@ export default defineCampaign({
       description: "Il riassunto della campagna: la storia delle indagini dall'inizio alla fine.",
     },
     cerca: {
-      lede: 'Cerca tra capitoli, investigatori, comprimari, luoghi e handout.',
-      description: 'Cerca tra capitoli, investigatori, comprimari, luoghi e handout della campagna.',
+      lede: 'Cerca tra capitoli, investigatori, comprimari, luoghi, handout e fili.',
+      description: 'Cerca tra capitoli, investigatori, comprimari, luoghi, handout e fili della campagna.',
       placeholder: 'Arkham, Berlino…',
     },
   },

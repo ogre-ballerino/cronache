@@ -1,6 +1,17 @@
 ---
 titolo: Erieth
 stato: vivo
+legami:
+  - chi: Padre Lucian Petrovich
+    come: l'ha ucciso su ordine del patrono
+  - chi: I Fratelli Banditi
+    come: il patrono vuole l'anello di uno di loro
+  - chi: Artemis Baenre
+    come: gli ha confessato l'omicidio del prete
+  - chi: Tariq Cornelius
+    come: gli ha ucciso il gufo; ora sa che è un warlock
+  - chi: Madama Eva
+    come: la tratta da ciarlatana al soldo di Strahd
 estratto: Legato a un misterioso patrono a cui riferisce tramite un rituale di sangue; esegue i suoi ordini senza fare domande.
 immagine: /images/personaggi/erieth.webp
 classe: Warlock

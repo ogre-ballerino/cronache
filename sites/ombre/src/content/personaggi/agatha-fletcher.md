@@ -2,6 +2,17 @@
 titolo: Agatha Fletcher
 professione: Cartomante
 stato: viva
+legami:
+  - chi: Salem
+    come: il suo gatto, che la segue anche nei sogni
+  - chi: Rupert Merriweather
+    come: la lasciò ad aspettarlo sul pontile
+  - chi: Ordine dei Gufi
+    come: ne fuggì durante un rituale suicida
+  - chi: Kurt Weber
+    come: le ha sostituito il dito; reclama Salem
+  - chi: Albin Grau
+    come: lo ammira; ha il suo numero di telefono
 estratto: Cartomante con un passato nell'Ordine dei Gufi, qualche truffa alle spalle e un gatto, Salem, che la segue anche nei sogni. Esce dalle Terre del Sogno invecchiata di diciassette anni, e a Berlino si innamora del cinema.
 tag: [specchio di luce pura, ordine dei gufi]
 immagine: /images/personaggi/agatha-fletcher.webp

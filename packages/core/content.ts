@@ -5,7 +5,8 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import config from 'virtual:cronache/config';
 import { publicDir } from 'virtual:cronache/paths';
-import { STATI_PERSONAGGI, STATI_PNG } from './lib/status.mjs';
+import { STATI_FILI, STATI_PERSONAGGI, STATI_PNG } from './lib/status.mjs';
+import { TIPI_FILI } from './lib/fili-chapters.mjs';
 import { curlyQuotes } from './lib/wikilinks.mjs';
 import { SNAPSHOTS } from './lib/scheda/schemas';
 import { COINS } from './lib/loot.mjs';
@@ -19,6 +20,7 @@ export interface CollectionFields {
   png?: Fields;
   luoghi?: Fields;
   handout?: Fields;
+  fili?: Fields;
 }
 
 const publicFile = z
@@ -45,6 +47,11 @@ const loot = z
     oggetti: z.array(z.object({ nome: z.string().transform(curlyQuotes), chi: z.string().optional() }).strict()).default([]),
   })
   .strict();
+
+// `chi`: an entity's titolo, linked like a wikilink when it resolves; `come`: the tie, in a few words.
+const legami = z
+  .array(z.object({ chi: z.string(), come: z.string().transform(curlyQuotes) }).strict())
+  .optional();
 
 // Posted on Discord by the bot (bots/discord) before the next session: plain text, no wikilinks.
 const reminders = z
@@ -80,6 +87,7 @@ export function campaignCollections(extra: CollectionFields = {}) {
         giocatore: z.string().optional(),
         stato: z.enum(STATI_PERSONAGGI as [string, ...string[]]).default('vivo'),
         fazione: z.string().optional(),
+        legami,
       },
       extra.personaggi
     ),
@@ -90,6 +98,7 @@ export function campaignCollections(extra: CollectionFields = {}) {
         stato: z.enum(STATI_PNG as [string, ...string[]]).default('vivo'),
         fazione: z.string().optional(),
         luogo: z.string().optional(),
+        legami,
       },
       extra.png
     ),
@@ -105,6 +114,18 @@ export function campaignCollections(extra: CollectionFields = {}) {
         'handout',
         { capitolo: z.number().int().positive(), fonte: z.string().optional() },
         extra.handout
+      ),
+    }),
+    // `capitolo`: the session that opened the thread.
+    ...(config.features.fili && {
+      fili: collection(
+        'fili',
+        {
+          tipo: z.enum(TIPI_FILI as [string, ...string[]]),
+          stato: z.enum(STATI_FILI as [string, ...string[]]).default('aperto'),
+          capitolo: z.number().int().positive(),
+        },
+        extra.fili
       ),
     }),
     // Snapshots per character: src/schede/<character id>/livello-NN.json (dnd5e), capitolo-NN.json (coc7e).
