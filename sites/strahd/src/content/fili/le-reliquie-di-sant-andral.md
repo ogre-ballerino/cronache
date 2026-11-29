@@ -1,0 +1,15 @@
+---
+titolo: "Le reliquie di Sant'Andral"
+tipo: mistero
+stato: aperto
+capitolo: 7
+estratto: "Le reliquie che tenevano consacrata la chiesa di Vallaki sono ancora lì sotto, ora che la chiesa è stata profanata?"
+---
+
+Che fine hanno fatto le reliquie di Sant'Andral?
+
+Nella [[sessione-07|sessione 7]] [[Padre Lucian Petrovich]] muore durante la messa mentre tenta di fuggire con le reliquie.
+
+Nella [[sessione-15|sessione 15]] [[Don Matteor]] vuole controllare se siano ancora sotto la [[Chiesa di Vallaki]].
+
+Nella [[sessione-16|sessione 16]] rinuncia, per lasciare [[Vallaki]]; la chiesa, vista dal gufo di [[Tariq]], è un mattatoio.

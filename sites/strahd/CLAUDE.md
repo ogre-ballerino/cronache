@@ -11,6 +11,7 @@ Companion site for a Curse of Strahd (D&D 5e) campaign, at strahd.ogreballerino.
 - `personaggi/`: `classe` (e.g. "Chierico di Lathander"); `stato` is `vivo`|`morto`|`scomparso`|`ritirato`.
 - `png/`: `stato` is `vivo`|`morto`|`scomparso`|`sconosciuto`.
 - Sessions have no `stagione`.
+- `fili/` is enabled, labelled "Trame": the open questions are threads there, not a section of the overview. Threads opened in the unrecorded sessions between 05 and 06 take as `capitolo` the first recorded session that mentions them, or 6, the first after the gap.
 
 ## Site-specific notes
 

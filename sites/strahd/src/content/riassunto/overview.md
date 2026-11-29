@@ -81,21 +81,3 @@ Il gruppo scopre che [[Vallaki]] è in piena guerra civile: parte del popolo è 
 ## Ad Argynvostholt
 
 Convinto da [[Don Matteor]] a cercare il posto più vicino tra quelli indicati da [[Madama Eva]], il gruppo lascia [[Vallaki]], dove i corvi sono spariti e la [[Chiesa di Vallaki|chiesa]], sprangata da fuori, è diventata un mattatoio. Lungo la strada trova una tomba senza nome scoperchiata dall'interno. [[Argynvostholt]] è una dimora in rovina custodita da una statua di drago ormai scarica; dentro, un'ombra di drago scivola sui muri e un drago di fiamma esplode da un focolare. I cavalieri non-morti che il gruppo sperava di farsi alleati lo attaccano accecati dall'odio, rifiutando di farlo parlare con il loro comandante: il gruppo ne distrugge tre.
-
-## Questioni aperte
-
-- **I cavalieri di Argynvostholt.** Perché i cavalieri del drago, nemici di [[Strahd von Zarovich|Strahd]], attaccano chiunque? E dov'è il loro capo, un certo Vladimir, di cui aveva parlato il primo cavaliere incontrato?
-- **Il simbolo sacro di [[Argynvostholt]].** Si trova davvero in cima alla torre ottagonale? Di chi è l'ombra di drago che scivola sui muri, e chi riposa nel sarcofago della regina?
-- **L'elsa.** Chi è il nobile dai capelli neri che ha mostrato a [[Don Matteor]], e chi vuole che uccidano?
-- **Vallaki in rivolta.** Chi è il «vero» capo della città a cui obbediscono [[I Veri Nobili di Vallaki|gli incappucciati]], e dove sono stati portati i bambini rapiti dai lupi? Chi ha trasformato la [[Chiesa di Vallaki|chiesa]] in un mattatoio, e che cosa c'è teso tra le sue pareti?
-- **Gli scomparsi.** Che fine hanno fatto [[Urwin]] e [[Rictavio]]? Che cosa nascondeva il carro chiuso di Rictavio, e chi abita la [[Torre Abbandonata]]?
-- **Le reliquie di Sant'Andral.** Sono ancora custodite sotto la [[Chiesa di Vallaki]], ora che la chiesa è stata profanata?
-- **La tomba scoperchiata.** Che cosa è uscito dalla tomba senza nome lungo la strada per [[Argynvostholt]]?
-- **Il nobile incappucciato.** Chi ha lanciato a mani nude la magia di trasporto davanti al [[Figlio di Vargas (nome sconosciuto)|figlio di Vargas]], e c'entra con il bagliore viola del [[Casolare fuori Goya|casolare]]?
-- **[[P. (identità sconosciuta)|"P."]]** Chi ordinava a [[Van der Vort]] bare piene di terra, e dov'è finito il becchino?
-- **Le carte di Madama Eva.** Dove sono il tesoro dei Vistani e il bambino scomparso che ne ha la chiave (forse uno dei bambini rapiti a Vallaki, o legato al campo vistano a sud della città), il simbolo sacro custodito dal drago di pietra, la spada di luce solare nascosta all'accampamento, e chi è l'alleata dell'abbazia?
-- **Il medaglione di Sukran.** Che cosa ci faceva lo stemma di una casata quasi estinta del continente del sud al collo di un cavaliere non-morto di Barovia?
-- **Il mago pazzo del lago.** È davvero il mago che guidò i contadini contro il [[Castello Ravenloft]], sopravvissuto alla caduta nel fiume?
-- **Il cadavere con il volto di Don Matteor.** Che cosa significava, e perché solo lui lo ha visto così? E perché ora il suo legame con la sua signora si sente appannato?
-- **[[Baba Lysaga]].** «La madre di Strahd» è un'alleata contro i druidi o un'altra pedina del conte?
-- **L'invito di [[Strahd von Zarovich|Strahd]].** La lettera è ancora senza risposta: è una trappola, o davvero una via d'uscita da Barovia?

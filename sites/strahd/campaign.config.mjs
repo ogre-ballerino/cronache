@@ -13,6 +13,7 @@ export default defineCampaign({
     { href: '/personaggi/', label: 'Personaggi' },
     { href: '/png/', label: 'Png' },
     { href: '/luoghi/', label: 'Luoghi' },
+    { href: '/fili/', label: 'Trame' },
     { href: '/mappa/', label: 'Mappa' },
     { href: '/cerca/', label: 'Cerca' },
   ],
@@ -46,10 +47,18 @@ export default defineCampaign({
     slot: { start: '21:00', hours: 3 },
     letter: { title: '🦇 Una lettera dal Castello Ravenloft', footer: 'Strahd von Zarovich' },
   },
-  features: { schede: 'dnd5e' },
+  features: { fili: true, schede: 'dnd5e' },
   sections: {
     png: { lede: 'Alleati, nemici e comparse incontrate a Barovia.' },
     luoghi: { lede: 'Villaggi, castelli, foreste e altri luoghi di Barovia.' },
+    fili: {
+      label: 'Trame',
+      heading: 'Trame in sospeso',
+      lede: 'Misteri, debiti, promesse e minacce di Barovia: le trame ancora aperte, dalla più recente, e quelle già chiuse.',
+      description: 'Le trame aperte della campagna: i misteri di Barovia, i debiti da saldare, le promesse da mantenere.',
+      open: 'Aperte',
+      closed: 'Chiuse',
+    },
     cerca: { placeholder: 'Strahd, Ireena, Vallaki…' },
   },
 });
