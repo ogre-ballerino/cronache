@@ -64,7 +64,8 @@ a {
   font-family: var(--font-sc);
   font-variant: small-caps;
   font-size: 1.1rem;
-  letter-spacing: 0.06em;
+  /* Firefox sets these small caps ~9% wider than Chrome and Safari: keep the tracking light so the nav fits in all three. */
+  letter-spacing: 0.03em;
 }
 
 .masthead-kicker {
@@ -111,21 +112,21 @@ a {
   margin-top: 1.75rem;
   width: 100%;
   /* Tighter than inner pages, so the whole nav fits the masthead's column. */
-  column-gap: 1.1rem;
+  column-gap: 1rem;
   justify-content: center;
   padding: 0.6rem 0;
   border-top: 1px solid rgba(176, 144, 78, 0.3);
   border-bottom: 1px solid rgba(176, 144, 78, 0.3);
 }
 
-/* Tablets: tighter, like the masthead, so all eight entries keep to one line; below 760px the header centres. */
+/* Tablets: tighter, like the masthead, so all eight entries keep to one line; below 800px the header centres. */
 @media (max-width: 900px) {
   .site-nav {
-    column-gap: 1.1rem;
+    column-gap: 1rem;
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 800px) {
   .site-header {
     padding-top: 1.5rem;
     justify-content: center;
