@@ -11,3 +11,5 @@ Nascosto in un vicolo buio vicino alla Sprea, sotto un'insegna coperta di fuligg
 Il biglietto da visita con questo indirizzo arriva ad [[Agatha Fletcher|Agatha]] all'[[Hotel Savoy]]. Nel capitolo [[Lo specchio d'opale]] [[Kurt Weber|Kurt]] vende qui lo Specchio di Luce Pura.
 
 Il [[Der Berliner Bote|Berliner Bote]] ne pubblica un annuncio: curiosità egizie, maschere funerarie, ushabti e scritti rari. Sulla sua carta intestata arriva al Savoy la [[La lettera di Kurt Weber|lettera di Kurt Weber]] (capitolo [[La danza di Astarte]]).
+
+Nel capitolo [[Il volto nello specchio]], dopo essere sparito, il negozio è di nuovo al suo posto. Qui [[Kurt Weber|Kurt]] reclama [[Salem]], mostra ad [[Agatha Fletcher|Agatha]] una sfera di fumo nero e una statua dal corpo di leone e il volto di donna, e dà un nome alla dea della danza: [[Arakti]].

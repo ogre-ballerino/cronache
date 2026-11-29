@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Capitolo IX · Il volto nello specchio</title>
+  <link rel="stylesheet" href="og.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="cartouche">
+      <p class="number">Capitolo IX</p>
+      <h1 class="title">Il volto nello specchio</h1>
+      <p class="where">Berlino, agosto 1925</p>
+    </div>
+
+    <!-- HP's vision at Valdémar's séance: a standing mirror in the dark hotel room, a woman's face without features but the eyes in the glass, HP seen from behind -->
+    <svg class="woodcut" viewBox="0 0 1200 630" data-arte="330 110 1200 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" />
+          <feDisplacementMap in="SourceGraphic" scale="2.5" />
+        </filter>
+        <filter id="ink" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.09  0 0 0 0 0.082  9 0 0 0 -6.1" result="specks" />
+          <feComposite in="specks" in2="SourceGraphic" operator="in" result="worn" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="worn" /></feMerge>
+        </filter>
+        <clipPath id="glass"><ellipse cx="930" cy="280" rx="128" ry="196" /></clipPath>
+      </defs>
+
+      <g filter="url(#ink)">
+        <g filter="url(#cut)">
+          <rect x="-400" y="-40" width="2000" height="720" fill="#0e1715" />
+          <!-- the wallpaper, a faint damask of cut lines -->
+          <g stroke="#d8cfb6" stroke-width="0.9" fill="none" opacity="0.55">
+            <path d="M380 -40 V560 M470 -40 V560 M560 -40 V560 M650 -40 V560 M740 -40 V560 M1120 -40 V560 M1210 -40 V560 M1300 -40 V560 M1390 -40 V560 M1480 -40 V560" />
+            <path d="M425 40 l10 14 l-10 14 l-10 -14 Z M515 140 l10 14 l-10 14 l-10 -14 Z M605 40 l10 14 l-10 14 l-10 -14 Z M695 140 l10 14 l-10 14 l-10 -14 Z M1165 40 l10 14 l-10 14 l-10 -14 Z M1255 140 l10 14 l-10 14 l-10 -14 Z M1345 40 l10 14 l-10 14 l-10 -14 Z M1435 140 l10 14 l-10 14 l-10 -14 Z M425 240 l10 14 l-10 14 l-10 -14 Z M605 240 l10 14 l-10 14 l-10 -14 Z M1165 240 l10 14 l-10 14 l-10 -14 Z M1345 240 l10 14 l-10 14 l-10 -14 Z M515 340 l10 14 l-10 14 l-10 -14 Z M695 340 l10 14 l-10 14 l-10 -14 Z M1255 340 l10 14 l-10 14 l-10 -14 Z M1435 340 l10 14 l-10 14 l-10 -14 Z" />
+          </g>
+          <!-- the floorboards -->
+          <path d="M-400 560 H1600" stroke="#d8cfb6" stroke-width="2.4" />
+          <g stroke="#d8cfb6" stroke-width="1.2" fill="none">
+            <path d="M-400 590 H1600 M-400 624 H1600 M560 560 L420 680 M760 560 L700 680 M1100 560 L1160 680 M1300 560 L1420 680" />
+          </g>
+          <!-- the stand -->
+          <path d="M880 470 L840 562 M980 470 L1020 562" stroke="#d8cfb6" stroke-width="9" stroke-linecap="round" />
+          <path d="M880 470 L840 562 M980 470 L1020 562" stroke="#0e1715" stroke-width="4" stroke-linecap="round" />
+          <!-- the glass: light behind her -->
+          <g clip-path="url(#glass)" data-sky="60 520" data-left="790" data-width="290" data-seed="93" stroke="#d8cfb6" fill="none" stroke-linecap="round"></g>
+          <g clip-path="url(#glass)">
+            <circle cx="930" cy="230" r="92" fill="none" stroke="#b0904e" stroke-width="5" />
+            <circle cx="930" cy="230" r="104" fill="none" stroke="#b0904e" stroke-width="1.6" />
+            <!-- her: head, long hair and bare shoulders; no features but the eyes -->
+            <path fill="#0e1715" d="M930 168 C896 168 878 196 880 234 C882 268 876 300 864 330 C854 352 846 366 836 380 C872 372 896 360 908 344 L908 362 C870 372 836 392 818 430 C806 456 800 486 796 520 H1064 C1060 486 1054 456 1042 430 C1024 392 990 372 952 362 L952 344 C964 360 988 372 1024 380 C1014 366 1006 352 996 330 C984 300 978 268 980 234 C982 196 964 168 930 168 Z" />
+            <g stroke="#d8cfb6" stroke-width="1.1" fill="none" stroke-linecap="round">
+              <path d="M892 206 C886 250 884 300 866 344 M904 192 C896 240 896 300 884 350 M968 206 C974 250 976 300 994 344 M956 192 C964 240 964 300 976 350" />
+              <path d="M836 470 C860 452 900 446 930 446 C960 446 1000 452 1024 470" stroke-width="1.4" />
+            </g>
+            <path d="M930 196 C904 196 896 222 898 246 C900 274 914 292 930 292 C946 292 960 274 962 246 C964 222 956 196 930 196 Z" fill="none" stroke="#d8cfb6" stroke-width="1.5" />
+            <path d="M906 238 Q917 229 928 238 Q917 245 906 238 Z M932 238 Q943 229 954 238 Q943 245 932 238 Z" fill="#b0904e" />
+          </g>
+          <!-- the frame -->
+          <ellipse cx="930" cy="280" rx="128" ry="196" fill="none" stroke="#d8cfb6" stroke-width="3" />
+          <ellipse cx="930" cy="280" rx="146" ry="214" fill="none" stroke="#d8cfb6" stroke-width="2.2" />
+          <ellipse cx="930" cy="280" rx="137" ry="205" fill="none" stroke="#d8cfb6" stroke-width="1" stroke-dasharray="3 9" />
+          <path d="M930 50 C912 40 904 22 918 14 C926 24 934 24 942 14 C956 22 948 40 930 50 Z" fill="#0e1715" stroke="#d8cfb6" stroke-width="2" />
+          <path d="M930 66 V54" stroke="#d8cfb6" stroke-width="2" />
+          <!-- HP from behind: bald head, shoulders -->
+          <path fill="#0e1715" stroke="#d8cfb6" stroke-width="2.4" stroke-linejoin="round" d="M612 680 C614 600 636 556 690 540 C700 536 712 532 716 524 C702 510 698 486 700 466 C704 428 730 408 760 408 C790 408 816 428 820 466 C822 486 818 510 804 524 C808 532 820 536 830 540 C884 556 906 600 908 680 Z" />
+          <path d="M732 430 C744 418 772 416 786 428" stroke="#d8cfb6" stroke-width="1.6" fill="none" stroke-linecap="round" />
+          <path d="M700 478 C694 474 692 490 700 496 M820 478 C826 474 828 490 820 496" stroke="#d8cfb6" stroke-width="1.8" fill="none" stroke-linecap="round" />
+          <g stroke="#d8cfb6" stroke-width="1.2" fill="none" stroke-linecap="round">
+            <path d="M680 560 C672 600 668 640 666 680 M846 560 C854 600 858 640 860 680 M760 540 V680" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </main>
+  <script src="woodcut.js"></script>
+</body>
+</html>

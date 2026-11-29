@@ -17,3 +17,5 @@ Gli investigatori lo incontrano nel capitolo [[La danza di Astarte]], per una vo
 ![Ritratto in bianco e nero di un uomo con la barba folta e i capelli pettinati all'indietro, in giacca scura, panciotto e cravattino](/images/indizi/giovanni-belzoni-elegante.jpg)
 
 Belzoni in abito da sera.
+
+Nel capitolo [[Il volto nello specchio]] si siede al tavolo di [[HP Lawrence|HP]] e [[Agatha Fletcher|Agatha]] nella hall del Savoy, e dopo un po' di diffidenza reciproca propone di togliersi la maschera: anche lui ha già vissuto eventi simili, e si occupa di fermarli. Alla [[Weiße Maus]] l'aveva mandato un [[Il biglietto di Belzoni|biglietto senza firma]], nella stessa calligrafia di quelli ricevuti dal gruppo. Trova l'albergo di [[Anita Berber]] e un appuntamento con lei; al [[Museo di Etnologia]] scopre che i reperti vengono dall'[[Oasi di Siwa]], e lega la danza di Astarte ai Borboriti. Davanti ai [[I simboli di Hans|simboli del sarcofago]] riconosce una civiltà più antica degli Egizi, e si blocca su quello centrale: lo associa al Caos Strisciante, e lo ha già incontrato, in Egitto. Vorrebbe un posto sulla Mauretania, per seguire le casse.
