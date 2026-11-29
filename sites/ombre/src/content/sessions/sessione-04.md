@@ -14,7 +14,7 @@ L'indirizzo del biglietto porta a un vicolo buio vicino alla Sprea, ad [[Antiqui
 
 Dietro il bancone, un ragazzo esamina un antico astrolabio mangiando un panino. Dimostra diciassette anni, ma ha occhi troppo antichi per il suo viso, lineamenti lunghi ed eleganti, capelli neri laccati all'indietro e dita lunghe e affusolate. È [[Kurt Weber]]. "Wir sind geschlossen", dice, annoiato. [[HP Lawrence|HP]] pronuncia il nome di [[Nyarlathotep]].
 
-Mentre Kurt sta per richiudere, [[Agatha Fletcher|Agatha]] nota sul suo collo un tatuaggio a forma di gufo: imita il verso del gufo e gli fa capire di conoscere quel simbolo. Anche lei, in gioventù, ha fatto parte dell'[[Ordine dei Gufi]].
+Mentre Kurt sta per richiudere, [[Agatha Fletcher|Agatha]] nota sul suo collo un tatuaggio a forma di barbagianni, il segno dei [[Barbagianni]]: imita il verso del gufo e gli fa capire di conoscere quel mondo. Anche lei, in gioventù, ha fatto parte di un ordine, l'[[Ordine dei Gufi]].
 
 Dentro, Kurt spiega che un'aura magica protegge il negozio dai poteri maligni che si aggirano per Berlino: è un sortilegio lanciato da suo padre, morto nella Grande Guerra. Nonostante l'età parla con sicurezza di rituali, di demonologia e di società segrete dimenticate, tra grimori, pugnali cerimoniali, un carillon che suona una melodia spettrale e una bambola di pezza i cui occhi di vetro seguono gli investigatori. Dal retrobottega porta una scimmia conservata in formaldeide: le stacca un dito e lo attacca ad Agatha al posto di quello perduto. Il dito si salda, e anche quello della scimmia ricresce. La scimmia, dice, è un artefatto dal potere rigenerativo di una civiltà perduta.
 

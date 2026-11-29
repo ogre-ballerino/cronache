@@ -12,7 +12,7 @@ Mesi dopo, a [[Boston]], un uomo con gli occhiali da sole lascia a HP un bigliet
 
 ## Berlino
 
-A [[Berlino]], nell'*Antiquarium Tenebris* della [[Biblioteca di Stato Prussiana]], una biblioteca che non vuole lasciarli andare, gli investigatori leggono di Nyarlathotep e dei suoi avatar: [[Aza'ghul]], il Djinn Seduttore, e [[Qal'Lith]], la Tessitrice di Incubi. Nel caveau della banca trovano lo specchio di ossidiana in cui ognuno vede i propri morti. L'antiquario [[Kurt Weber|Kurt]], dell'[[Ordine dei Gufi]], vende loro lo Specchio di Luce Pura, in cambio di una cortesia ancora da saldare.
+A [[Berlino]], nell'*Antiquarium Tenebris* della [[Biblioteca di Stato Prussiana]], una biblioteca che non vuole lasciarli andare, gli investigatori leggono di Nyarlathotep e dei suoi avatar: [[Aza'ghul]], il Djinn Seduttore, e [[Qal'Lith]], la Tessitrice di Incubi. Nel caveau della banca trovano lo specchio di ossidiana in cui ognuno vede i propri morti. L'antiquario [[Kurt Weber|Kurt]], dei [[Barbagianni]], vende loro lo Specchio di Luce Pura, in cambio di una cortesia ancora da saldare.
 
 ## Le Terre del Sogno
 

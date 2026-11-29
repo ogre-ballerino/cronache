@@ -132,7 +132,7 @@ Ma il nome più antico, quello con cui si chiama lei stessa, è [[Arakti]]: la s
 
 > la seduzione che non si sottomette
 
-Kurt sospettava che la danza fosse un rituale in onore di Astarte, ma non pensava che fosse già così potente. Ha visto gli effetti su di loro e su altre persone a Berlino, e crede che il terzo manufatto sia più vicino di quanto pensino. Ma Arakti è circondata da un culto: non è più una singola entità, e non tutti cercano di riportare l'equilibrio. Ci sono molti giocatori su questa scacchiera. Agatha si ricorda che Kurt appartiene a un ordine che combatte i culti, e quella neutralità ostinata la innervosisce.
+Kurt sospettava che la danza fosse un rituale in onore di Astarte, ma non pensava che fosse già così potente. Ha visto gli effetti su di loro e su altre persone a Berlino, e crede che il terzo manufatto sia più vicino di quanto pensino. Ma Arakti è circondata da un culto: non è più una singola entità, e non tutti cercano di riportare l'equilibrio. Ci sono molti giocatori su questa scacchiera. Agatha si ricorda che Kurt appartiene ai [[Barbagianni]], un ordine che combatte i culti, e quella neutralità ostinata la innervosisce.
 
 ## Le domande di Kurt
 
