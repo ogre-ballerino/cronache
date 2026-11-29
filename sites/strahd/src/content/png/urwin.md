@@ -9,6 +9,10 @@ legami:
     come: suoi compari, mandati in aiuto al gruppo
   - chi: Barone Vargas
     come: i suoi corvi ne sorvegliano la villa
+  - chi: Rictavio
+    come: suo ospite, che trova sospetto
+  - chi: Don Matteor
+    come: vuole ripagargli due cavalli
 estratto: Locandiere legato a un clan di mannari-corvo, alleato prezioso ma non combattente del gruppo.
 ---
 

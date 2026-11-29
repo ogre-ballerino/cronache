@@ -1,6 +1,13 @@
 ---
 titolo: Tariq Cornelius
 stato: vivo
+legami:
+  - chi: Erieth
+    come: "lo ha scoperto a mentire: è un warlock"
+  - chi: Madama Eva
+    come: ne è affascinato, crede alle sue carte
+  - chi: Don Matteor
+    come: lo ha avvertito sui due drow
 estratto: Studioso di magia con un gufo famiglio, esperto nell'identificare oggetti magici.
 immagine: /images/personaggi/tariq.webp
 classe: Mago

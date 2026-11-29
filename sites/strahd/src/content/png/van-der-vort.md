@@ -3,6 +3,11 @@ titolo: Van der Vort
 ruolo: Becchino e costruttore di bare
 stato: scomparso
 luogo: Bottega del Becchino
+legami:
+  - chi: P. (identità sconosciuta)
+    come: gli ha commissionato bare piene di terra
+  - chi: Padre Lucian Petrovich
+    come: un punteruolo della sua bottega lo incolpa dell'omicidio
 estratto: Costruttore di bare la cui bottega custodiva le reliquie rubate e una commissione sospetta legata ai vampiri.
 ---
 

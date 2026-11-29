@@ -3,6 +3,11 @@ titolo: Kolyan Indirovich
 ruolo: Ex Borgomastro del Villaggio di Barovia
 stato: morto
 luogo: Villaggio di Barovia
+legami:
+  - chi: Ismark Kolyanovich
+    come: suo figlio
+  - chi: Ireena
+    come: sua figlia adottiva
 estratto: Borgomastro del Villaggio di Barovia, morto poco prima dell'arrivo del gruppo; una sua lettera sconsigliava ai forestieri di entrare in queste terre.
 ---
 

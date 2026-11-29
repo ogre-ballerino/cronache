@@ -1,6 +1,15 @@
 ---
 titolo: Artemis Baenre
 stato: vivo
+legami:
+  - chi: Padre di Artemis (nome sconosciuto)
+    come: suo padre, a Goya
+  - chi: Erieth
+    come: si confidano in lingua drow; ne custodisce un segreto
+  - chi: I Fratelli Banditi
+    come: si è attirato il loro odio
+  - chi: Rictavio
+    come: sembra sapere di lui più di quanto dica
 estratto: Infiltratore del gruppo, abile nel furtivo e nell'invisibilità.
 immagine: /images/personaggi/artemis.webp
 classe: Ladro

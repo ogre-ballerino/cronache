@@ -4,6 +4,13 @@ ruolo: Matrona dei Vistani, cartomante
 stato: vivo
 fazione: Vistani
 luogo: Accampamento dei Vistani
+legami:
+  - chi: Ireena
+    come: l'ha riconosciuta e non le toglie gli occhi di dosso
+  - chi: Erieth
+    come: gli rinfaccia di aver donato l'anima a qualcuno
+  - chi: Strahd von Zarovich
+    come: è stata nel suo castello, molti anni fa
 estratto: Anziana matrona dei Vistani che legge i tarocchi nella tenda più grande dell'accampamento; conosceva i nomi del gruppo prima ancora del loro arrivo.
 ---
 

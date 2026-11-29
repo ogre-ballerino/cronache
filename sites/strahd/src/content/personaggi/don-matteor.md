@@ -2,6 +2,17 @@
 titolo: Don Matteor
 classe: Chierico
 stato: vivo
+legami:
+  - chi: Barone Vargas
+    come: lo ha bandito da Vallaki
+  - chi: Ismark Kolyanovich
+    come: lo scorta e lo ha curato; bandito con lui
+  - chi: Ireena
+    come: la scorta; bandita con lui
+  - chi: Tariq Cornelius
+    come: lo ha avvertito che i due drow mentono
+  - chi: Urwin
+    come: gli deve due cavalli
 estratto: Mastro chierico del gruppo, sensibile alla magia e alle auree di morte/malvagità.
 immagine: /images/personaggi/don-matteor.webp
 ---

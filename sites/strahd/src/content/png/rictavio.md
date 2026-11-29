@@ -4,6 +4,11 @@ ruolo: Direttore di un circo ambulante (presunto)
 stato: scomparso
 luogo: Locanda di Urwin
 tag: [sospetto]
+legami:
+  - chi: Urwin
+    come: ospite della sua locanda da un mese
+  - chi: Artemis Baenre
+    come: lascia intendere di sapere molto su di lui
 estratto: Ospite della locanda da un mese, dice di dirigere un circo ambulante; il suo carro chiuso desta sospetti.
 ---
 

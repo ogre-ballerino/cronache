@@ -11,7 +11,9 @@ legami:
   - chi: Strahd von Zarovich
     come: lo odia e ne rivendica il dominio
   - chi: Don Matteor
-    come: lo ha bandito da Vallaki
+    come: lo ha bandito da Vallaki, con Ismark e Ireena
+  - chi: I Veri Nobili di Vallaki
+    come: hanno aperto le porte alla rivolta contro di lui
 estratto: Borgomastro di Vallaki, impone con violenza la "felicità di stato" e odia Strahd.
 ---
 
