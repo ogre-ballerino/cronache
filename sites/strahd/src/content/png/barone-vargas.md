@@ -3,6 +3,15 @@ titolo: Barone Vargas
 ruolo: Borgomastro di Vallaki
 stato: vivo
 luogo: Villa del Borgomastro
+legami:
+  - chi: Izek
+    come: capitano delle sue guardie
+  - chi: Figlio di Vargas (nome sconosciuto)
+    come: figlio segreto, nascosto nella soffitta della villa
+  - chi: Strahd von Zarovich
+    come: lo odia e ne rivendica il dominio
+  - chi: Don Matteor
+    come: lo ha bandito da Vallaki
 estratto: Borgomastro di Vallaki, impone con violenza la "felicità di stato" e odia Strahd.
 ---
 

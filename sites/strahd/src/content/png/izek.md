@@ -4,6 +4,11 @@ ruolo: Capitano delle guardie di Vallaki
 stato: vivo
 fazione: Guardie di Vallaki
 luogo: Villa del Borgomastro
+legami:
+  - chi: Barone Vargas
+    come: ne comanda le guardie
+  - chi: Ireena
+    come: ne è ossessionato
 estratto: Capitano delle guardie con un braccio demoniaco, ossessionato da Ireena.
 ---
 

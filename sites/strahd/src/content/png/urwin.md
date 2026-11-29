@@ -4,6 +4,11 @@ ruolo: Locandiere a Vallaki
 stato: scomparso
 fazione: Clan dei mannari-corvo
 luogo: Locanda di Urwin
+legami:
+  - chi: Govir e Savor
+    come: suoi compari, mandati in aiuto al gruppo
+  - chi: Barone Vargas
+    come: i suoi corvi ne sorvegliano la villa
 estratto: Locandiere legato a un clan di mannari-corvo, alleato prezioso ma non combattente del gruppo.
 ---
 
