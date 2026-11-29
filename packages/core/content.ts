@@ -5,7 +5,8 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import config from 'virtual:cronache/config';
 import { publicDir } from 'virtual:cronache/paths';
-import { STATI_PERSONAGGI, STATI_PNG } from './lib/status.mjs';
+import { STATI_FILI, STATI_PERSONAGGI, STATI_PNG } from './lib/status.mjs';
+import { TIPI_FILI } from './lib/fili-chapters.mjs';
 import { curlyQuotes } from './lib/wikilinks.mjs';
 import { SNAPSHOTS } from './lib/scheda/schemas';
 import { COINS } from './lib/loot.mjs';
@@ -19,6 +20,7 @@ export interface CollectionFields {
   png?: Fields;
   luoghi?: Fields;
   handout?: Fields;
+  fili?: Fields;
 }
 
 const publicFile = z
@@ -105,6 +107,18 @@ export function campaignCollections(extra: CollectionFields = {}) {
         'handout',
         { capitolo: z.number().int().positive(), fonte: z.string().optional() },
         extra.handout
+      ),
+    }),
+    // `capitolo`: the session that opened the thread.
+    ...(config.features.fili && {
+      fili: collection(
+        'fili',
+        {
+          tipo: z.enum(TIPI_FILI as [string, ...string[]]),
+          stato: z.enum(STATI_FILI as [string, ...string[]]).default('aperto'),
+          capitolo: z.number().int().positive(),
+        },
+        extra.fili
       ),
     }),
     // Snapshots per character: src/schede/<character id>/livello-NN.json (dnd5e), capitolo-NN.json (coc7e).

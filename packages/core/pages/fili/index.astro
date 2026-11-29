@@ -1,0 +1,34 @@
+---
+import { entryUrl } from '../../lib/collections.mjs';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CardGrid from '../../components/CardGrid.astro';
+import Card from '../../components/Card.astro';
+import config from 'virtual:cronache/config';
+import { getThreads, threadMeta } from '../../lib/fili';
+
+const threads = await getThreads();
+const { title, heading, lede, description, open, closed } = config.sections.fili;
+const groups = [
+  { label: open, threads: threads.filter((t) => t.entry.data.stato !== 'chiuso') },
+  { label: closed, threads: threads.filter((t) => t.entry.data.stato === 'chiuso') },
+].filter((g) => g.threads.length > 0);
+---
+<BaseLayout title={title} description={description}>
+  <h1 class="page-title">{heading}</h1>
+  <p class="page-lede">{lede}</p>
+  {groups.map((g) => (
+    <>
+      <h2 class="group-heading">{g.label}</h2>
+      <CardGrid>
+        {g.threads.map(({ entry, ultimo }) => (
+          <Card
+            href={entryUrl('fili', entry.id)}
+            title={entry.data.titolo}
+            excerpt={entry.data.estratto}
+            meta={threadMeta(entry.data, ultimo)}
+          />
+        ))}
+      </CardGrid>
+    </>
+  ))}
+</BaseLayout>

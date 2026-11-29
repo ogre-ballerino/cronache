@@ -23,6 +23,7 @@ async function metaFor(collection: string): Promise<(id: string, data: Data) => 
       png: () => data.ruolo,
       luoghi: () => join(data.tipo, data.regione),
       handout: () => data.fonte,
+      fili: () => data.tipo,
     })[collection]?.();
 }
 

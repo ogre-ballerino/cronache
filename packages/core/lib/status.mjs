@@ -6,6 +6,7 @@ const UNCERTAIN = ['scomparso', 'scomparsa', 'sconosciuto'];
 
 export const STATI_PERSONAGGI = [...ALIVE, ...DEAD, 'folle', 'scomparso', 'scomparsa', 'ritirato', 'ritirata'];
 export const STATI_PNG = [...ALIVE, ...DEAD, 'folle', 'scomparso', 'scomparsa', 'sconosciuto'];
+export const STATI_FILI = ['aperto', 'chiuso'];
 
 export const isAlive = (stato) => ALIVE.includes(stato ?? '');
 export const isDead = (stato) => DEAD.includes(stato ?? '');

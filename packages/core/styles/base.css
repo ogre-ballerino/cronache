@@ -349,6 +349,22 @@ main {
   gap: 0 2.5rem;
 }
 
+/* Fili: open threads, then closed ones */
+
+.group-heading {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-sc);
+  font-variant: small-caps;
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  color: var(--color-rubric);
+}
+
+.card-grid + .group-heading {
+  margin-top: 2.5rem;
+}
+
 .card {
   display: block;
   padding: 1.25rem 0;

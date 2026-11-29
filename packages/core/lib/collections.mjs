@@ -8,6 +8,7 @@ export const COLLECTIONS = [
   { key: 'png', section: 'png' },
   { key: 'luoghi', section: 'luoghi' },
   { key: 'handout', section: 'handout', feature: 'handout' },
+  { key: 'fili', section: 'fili', feature: 'fili' },
 ];
 
 /** @param {Record<string, boolean>} features */

@@ -2,7 +2,7 @@
 
 Monorepo of companion sites for tabletop RPG campaigns, built with Astro. One shared engine, one folder per campaign:
 
-- `packages/core/` (`@cronache/core`): the engine, an Astro integration. Content schema, wikilinks, backlinks, margin notes, layouts, components, the shared pages (diario, personaggi, png, luoghi, handout, riassunto, cerca) and `styles/base.css`.
+- `packages/core/` (`@cronache/core`): the engine, an Astro integration. Content schema, wikilinks, backlinks, margin notes, layouts, components, the shared pages (diario, personaggi, png, luoghi, handout, fili, riassunto, cerca) and `styles/base.css`.
 - `sites/<campaign>/`: one deployable site each. Only what's specific to that campaign: `src/content/`, `public/`, `campaign.config.mjs` (name, labels, nav, fonts, footer, features), `src/content.config.ts` (extra frontmatter fields), `src/styles/theme.css`, the home page and any page of its own (e.g. strahd's map), `netlify.toml`, and a `CLAUDE.md` with the campaign's specifics.
 
 - `bots/discord/` (`cronache-bot`): the campaigns' Discord bot, a Cloudflare Worker (see Technical notes).
@@ -33,6 +33,7 @@ These apply to every content edit, in every site, by hand or through a skill.
 - `png/`: `titolo`, `ruolo`, `stato`, `fazione`, `luogo`, `estratto`, `tag`.
 - `luoghi/`: `titolo`, `tipo`, `regione`, `estratto`, `tag`.
 - `handout/` (sites with `features.handout`): `titolo`, `capitolo` (number of the session where the group got it), `fonte`, `estratto`, `tag`, `immagine` only if the file exists. Body: the document as the group read it, without adding text.
+- `fili/` (sites with `features.fili`): `titolo`, `tipo` (`mistero`|`minaccia`|`debito`|`promessa`|`incarico`), `stato` (`aperto`, the default, or `chiuso`), `capitolo` (number of the session that opened it), `estratto` (the question, self-contained), `tag`. One open thread per file, titled so it doesn't collide with an entity's name ("Il culto di Har-akhti", not "Har-akhti"). Body: the question in one line, then a paragraph per development, each opening with the session's wikilink ("Nel capitolo [[…]]"): the index orders threads by the latest session linked. On these sites the thread list replaces the overview's `## Questioni aperte`.
 - `anteprima` (any collection, optional): the link-preview image, a path under `public/` (e.g. a handout photo for the session that revealed it); the build fails if the file is missing. It's shown as a large card. Without it, a page previews its `immagine` as a thumbnail; failing that, NPCs and places get a typographic card generated at build time (`/anteprime/<section>/<id>.png`, from `titolo`, `ruolo`/`tipo`, `stato`, `estratto` and the theme's tokens and fonts), and every other page the site's `images/og.png`.
 - `stato` values (`packages/core/lib/status.mjs`): characters `vivo`|`morto`|`folle`|`scomparso`|`ritirato`, NPCs `vivo`|`morto`|`folle`|`scomparso`|`sconosciuto`, each with a feminine form (`viva`, `morta`, `scomparsa`, `ritirata`) for women.
 - Filenames are the kebab-case, accent-free `titolo`. Files starting with `_` are drafts: skipped by the collections and by the wikilink slug map.
