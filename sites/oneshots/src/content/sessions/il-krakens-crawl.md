@@ -7,6 +7,7 @@ livello: 4
 fonte: Three Sheets to the Wind
 personaggi: [Euron, Tancredi, Pip, La Grande Sidra]
 esito: compiuta
+anteprima: /images/sessioni/il-krakens-crawl.png
 estratto: Sei bevute, tre pub e una notte di nebbia sull'isola di Fogbrooke. Per finire il Kraken's Crawl non basta reggere l'alcol, bisogna anche sopravvivere a quello che si annida nei locali.
 tag: [pub crawl, orrore cosmico, mare, nebbia]
 ---
