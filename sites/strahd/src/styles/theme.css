@@ -410,24 +410,24 @@ a {
 
 .map-compass-ring {
   fill: none;
-  stroke: var(--color-ink);
+  stroke: var(--color-bg);
   stroke-width: 1.5;
 }
 
 .map-compass-filled {
-  fill: var(--color-ink);
+  fill: var(--color-bg);
 }
 
 .map-compass-hollow {
-  fill: var(--color-bg);
-  stroke: var(--color-ink);
+  fill: var(--color-ink);
+  stroke: var(--color-bg);
   stroke-width: 1.2;
 }
 
 .map-compass-north {
   font-family: var(--font-display);
   font-size: 30px;
-  fill: var(--color-ink);
+  fill: var(--color-bg);
 }
 
 .map-pin-link {
