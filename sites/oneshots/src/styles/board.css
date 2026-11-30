@@ -126,6 +126,15 @@ main > .container:has(.board)::after {
   inset: 0;
 }
 
+/* The adventure's picture, printed on the notice like its frontispiece. */
+.notice-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 0.8rem;
+  border: 2px solid var(--color-ink);
+}
+
 .notice-terms {
   margin: 0;
   padding-bottom: 0.9rem;

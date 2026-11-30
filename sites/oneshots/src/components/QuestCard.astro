@@ -4,6 +4,7 @@ import Avatar from './Avatar.astro';
 import Stamp from './Stamp.astro';
 import { entryUrl } from '@cronache/core/lib/collections.mjs';
 import { toRoman, longDate } from '@cronache/core/lib/format';
+import { sessionArt } from '@cronache/core/lib/portraits';
 import { systemLabel } from '../lib/systems';
 import { partyOf } from '../lib/party';
 
@@ -13,12 +14,14 @@ interface Props {
 const { adventure } = Astro.props;
 const { numero, titolo, data, sistema, livello, estratto, esito } = adventure.data;
 const party = await partyOf(adventure);
+const art = sessionArt(adventure.id);
 const names = new Intl.ListFormat('it', { type: 'conjunction' }).format(party.map((p) => p.data.titolo));
 ---
 <article class="notice">
   {esito && <Stamp label={esito} />}
   <p class="notice-number">Avviso n° {toRoman(numero)}</p>
   <h2 class="notice-title"><a href={entryUrl('sessions', adventure.id)}>{titolo}</a></h2>
+  {art && <img class="notice-art" src={art} alt="" width="1200" height="450" loading="lazy" decoding="async" />}
   <p class="notice-terms">
     {systemLabel(sistema)}{livello && <>, livello {livello}</>}
     <br />
