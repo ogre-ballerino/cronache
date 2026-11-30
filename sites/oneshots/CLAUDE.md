@@ -16,6 +16,6 @@ Companion site for the standalone one-shots played at the Ogre Ballerino, at one
 ## Site-specific notes
 
 - An adventure's party comes from its `personaggi` (names resolved like wikilinks by `src/lib/party.ts`; an unknown name logs a `[party]` warning, fix it like an unresolved wikilink). It drives the avatars on its notice and the "Gli habitué" ranking on the home page. Characters also need a wikilink in the adventure's text to get it in their backlinks.
-- Avatars use `immagine`; without it a character gets a wax seal with their initials.
+- Avatars use `immagine`; without it a character gets a wax seal with their initials. A character whose player never sent a portrait (and won't: e.g. they left the group) gets the generic `/images/personaggi/senza-ritratto.webp` instead.
 - Adventure cards: `og/<adventure id>.html` (not `sessione-NN`), drawn like the Ogre Ballerino mascot rather than as a woodcut: flat fills, thick ink outlines, the mascot's green, pink and yellow on a night-blue ground, the title on a notice pinned over the picture. It declares `<meta name="colours" content="24">`: `pnpm og` reduces cards to 12 colours, too few for flat colours.
 - Character sheets are off: turn on `features.schede: 'dnd5e'` when the first Foundry export arrives.

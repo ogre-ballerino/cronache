@@ -4,6 +4,7 @@ classe: Warlock
 razza: Tiefling
 sistema: dnd5e
 stato: vivo
+immagine: /images/personaggi/senza-ritratto.webp
 estratto: Tiefling warlock dalla pelle nera e dalle corna alte, studioso appassionato di conoscenza e arti oscure, che non sa resistere a un libro dall'aria minacciosa.
 tag: [studioso, arti oscure]
 ---
