@@ -166,7 +166,6 @@ a {
   display: block;
   object-fit: cover;
   object-position: top;
-  filter: grayscale(1) sepia(0.55) contrast(1.15);
 }
 
 /* The cloaks would vanish into a dark page: light the portraits like a candle. */
