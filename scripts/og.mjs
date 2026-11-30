@@ -9,7 +9,8 @@
 // the place's `anteprima`.
 // A woodcut has only ink, paper, the rubric and their edges: reduced to a 12-colour
 // palette it looks the same at a quarter of a JPEG's weight (fewer colours turn the
-// rubric brown). Needs Google Chrome, ImageMagick and cwebp.
+// rubric brown). A card in flat colours asks for more with <meta name="colours" content="24">.
+// Needs Google Chrome, ImageMagick and cwebp.
 // Usage: pnpm og sites/strahd/og/sessione-16.html [more.html …]
 //        pnpm og sites/strahd/og/sessione-04.html --luogo villaggio-di-barovia
 
@@ -48,8 +49,12 @@ function screenshot(url, height, png) {
   ], { stdio: 'ignore' });
 }
 
-function quantize(png, out) {
-  execFileSync('magick', [png, '-dither', 'None', '-colors', '12', `PNG8:${out}`], { stdio: 'ignore' });
+function colours(html) {
+  return fs.readFileSync(html, 'utf8').match(/<meta name="colours" content="(\d+)"/)?.[1] ?? '12';
+}
+
+function quantize(png, out, count) {
+  execFileSync('magick', [png, '-dither', 'None', '-colors', count, `PNG8:${out}`], { stdio: 'ignore' });
 }
 
 function parse(file) {
@@ -70,12 +75,12 @@ function renderSession(file) {
 
   const card = path.join(dir, `${name}.png`);
   screenshot(url, 630, path.join(tmp, 'card.png'));
-  quantize(path.join(tmp, 'card.png'), card);
+  quantize(path.join(tmp, 'card.png'), card, colours(html));
 
   const arte = path.join(dir, `${name}-arte.webp`);
   screenshot(`${url}?arte`, 450, path.join(tmp, 'arte.png'));
-  quantize(path.join(tmp, 'arte.png'), path.join(tmp, 'arte-12.png'));
-  execFileSync('cwebp', ['-lossless', '-z', '9', path.join(tmp, 'arte-12.png'), '-o', arte], { stdio: 'ignore' });
+  quantize(path.join(tmp, 'arte.png'), path.join(tmp, 'arte-quantized.png'), colours(html));
+  execFileSync('cwebp', ['-lossless', '-z', '9', path.join(tmp, 'arte-quantized.png'), '-o', arte], { stdio: 'ignore' });
 
   console.log(card);
   console.log(arte);
@@ -98,7 +103,7 @@ function renderPlace(file, id) {
   } finally {
     fs.rmSync(page);
   }
-  quantize(path.join(tmp, 'card.png'), card);
+  quantize(path.join(tmp, 'card.png'), card, colours(html));
   fs.writeFileSync(entry, setAnteprima(fs.readFileSync(entry, 'utf8'), `/images/luoghi/${id}.png`));
   console.log(card);
   console.log(entry);
