@@ -33,7 +33,7 @@ function describe(src: string, alt: string, large: boolean): OgImage {
 }
 
 // Collections whose entries without an image get a typographic card (pages/anteprima.png.ts).
-export const CARD_COLLECTIONS = ['png', 'luoghi'] as const;
+export const CARD_COLLECTIONS = ['png', 'luoghi', 'fili', 'handout'] as const;
 
 export function entryCard(key: (typeof CARD_COLLECTIONS)[number], id: string, titolo: string): OgImage {
   const { section } = collectionByKey(key)!;

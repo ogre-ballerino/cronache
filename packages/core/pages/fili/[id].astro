@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content';
 import EntryLayout from '../../layouts/EntryLayout.astro';
-import { ogImage } from '../../lib/og';
+import { entryCard, ogImage } from '../../lib/og';
 import { getThreads, threadMeta } from '../../lib/fili';
 
 export async function getStaticPaths() {
@@ -19,7 +19,7 @@ const { Content } = await render(entry);
   tags={entry.data.tag}
   collection="fili"
   id={entry.id}
-  og={ogImage(entry.data)}
+  og={ogImage(entry.data, entryCard('fili', entry.id, entry.data.titolo))}
 >
   <Content />
 </EntryLayout>
