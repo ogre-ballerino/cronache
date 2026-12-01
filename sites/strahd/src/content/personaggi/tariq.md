@@ -8,10 +8,24 @@ legami:
     come: ne è affascinato, crede alle sue carte
   - chi: Don Matteor
     come: lo ha avvertito sui due drow
-estratto: Studioso di magia con un gufo famiglio, esperto nell'identificare oggetti magici.
+estratto: Mago e collezionista di profezie, figlio di un erudito occidentale e di una mistica d'oriente, entrato da solo nelle nebbie di Barovia inseguendo una profezia.
 immagine: /images/personaggi/tariq.webp
 classe: Mago
 ---
+
+## Prima di Barovia
+
+Tariq è figlio di due mondi. Il padre, studioso occidentale della famiglia Cornelius, gli ha dato un'educazione accademica classica; la madre, venuta dalle terre d'oriente, forse da una famiglia di astronomi o di mistici di corte, gli ha trasmesso le tradizioni mistiche del suo popolo e l'astrolabio di famiglia.
+
+Porta due nomi. Cornelius è l'identità pubblica e accademica, quella con cui firma documenti, pergamene e corrispondenza erudita. Tariq, «stella del mattino», è chi è davvero: così lo chiamano gli amici, e così si presenta nei momenti intimi o quando legge le carte.
+
+È un viaggiatore consumato dagli anni, tra i quaranta e i cinquanta, con barba e capelli striati di grigio e la pelle segnata dal sole. Veste abiti vecchi ma ben tenuti, dai ricami geometrici sbiaditi. Ovunque vada, la sua magia straniera viene guardata con sospetto.
+
+Per decenni ha attraversato continenti raccogliendo i metodi divinatori di culture diverse: carte, astrologia, ossa, rune, foglie di tè. Le carte sono il suo strumento principale, l'astrolabio quello per leggere le stelle. Annota le visioni nei suoi diari in versi criptici. Alcune profezie si sono avverate, altre lo perseguitano ancora; forse una di queste riguardava una perdita che non è riuscito a impedire.
+
+È venuto a ovest inseguendo una profezia trovata in un testo antico, convinto che fosse solo materia di studio, ed è entrato da solo nelle nebbie. A Barovia ha scoperto un'ironia crudele: chi porta il nome di una stella è intrappolato in una terra dove le stelle non si vedono mai. Le visioni, qui, arrivano più forti, più letterali e più oscure, e per la prima volta in vita sua non può sottrarsi a ciò che vede.
+
+## A Barovia
 
 Si unisce a [[Erieth]] nell'inseguimento de [[I Fratelli Banditi|i fratelli banditi]] che avevano attaccato il [[Padre di Artemis (nome sconosciuto)|padre di Artemis]] a [[Goya]], affrontandoli insieme a Erieth, [[Artemis]] e [[Don Matteor]] nello scontro che dà origine al gruppo.
 
