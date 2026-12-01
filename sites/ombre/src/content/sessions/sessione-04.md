@@ -34,6 +34,10 @@ Lo vende al gruppo insieme a un frammento di vetro levigato, come dal mare: il C
 
 Prima di rientrare all'[[Hotel Savoy]], Agatha si procura dell'oppio, convinta che aiuterà tutti a rilassarsi. Il gruppo si chiude in un'unica stanza, porte e finestre sbarrate. Agatha prepara un tè all'oppio, accende candele attorno al letto e appende la chiave della stanza al collare di Salem. Lo specchio di ossidiana va su una sedia davanti al letto; Agatha strappa una tenda e ne lega un pezzo al polso di ognuno, e si tengono a braccetto.
 
+![Incisione: un gatto nero seduto ai piedi del letto, tra le candele accese, con una chiave appesa al collare](/images/sessioni/sessione-04-salem-arte.webp)
+
+*La notte al Savoy, porte e finestre sbarrate.*
+
 Ognuno porta con sé un oggetto: HP una fotografia, Rita la pistola con le iniziali della sorella, Alistair la catenina della madre, Agatha lo Specchio di Luce Pura, Jade il diario di HP. Poi si addormentano tutti, tranne Alistair.
 
 > la chiave al collare di Salem

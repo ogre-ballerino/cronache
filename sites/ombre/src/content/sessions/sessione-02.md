@@ -26,6 +26,10 @@ La sera del 15 aprile Lawrence presenta alla [[Boston Psychoanalytic Society]] i
 
 Mentre raccoglie gli appunti, un uomo alto e magro, con cappotto scuro, cappello e occhiali da sole nonostante l'ora, gli lascia un biglietto da visita e se ne va senza una parola. Sopra c'è solo un nome, Hans, e un indirizzo.
 
+![Incisione: la sala quasi deserta, file di sedie vuote; in fondo, nella porta illuminata, la sagoma di un uomo alto e magro col cappello che se ne va; sul leggio, gli appunti e un biglietto con il nome Hans](/images/sessioni/sessione-02-sala-arte.webp)
+
+*La Boston Psychoanalytic Society, a fine serata.*
+
 ## Sopra la lavanderia
 
 L'indirizzo porta alla [[Casa di Hans Traeumer]], nel North End di [[Arkham]]: un appartamento sopra una lavanderia fatiscente, nel quartiere dei polacchi. I vicini raccontano che il vecchio [[Hans Traeumer|Hans]] è sparito da circa tre mesi e non paga l'affitto. Era riservato, viveva di lezioni di lingue e di pianoforte; prima insegnava tedesco in una modesta scuola pubblica, dove i colleghi lo ricordano fin troppo preparato per quel posto, con tutte le lingue antiche che conosceva.

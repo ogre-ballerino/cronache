@@ -22,6 +22,10 @@ HP detta a Jade qualcosa da scrivere sul suo diario. Nella pagina lei vede un id
 
 Le porte da cui sono usciti sono sparite. In fondo al corridoio c'è un interruttore; acceso, mostra un'immensa scala a chiocciola di marmo, larga una trentina di metri, senza corrimano, con gradini di mezzo metro, fatta per esseri giganteschi. Intorno non c'è nulla: solo un vuoto bianco che brilla di luce propria, e la scala che scende all'infinito. Scendono per mezz'ora. HP prende una storta e Jade, cercando di sistemarla, peggiora le cose.
 
+![Incisione: dall'alto, un'immensa scala a chiocciola senza corrimano che scende a spirale in un vuoto bianco, i giri sempre più piccoli e scuri](/images/sessioni/sessione-06-scala-arte.webp)
+
+*La scala nel vuoto.*
+
 ## Lo specchio sullo specchio
 
 Vedono tre figure. La scala finisce in un buco in un pavimento di specchio, che la riflette all'infinito. Agatha gli punta contro lo Specchio di Luce Pura, e si apre un passaggio, un tunnel di scale normali, ricoperto di muschio. Agatha porge il bastone a HP, che lo getta: lo spiraglio si richiude e da un buco nelle pareti spuntano tentacoli blu e viola, che tastano il gruppo e si posano su [[Salem]]. Salem parla.

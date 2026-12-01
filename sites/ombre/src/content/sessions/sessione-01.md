@@ -23,6 +23,10 @@ L'ultimo esperimento evocò in questo mondo una forza maligna. Invece di scaccia
 
 "Prendete la scatola", dice, indicando una scatola di metallo sul comodino. Dentro ci sono una lettera, una busta con l'atto di proprietà della fattoria, una chiave, un piccolo sarcofago dorato e un diario rilegato in pelle. Il diario copre gli anni dal '76 all'81, e racconta che nel '77 il demone è stato liberato. Il sarcofago è autentico, dell'antico Egitto, e all'interno porta incisi segni di una lingua sconosciuta. Tra i nomi che saltano fuori c'è anche il *De Vermis Mysteriis*, un libro occulto.
 
+![Incisione: dall'alto, la scatola di metallo aperta sul comodino, con dentro una lettera, una busta sigillata, una chiave, un diario rilegato in pelle e un piccolo sarcofago dorato; il coperchio è appoggiato accanto, e a sinistra pende il lenzuolo del letto](/images/sessioni/sessione-01-scatola-arte.webp)
+
+*La scatola di Rupert.*
+
 Il sarcofago apparteneva a Nophru-Ka, un usurpatore della terza dinastia, ed è legato a un genio. Fino al 1871 era rimasto nelle mani di una famiglia inglese; poi era stato rubato e non se n'era saputo più nulla. I simboli al suo interno sembrano indicare Mu e la [[Terre del Sogno|Terra dei Sogni]].
 
 Il [[Professor Rice|professor Rice]] aiuta a decifrare i geroglifici, che parlano di "Yogr Setheth", di un "figlio di Thoth" e di uno spirito di [[Nyarlathotep]]. Il genio non può fare danni, ma la luce può comunque ferirlo.

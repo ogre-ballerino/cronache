@@ -20,6 +20,10 @@ L'Appeso rovesciato: le truffe del passato, ma in positivo. La Morte rovesciata:
 
 Poi il Sole: la luce della candela cresce, dalle dita spuntano ossa e sgorga sangue. Nella carta c'è una porta. Agatha prova ad aprirla e manda avanti Salem.
 
+![Incisione: cinque tarocchi macchiati su un tavolo sotto una candela: la Torre, il Diavolo, l'Appeso e la Morte rovesciati, e il Sole con una porta al centro](/images/sessioni/sessione-05-tarocchi-arte.webp)
+
+*Le carte di Agatha.*
+
 ## Il sogno di Rita
 
 [[Rita Peacock|Rita]] è in un'[[Arkham]] sbagliata, deserta e putrescente, sotto una luce cinerea che non fa ombre, l'unica in divisa. La pistola nella fondina ha la placca scheggiata, le iniziali della sorella illeggibili. Sa che lì da qualche parte c'è suo fratello. Dai muri arriva un sussurro: "colpa", "bugia", "non c'è". Sente la voce della sorella morta e corre verso di lei, mentre le ombre cercano di afferrarla; una, più solida delle altre, scappa.
