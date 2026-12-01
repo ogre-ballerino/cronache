@@ -92,6 +92,10 @@ Poi alza lo sguardo, e nello specchio non c'è più la sua carne marcia, ma il v
 
 In quell'istante Valdémar interrompe il contatto, balza in piedi e si strofina le mani come per togliersi qualcosa di dosso, con aloni di sudore spaventosi sulla camicia. Devono andarsene, subito. Lui non li ha portati da nessuna parte, dice: è stato qualcun altro a volerlo. E se ne va, lasciando tutto aperto. Agatha gira la prima carta del mazzo: il Diavolo. Apre il mazzo a ventaglio: sono tutte il Diavolo. Corruzione, tentazione, e attenzione agli appetiti. HP lascia sul tavolo un foglio strappato dal taccuino, con un numero di telefono e la scritta *Call the Law Initiative*; Agatha si prende gli opuscoli.
 
+![Incisione: dall'alto, un tavolo rotondo con il mazzo di tarocchi aperto a ventaglio: tutte le carte sono il Diavolo, e una è girata davanti alle altre](/images/sessioni/sessione-09-diavolo-arte.webp)
+
+*Il mazzo di Valdémar.*
+
 ## Le fotografie
 
 Allo studio fotografico molte foto sono venute male, con dita davanti all'obiettivo, troppo o troppo poco flash. Quattro si leggono: Agatha con Grau, a inizio serata; il barone nel suo palchetto, scattata da vicino; Anita che balla su un tavolo, con il palco sullo sfondo, avvolta da un alone di luce, e dietro di lei il marito in abiti di scena; e la signora sulla settantina con cui HP ha passato la notte, ancora vestita, con un sorriso a cui mancano dei denti e una scollatura fatta apposta per farsi notare.

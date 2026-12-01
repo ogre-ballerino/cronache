@@ -50,6 +50,10 @@ Il documento lo procurano al [[Cabaret Schwarze Katze]], un locale fumoso illumi
 
 Nascosta nella [[Biblioteca di Stato Prussiana]], la più antica di Berlino, c'è una sezione occulta, l'*Antiquarium Tenebris*, a cui si accede da una porta di servizio mal segnalata. Le volte sono basse, la luce viene da lampade a olio, e il legno degli scaffali è scuro e contorto, come se fosse cresciuto anziché essere stato costruito.
 
+![Incisione: la navata dell'Antiquarium Tenebris, sotto volte basse; ai lati scaffali di legno scuro e contorto, come tronchi, pieni di libri; lampade a olio appese al centro](/images/sessioni/sessione-03-antiquarium-arte.webp)
+
+*L'Antiquarium Tenebris.*
+
 > Poiché qui sono gli occhi di Nyarlathotep: mille occhi fissi a mille forme. Ascolti il loro canto? È la musica del caos sfrenato, inarrestabile e onnivoro.
 
 I volumi raccontano di Nyarlathotep, il Caos Strisciante, mutaforma ingannevole dai mille avatar, indipendenti l'uno dall'altro, frammenti che prendono un'identità propria. Ne descrivono due ([[Gli avatar di Nyarlathotep|le pagine sugli avatar]]): [[Aza'ghul]], il Djinn Seduttore, legato all'anima, invisibile tranne che alla polvere di Ibn-Ghazi, che esaudisce desideri per corrompere gli uomini; e [[Qal'Lith]], la Tessitrice di Incubi, legata alla mente, progenie dimenticata di un'antica divinità egizia, che si nutre di angosce, manipola i sogni, vi intrappola le persone e si proietta nel mondo reale, e che può essere esiliata solo con un artefatto benevolo. Un terzo nome è solo citato: Xez'toth.
