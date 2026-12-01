@@ -8,6 +8,7 @@ import { enabledCollections } from './lib/collections.mjs';
 import { resolveConfig } from './config.mjs';
 import rehypeHeadingLinks from './lib/rehype-heading-links.mjs';
 import remarkWikilinks from './lib/remark-wikilinks.mjs';
+import { findImageProblems } from './lib/image-budget.mjs';
 import { findUnresolvedLinks } from './lib/wikilinks.mjs';
 
 export { defineCampaign } from './config.mjs';
@@ -74,6 +75,12 @@ function assertLinksResolve(contentDir) {
   throw new Error(`[wikilinks] ${unresolved.length} unresolved link(s):\n${list}`);
 }
 
+function assertImagesFit(imagesDir) {
+  const problems = findImageProblems(imagesDir);
+  if (problems.length === 0) return;
+  throw new Error(`[images] ${problems.length} image(s) to shrink:\n${problems.map((p) => `  ${p}`).join('\n')}`);
+}
+
 /** @param {import('./config.mjs').CampaignConfig} userConfig */
 export default function cronache(userConfig) {
   const config = resolveConfig(userConfig);
@@ -91,7 +98,10 @@ export default function cronache(userConfig) {
             ? fileURLToPath(new URL(`./assets/scheda-${config.features.schede}.pdf`, import.meta.url))
             : '',
         };
-        if (command === 'build') assertLinksResolve(paths.contentDir);
+        if (command === 'build') {
+          assertLinksResolve(paths.contentDir);
+          assertImagesFit(path.join(paths.publicDir, 'images'));
+        }
 
         updateConfig({
           trailingSlash: 'always',

@@ -57,13 +57,13 @@ Al Neues Schauspielhaus c'è una matinée, e la sala è quasi vuota: danno *Nosf
 
 HP va a piedi verso l'isola dei musei. È mercoledì, è mattina, e ci sono già gruppi di ubriachi che barcollano; dalle porte lo chiamano, e lo fermano prostitute e prostituti, alcuni giovanissimi. Su un muro, un manifesto dei moralisti:
 
-![Un manifesto in caratteri gotici: «Berlin, halt ein! Besinne Dich. Dein Tänzer ist der Tod», accanto a uno scheletro che bacia una donna incoronata mentre ballano](/images/indizi/berlino-fermati.jpg)
+![Un manifesto in caratteri gotici: «Berlin, halt ein! Besinne Dich. Dein Tänzer ist der Tod», accanto a uno scheletro che bacia una donna incoronata mentre ballano](/images/indizi/berlino-fermati.webp)
 
 > Berlino, fermati! Il tuo compagno di ballo è la morte.
 
 Tra tutti quegli stimoli HP si chiede se siano davvero usciti dalle [[Terre del Sogno]], o se la realtà ne porti ancora lo strascico. Senza accorgersene arriva davanti alla [[Galleria Nazionale]], dove oltre alla collezione permanente c'è una mostra di Otto Dix. Davanti a un suo quadro di trincea HP sente di nuovo le ossa di Antoine sotto gli stivali, l'odore del fango, il gas mostarda.
 
-![Un dipinto in bianco e nero di Otto Dix: una trincea sventrata, piena di corpi in decomposizione, con un cadavere impalato su dei pali in alto](/images/indizi/otto-dix-trincea.jpg)
+![Un dipinto in bianco e nero di Otto Dix: una trincea sventrata, piena di corpi in decomposizione, con un cadavere impalato su dei pali in alto](/images/indizi/otto-dix-trincea.webp)
 
 Il quadro di Otto Dix.
 
@@ -83,7 +83,7 @@ Fromm riconosce HP prima che HP riconosca lui: occhiali, camicia stirata e abbot
 
 La sera si ritrovano al bar dell'albergo. Il concierge porta un cilindro arrivato con la posta pneumatica: dentro c'è una busta intestata a tutti loro, anche ad Alistair e a Rita, con la filigrana di [[Antiquitäten und Kuriositäten]]. Nella [[La lettera di Kurt Weber|lettera]], [[Kurt Weber]] scrive che venerdì sera Anita Berber balla alla Weiße Maus, e che ha per loro cinque biglietti, lasciati da un cliente in conto pagamento. Tra chi frequenta certe sale, aggiunge, si pronuncia una parola: *die Übertretung*, la trasgressione.
 
-![Un biglietto nero per la Weiße Maus, con un topo bianco tra le parole: venerdì 28 agosto 1925, ore 20:30, una persona](/images/indizi/biglietto-weisse-maus.jpg)
+![Un biglietto nero per la Weiße Maus, con un topo bianco tra le parole: venerdì 28 agosto 1925, ore 20:30, una persona](/images/indizi/biglietto-weisse-maus.webp)
 
 I biglietti hanno ognuno un numero di serie diverso.
 
@@ -107,7 +107,7 @@ Venerdì sera pioviggina, e la Friedrichstraße bagnata è uno specchio nero in 
 
 In sala ci sono signori anziani mascherati, commessi viaggiatori già ubriachi, tre paramilitari in uniforme con ragazze che ridono troppo, un circolo di signore sulla cinquantina, e al tavolo accanto un uomo sulla quarantina, senza maschera, con un garofano rosso. Uno solo dei palchetti è occupato, da un uomo grasso sulla sessantina con due ragazze di trent'anni più giovani. Al bancone, da solo, siede un gigante: [[Giovanni Belzoni]].
 
-![Ritratto in bianco e nero di un uomo con la barba folta e i capelli pettinati all'indietro, in giacca scura, panciotto e cravattino](/images/indizi/giovanni-belzoni-elegante.jpg)
+![Ritratto in bianco e nero di un uomo con la barba folta e i capelli pettinati all'indietro, in giacca scura, panciotto e cravattino](/images/indizi/giovanni-belzoni-elegante.webp)
 
 Belzoni, per una volta in abito da sera.
 
@@ -119,7 +119,7 @@ Il direttore del cabaret presenta Anita Berber e suo marito, il ballerino Henri 
 
 L'uomo con il garofano si presenta: è [[Albin Grau]], l'uomo dietro *Nosferatu*. Agatha, che il film l'ha visto due giorni prima, è in estasi. Grau ammette che al botteghino è andato male, che ha scritto un seguito che nessuno girerà, e che in tutti i suoi film c'è un elemento esoterico. Agatha si fa fare un autografo e gli legge i tarocchi: per lui esce la Stella, rinascita e speranza; la seconda carta, per Hans, è la Morte. Grau le bacia la mano, e la zampa a Salem, e le offre un liquore con scaglie d'oro. HP li fotografa, con un flash che illumina il locale a giorno.
 
-![Fotografia seppiata al cabaret: un'anziana signora molto rugosa, con una maschera nera sugli occhi, si stringe al collo di un uomo stempiato in abito scuro, a viso scoperto, con un garofano all'occhiello e in mano un gatto nero con una mascherina bianca](/images/indizi/agatha-e-grau-weisse-maus.jpg)
+![Fotografia seppiata al cabaret: un'anziana signora molto rugosa, con una maschera nera sugli occhi, si stringe al collo di un uomo stempiato in abito scuro, a viso scoperto, con un garofano all'occhiello e in mano un gatto nero con una mascherina bianca](/images/indizi/agatha-e-grau-weisse-maus.webp)
 
 La fotografia di HP: Agatha, Grau e Salem alla Weiße Maus.
 

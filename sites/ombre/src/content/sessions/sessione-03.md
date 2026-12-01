@@ -60,7 +60,7 @@ Cercando di prendere un libro, Agatha perde un dito. La biblioteca sembra voler 
 
 Nella banca si respira un'aria malsana, diversa da quella della biblioteca. Una scalinata di pietra porta nel seminterrato, oltre una porta d'acciaio intagliata. Il caveau è freddo e buio, e le cassette si stendono a perdita d'occhio; superate tre serie di sbarre presidiate da guardie armate, gli investigatori arrivano alla sala più interna, dove ci sono solo una decina di cassette. La chiave apre una delle più antiche, ricoperta da una sorta di muffa spettrale.
 
-![Un disco di ossidiana nero e lucidissimo, appoggiato su un piccolo sostegno nero, che riflette la luce di una finestra](/images/indizi/specchio-ossidiana.jpg)
+![Un disco di ossidiana nero e lucidissimo, appoggiato su un piccolo sostegno nero, che riflette la luce di una finestra](/images/indizi/specchio-ossidiana.webp)
 
 *Lo specchio di ossidiana.*
 

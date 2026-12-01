@@ -2,14 +2,14 @@
 titolo: Der Berliner Bote
 capitolo: 8
 fonte: Hotel Savoy
-immagine: /images/indizi/berliner-bote.jpg
+immagine: /images/indizi/berliner-bote.webp
 estratto: Il quotidiano berlinese del 26 agosto 1925 che il concierge del Savoy offre agli investigatori, con la partenza dei reperti egizi per l'America e la prima di Astarte con Anita Berber.
 tag: [anita berber, museo di etnologia]
 ---
 
 Il giornale che il concierge dell'[[Hotel Savoy]] offre agli investigatori la mattina del risveglio.
 
-![La prima pagina del Berliner Bote del 26 agosto 1925, in caratteri gotici: notizie sul museo, cronaca nera, un ritratto di Anita Berber, politica e annunci](/images/indizi/berliner-bote.jpg)
+![La prima pagina del Berliner Bote del 26 agosto 1925, in caratteri gotici: notizie sul museo, cronaca nera, un ritratto di Anita Berber, politica e annunci](/images/indizi/berliner-bote.webp)
 
 ## Antichi tesori partono per l'America
 

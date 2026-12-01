@@ -66,7 +66,7 @@ Al ritorno il controllore li becca. HP si fa passare per il medico che accompagn
 
 ## Valdémar
 
-![Un annuncio viola e oro incorniciato da serpenti intrecciati, sotto una falce di luna raggiante: «Valdemar! Berlin · Charlottenburg · Kantstrasse 87 · III Stock. Hellseher · Astrolog · Handleser · Kartenleger». Sedute medianiche private e di gruppo, tarocchi, lettura del palmo, chiromanzia e fisionomia, guarigione spiritica, consulti riservati su affari, amore e testamenti. Riceve dal martedì al sabato, ore 15–20, su appuntamento; primo consulto 20 marchi, seduta di gruppo 5 marchi a persona. «Il primo consulto è una prova: se non vedo, non prendo nulla.» Per gli appuntamenti: portinaio della galleria, scala B](/images/indizi/annuncio-valdemar.jpg)
+![Un annuncio viola e oro incorniciato da serpenti intrecciati, sotto una falce di luna raggiante: «Valdemar! Berlin · Charlottenburg · Kantstrasse 87 · III Stock. Hellseher · Astrolog · Handleser · Kartenleger». Sedute medianiche private e di gruppo, tarocchi, lettura del palmo, chiromanzia e fisionomia, guarigione spiritica, consulti riservati su affari, amore e testamenti. Riceve dal martedì al sabato, ore 15–20, su appuntamento; primo consulto 20 marchi, seduta di gruppo 5 marchi a persona. «Il primo consulto è una prova: se non vedo, non prendo nulla.» Per gli appuntamenti: portinaio della galleria, scala B](/images/indizi/annuncio-valdemar.webp)
 
 L'annuncio di Valdémar.
 
@@ -76,7 +76,7 @@ Il suo studio è una pacchianata: una tovaglia viola a stelline, la sfera di cri
 
 Negli angoli ci sono pile di libri, e degli opuscoli freschi di stampa: le *Magische Briefe*, lettere magiche, di [[Gregor Gregorius]], dedicate alla magia degli specchi e dei cristalli, alla magia della scissione e alla magia satanica. Sulla quarta di copertina, accanto al nome dell'autore, c'è quello di Albin Grau, e in fondo l'indirizzo di una libreria esoterica, [[Inveha]]. Valdémar non conosce Grau di persona, ma sa che frequenta la libreria, e che libreria e opuscoli li pubblica una loggia, la [[Fraternitas Saturni]]: ufficialmente si occupa di diffondere la conoscenza di ciò che la scienza non sa spiegare, in realtà è un club privato di persone agiate che si divertono con i rituali, soprattutto sessuali. Il barone Grünau ne fa parte. Gregor Gregorius è il nome d'arte di un editore, e lavora alla libreria. Per Valdémar la Fraternitas è soprattutto ciondoli; ma non ha mai visto i loro rituali.
 
-![Un cerchio nero che racchiude un triangolo con il glifo di Saturno al centro e tre punti in ciascun angolo di base](/images/indizi/simbolo-fraternitas-saturni.jpg)
+![Un cerchio nero che racchiude un triangolo con il glifo di Saturno al centro e tre punti in ciascun angolo di base](/images/indizi/simbolo-fraternitas-saturni.webp)
 
 Il simbolo della Fraternitas Saturni, sugli opuscoli.
 

@@ -54,7 +54,7 @@ Body: a third-person narrative in Italian that summarises what happened, split i
 
 For each character, NPC or place that appears for the first time, create a file named after the kebab-case, accent-free title (e.g. `padre-lucian-petrovich.md`). Fields besides `titolo` are optional; fill in what is known, use `sconosciuto` for things that matter but aren't known yet.
 
-Use the fields listed in the root `CLAUDE.md` plus the site's own (its `CLAUDE.md`), for example a character's `classe` or `professione`. Leave `giocatore` out (no real names). Set `immagine: /images/personaggi/<id>.webp` only if that file exists. Whether a place was visited comes from the sessions' `luoghiVisitati`, not from the place. If the site has handouts and the group received a document, transcribe it in `handout/` and link to it.
+Use the fields listed in the root `CLAUDE.md` plus the site's own (its `CLAUDE.md`), for example a character's `classe` or `professione`. Leave `giocatore` out (no real names). Set `immagine: /images/personaggi/<id>.webp` only if that file exists. Whether a place was visited comes from the sessions' `luoghiVisitati`, not from the place. If the site has handouts and the group received a document, transcribe it in `handout/` and link to it. An image added to a page is converted to WebP first, as the root `CLAUDE.md` says (Technical notes, images in pages).
 
 Body: a short Italian paragraph with what the group knows and how they met it, linked back to the session and other entities.
 

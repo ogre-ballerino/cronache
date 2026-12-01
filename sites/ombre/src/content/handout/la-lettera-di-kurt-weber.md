@@ -2,14 +2,14 @@
 titolo: La lettera di Kurt Weber
 capitolo: 8
 fonte: Antiquitäten und Kuriositäten
-immagine: /images/indizi/lettera-di-kurt-weber.jpg
+immagine: /images/indizi/lettera-di-kurt-weber.webp
 estratto: La lettera arrivata al Savoy con la posta pneumatica, sulla carta di Antiquitäten und Kuriositäten, con cinque biglietti per Anita Berber alla Weiße Maus e una parola, die Übertretung.
 tag: [anita berber, die übertretung]
 ---
 
 Arriva all'[[Hotel Savoy]] la sera del 26 agosto 1925, in un cilindro della posta pneumatica, in una busta intestata a tutti gli investigatori, anche ad [[Alistair]] e a [[Rita Peacock|Rita]], con la filigrana di [[Antiquitäten und Kuriositäten]].
 
-![Una lettera scritta a mano su carta color crema, con l'intestazione Antiquitäten und Kuriositäten, Kunstgewerbe, Kuriosa, Bücher](/images/indizi/lettera-di-kurt-weber.jpg)
+![Una lettera scritta a mano su carta color crema, con l'intestazione Antiquitäten und Kuriositäten, Kunstgewerbe, Kuriosa, Bücher](/images/indizi/lettera-di-kurt-weber.webp)
 
 *Antiquitäten und Kuriositäten. Kunstgewerbe · Kuriosa · Bücher.*
 
@@ -25,6 +25,6 @@ Vi dico una cosa sola, e poi basterà. Tra chi frequenta certe sale si pronuncia
 
 Con ossequio, [[Kurt Weber|K. Weber]]
 
-![Un biglietto nero per la Weiße Maus, con un topo bianco tra le parole: venerdì 28 agosto 1925, ore 20:30, una persona, numero 594620](/images/indizi/biglietto-weisse-maus.jpg)
+![Un biglietto nero per la Weiße Maus, con un topo bianco tra le parole: venerdì 28 agosto 1925, ore 20:30, una persona, numero 594620](/images/indizi/biglietto-weisse-maus.webp)
 
 Uno dei cinque biglietti: ognuno ha un numero di serie diverso.
