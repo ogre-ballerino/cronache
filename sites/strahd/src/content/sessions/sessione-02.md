@@ -23,4 +23,8 @@ Durante il combattimento, un forte bagliore viola traspare dalle finestre di una
 
 Alla fine dello scontro, [[Erieth]] si accorge che al terzo fratello è stato mozzato un dito, e che un membro della setta sembra essere scomparso. [[Don Matteor]], esaminando l'aura magica lasciata dal bagliore viola, scopre che si tratta di una magia di trasporto.
 
+![Incisione: una stanza vuota dalla finestra sbarrata; sul pavimento di assi, un cerchio di segni bruciato, da cui sale un filo di fumo](/images/sessioni/sessione-02-cerchio-arte.webp)
+
+*La stanza del bagliore viola.*
+
 Calato ormai il crepuscolo, il gruppo decide di passare la notte sul posto.

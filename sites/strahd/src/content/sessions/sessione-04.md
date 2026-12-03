@@ -22,3 +22,7 @@ Decidono poi di esplorare meglio il villaggio, visitando un negozio di generi va
 ## Padre Donavich
 
 Alla chiesa il gruppo incontra [[Padre Donavich]], che rivela loro di tenere rinchiuso il figlio nel sotterraneo. Da sotto il pavimento della chiesa arrivano strani lamenti.
+
+![Incisione: una botola nel pavimento di assi, rinforzata da due bande di ferro chiodate e chiusa da una catena con un lucchetto](/images/sessioni/sessione-04-botola-arte.webp)
+
+*La botola nel pavimento della chiesa.*

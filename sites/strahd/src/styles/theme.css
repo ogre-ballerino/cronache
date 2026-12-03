@@ -586,3 +586,19 @@ a {
   --pf-border-radius: 0;
   --pf-results-gap: 1rem;
 }
+
+/* Woodcut vignettes in a session, printed in the page's own ink. */
+.entry-content img {
+  display: block;
+  max-width: min(100%, 520px);
+  height: auto;
+  margin: 2rem auto 0.5rem;
+}
+
+.entry-content p:has(> img) + p {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  text-indent: 0;
+  font-size: 1.05rem;
+  color: var(--color-ink-muted);
+}

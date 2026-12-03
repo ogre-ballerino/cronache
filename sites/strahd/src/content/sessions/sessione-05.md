@@ -23,3 +23,7 @@ Parlando con [[Padre Donavich]], il gruppo viene a conoscenza di una spedizione 
 ## La partenza per Vallaki
 
 A questo punto il gruppo si raccoglie e decide di partire alla volta di [[Vallaki]] insieme a [[Ismark Kolyanovich]] e alla sorella [[Ireena]].
+
+![Incisione: un cartello di legno al margine del villaggio, con due frecce: Vallaki da una parte, Barovia dall'altra; due corvi appollaiati sul palo](/images/sessioni/sessione-05-cartello-arte.webp)
+
+*La strada per Vallaki.*

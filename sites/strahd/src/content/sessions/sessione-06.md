@@ -19,6 +19,10 @@ Il gruppo rientra a [[Vallaki]] con il carro del [[Wizard of Wines]], accompagna
 
 [[Erieth]] entra nella locanda e parla privatamente con [[Urwin]]: si raggiunge un accordo per cui il gruppo cede apparentemente l'intero carico, ma in realtà trattiene una botte e mezza e delle bottiglie. Le botti vuote vengono ricaricate sul carro per mantenere le apparenze, e il carro viene nascosto nella stalla/colombaia di Urwin, sorvegliata dai corvi.
 
+![Incisione: la stalla-colombaia di Urwin, con le porte sbarrate a croce e una fila di corvi lungo il tetto](/images/sessioni/sessione-06-colombaia-arte.webp)
+
+*La colombaia di Urwin, dove resta nascosto il carro.*
+
 Urwin fornisce informazioni preziose su [[Rictavio]] e il suo carro chiuso (simile a quelli dei Vistani, sospetto), sulla [[Torre Abbandonata]] sulla strada per il Wizard of Wines — che sembra di nuovo abitata, con un carro simile a quello di Rictavio e attività magica rilevata — su [[Izek]], che frequenta la bottega del giocattolaio, e su [[Barone Vargas]], descritto come un "pallone gonfiato" odiato dalla gente.
 
 ## La lettera di Strahd
