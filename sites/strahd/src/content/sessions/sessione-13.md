@@ -20,6 +20,10 @@ Durante il suo turno Artemis torna a fissare le torri del [[Castello Ravenloft]]
 
 Finito il turno, sveglia Ireena — ancora intontita, ha dormito in armatura — che prende il suo posto sulla botte, e si apparta tra gli alberi per legarsi all'elsa, come gli aveva spiegato Tariq. Riconosce subito il metallo: platino, finemente lavorato, con un'impugnatura lunga da spada a due mani e una guardia elegante, senza fronzoli. Prova a parlarle, a maneggiarla con i suoi esercizi di spada, ma senza lama è soltanto un'elsa sbilanciata. Quando si immagina davanti il vampiro che lo ha quasi ucciso e lo fende, la furia torna: istinti da cacciatore, un'ira lucida come quella di un berserker. La sprona — «come posso vendicarti se resti un'elsa?» — ma la sensazione svanisce e la lama non compare. Il legame, Artemis lo sa per esperienza, non sta avvenendo.
 
+![Incisione: un'elsa senza lama brandita tra gli alberi sotto la pioggia; della lama, solo un contorno tratteggiato](/images/sessioni/sessione-13-elsa-arte.webp)
+
+*L'elsa senza lama.*
+
 ## Colazione da Madama Eva
 
 All'alba Don Matteor recita le orazioni mattutine e Tariq interpreta il volo degli uccelli: presagi ottimi, qualcosa di buono per il gruppo e qualcosa di pessimo per gli altri. Artemis racconta a Tariq ed Erieth il tentativo fallito: Tariq gli consiglia di passare più tempo con l'elsa; Erieth pensa che si risveglierà da sola contro i vampiri o vicino al castello, perché la sua unica volontà è colpire [[Strahd von Zarovich|Strahd]].
@@ -49,6 +53,10 @@ Appena superata la palude, dietro una curva, un grosso albero caduto blocca l'in
 ## L'imboscata
 
 Poi i suoni: davanti e dietro, a fonti alterne. Dal bosco su entrambi i lati escono degli zombie. E dal fango della palude, a meno di dieci metri dietro il carro, si solleva qualcosa di così ricoperto di quelle lunghe erbe che sembrano capelli: scivolando via, rivelano una creatura orrenda, grossa, avvolta in uno straccio come una vecchia coperta.
+
+![Incisione: una massa coperta di lunghe erbe simili a capelli che si solleva dall'acqua fangosa, due occhi chiari tra le ciocche](/images/sessioni/sessione-13-palude-arte.webp)
+
+*La creatura della palude.*
 
 Tariq grida a Don Matteor di spronare i cavalli e scaglia un Globo Cromatico infuocato sul tronco, mentre il gufo vi soffia sopra una vampata di fuoco: l'albero si annerisce ma regge. Erieth, nel retro del carro, si volta verso la creatura e sente un terrore improvviso, a cui resiste; si avvolge di spiriti rossastri e la colpisce con un Eldritch Blast, scagliandola indietro di qualche metro. Don Matteor evoca con l'aiuto della sua divinità un randello spirituale, che strappa un braccio allo zombie più vicino, e prova a colpire la creatura con una Fiamma Sacra, senza riuscirci.
 

@@ -36,6 +36,10 @@ Quando Artemis solleva la bambina sveglia per portarla al carro, la trova molto 
 
 Le due "bambine" corrono verso il gruppo e, attraversando una sorta di lente che ne deforma l'immagine, si rivelano due vampire guerriere. La prima artiglia Ismark ma pianta le unghie nella sponda del carro e resta incastrata; la seconda attacca Artemis, che devia metà del colpo con la scimitarra. Ireena, vedendo il fratello in pericolo, si lancia contro la vampira ma la manca. Tariq colpisce il secondo lupo con un Globo Cromatico, Artemis evoca una sfera di oscurità tra i nemici e risale sul carro, ed Erieth — che con la vista del diavolo vede anche nell'oscurità magica — scaraventa via entrambe le vampire con due Eldritch Blast.
 
+![Incisione: cinque solchi profondi di artigli nelle assi della sponda di un carro, un'unghia rimasta piantata nel legno](/images/sessioni/sessione-11-artigli-arte.webp)
+
+*La sponda del carro.*
+
 Don Matteor sprona i cavalli, supera il carro in panne passando sopra le radici e urta di striscio una delle vampire accecate; allontanandosi, la colpisce con una Fiamma Sacra. A una quarantina di metri di distanza il gruppo vede l'anziano uscire dalla sfera d'oscurità e sorridere. La sua voce risuona nitida nelle loro teste: «Sapevo che non mi avreste deluso». Poi scoppia in una fragorosa risata e si dissolve in un turbine di nebbia che vola via. Il gruppo si chiede chi fosse: forse lo stesso Strahd, anche se un espediente così da quattro soldi non sembra degno di un signore di quel rango.
 
 ## Verso l'accampamento

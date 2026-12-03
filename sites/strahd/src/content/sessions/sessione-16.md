@@ -26,11 +26,19 @@ Artemis fa strada lontano dalla via principale. Erieth vorrebbe passare a nord, 
 
 Per uscire a ovest bisogna per forza imboccare la strada principale, davanti alla chiesa. Le porte sono sprangate dall'esterno, molte vetrate sacre sono state sfondate da fuori. Artemis posa una mano sulla spalla di Don Matteor: «Vedi, Matteor? Non c'è più nessun Dio qua dentro». Artemis nota sui gradini una chiazza scura che esce da sotto la porta; Tariq manda il gufo alle vetrate in frantumi, e attraverso i suoi occhi vede il pavimento e parte dei muri coperti di sangue, pezzi di corpi sparsi per tutta la chiesa e, in fondo, qualcosa che non riesce a distinguere, teso con dei tiranti tra le pareti. «Andiamocene il prima possibile, questa città è perduta». Il gruppo china il capo in segno di rispetto e prosegue; Don Matteor spera soltanto che i due ragazzi che assistevano [[Padre Lucian Petrovich|Padre Petrovich]] abbiano avuto una sorte migliore.
 
+![Incisione: le porte della chiesa sprangate da fuori con assi inchiodate, le vetrate sfondate, una chiazza scura che esce da sotto la porta](/images/sessioni/sessione-16-chiesa-arte.webp)
+
+*La chiesa di Vallaki.*
+
 Il cancello ovest è come quello da cui erano entrati: aperto, la chiusura rotta, nessuna guardia. Stavolta però non ci sono graffi all'esterno: chiunque sia entrato, qualcuno gli ha aperto.
 
 ## Le tre tombe
 
 Dopo il ponte di pietra sul fiume Luna il gruppo svolta a sud, su un sentiero che nessuno batte da moltissimo tempo: l'erba ha vinto sulla strada. In un punto il bosco si dirada, lascia passare un po' di luce e diventa quasi meno cupo. Erieth e Don Matteor scorgono qualcosa di pietra oltre una fila di alberi; il gufo di Tariq va a vedere: tre lapidi lavorate, disposte a semicerchio, senza alcun nome. Una delle tombe ha la terra smossa, mescolata a schegge e pezzi di assi spezzate: qualcosa è uscito da lì sotto. Non ci sono tracce che portino verso la strada. Nessuno ha voglia di indagare oltre — Artemis, anzi, teme che Don Matteor voglia fermarsi a benedirle — e il gruppo affretta il passo.
+
+![Incisione: tre lapidi senza nome disposte a semicerchio; davanti alla centrale la terra smossa e assi spezzate](/images/sessioni/sessione-16-tombe-arte.webp)
+
+*Le tre tombe.*
 
 ## Argynvostholt
 
@@ -61,6 +69,10 @@ Dal fondo della villa arriva un tintinnio di pezzi d'armatura. Il gruppo si chie
 Nel salotto accanto, tra drappi di velluto lacero e mobili rovesciati, un affresco sbiadito sul soffitto raffigura draghi metallici e uccelli colorati sotto nuvole bianche. Nelle leggende i draghi metallici sono quelli buoni: forse quello di Argynvostholt era davvero un ordine di paladini. Un corridoio di casse sfasciate porta a un cancello chiuso da catena e lucchetto, oltre il quale una scaletta scende all'esterno; Artemis prova ad aprirlo, ma uno dei suoi attrezzi da scasso si spezza. Oltre c'è una stanza circolare con i resti di una mezza dozzina di letti e qualche vestito semplice, poi una cucina saccheggiata, con il pavimento coperto di utensili arrugginiti e stoviglie rotte.
 
 Nel camino annerito una pentola di ferro dondola sul suo gancio, tintinnando a scatti. Mentre gli altri la fissano, da dietro le porte chiuse sul lato opposto arriva uno stridio metallico. Artemis si sporge verso la pentola, e ne schizza fuori un pipistrello, che lui afferra al volo a mani nude. Dalle finestre della cucina si vede che il giardino dietro la villa è un cimitero. Le finestre sono strette, e Don Matteor, con la sua armatura, non ci passerebbe: o escono tutti o nessuno. Non resta che affrontare il cavaliere. Don Matteor invoca la sua signora e cura tutti.
+
+![Incisione: una pentola di ferro che dondola nel camino annerito di una cucina, un pipistrello che ne schizza fuori](/images/sessioni/sessione-16-pentola-arte.webp)
+
+*La pentola nel camino.*
 
 ## I cavalieri non-morti
 

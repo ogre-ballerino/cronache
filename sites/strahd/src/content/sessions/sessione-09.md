@@ -30,3 +30,11 @@ Procedono con cautela lungo il sentiero tra le cianfrusaglie — Tariq avanti (i
 Il sentiero termina davanti a una robusta porta di legno con un teschio intagliato e un cartello appeso: "Non va tutto bene". Da oltre la porta proviene la voce di un giovane, che sembra recitare — male — un incantesimo di teletrasporto. Un controllo arcano conferma il sospetto.
 
 Decisi a entrare, spalancano la porta di scatto: scatta una trappola runica esplosiva che li investe con una scarica elettrica (danni pesanti, in parte evitati da Erieth con un balzo indietro riflesso). Dietro la porta si rivela uno studio improvvisato ricavato nella soffitta: tavoli coperti di pergamene con diagrammi di cerchi di teletrasporto, una libreria con una collezione di scheletri di gatto, un tappeto impolverato davanti a una cassapanca — e, nell'angolo nord-ovest della stanza, tre bambini piccoli in piedi, immobili, di spalle.
+
+![Incisione: una libreria con una collezione di scheletri di gatto: teschi in fila, uno scheletro intero disteso su un ripiano](/images/sessioni/sessione-09-gatti-arte.webp)
+
+*La collezione di scheletri di gatto.*
+
+![Incisione: tre bambini piccoli in piedi nell'angolo di una soffitta, immobili, di spalle](/images/sessioni/sessione-09-bambini-arte.webp)
+
+*I tre bambini nell'angolo.*

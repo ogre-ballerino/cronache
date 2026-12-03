@@ -26,6 +26,10 @@ bottino:
 
 [[Artemis]] ed [[Erieth]] varcano il cancello di [[Vallaki]] e la prima cosa che notano, nel fango lasciato dalla pioggia appena cessata, sono decine di grosse impronte di lupo. Per strada non c'è quasi nessuno: in lontananza qualcuno attraversa di corsa e sparisce. Erieth blocca Artemis: questa non è la città sicura che hanno lasciato, e il carro con gli altri è parcheggiato troppo vicino alle mura. Tornano indietro per avvertire [[Don Matteor]]: se il caos della rivolta ha indebolito le difese, [[Strahd von Zarovich|Strahd]] potrebbe aver mandato le sue bestie in città, proprio come al [[Villaggio di Barovia]]. Le guardie, un tempo così orgogliose, non ci sono più. Don Matteor si volta verso [[Ismark Kolyanovich|Ismark]] e [[Ireena]]: se non altro, il loro esilio sembra finito.
 
+![Incisione: impronte di lupo nel fango di una strada che entra in città da un cancello aperto](/images/sessioni/sessione-15-impronte-arte.webp)
+
+*Impronte nel fango.*
+
 Si decide che Artemis ed Erieth andranno avanti da soli, senza dare nell'occhio, mentre gli altri sorvegliano il carro. Artemis vuole passare prima dalla rimessa dei carri, nella speranza di trovare un mulo o un cavallo da rubare. La staccionata è sfondata in un punto, e dentro ci sono tre carri completamente devastati; del carro di [[Rictavio]] non c'è traccia, né di alcun animale. Casse spezzate, roba portata via, e in giro diverse artigliate: un saccheggio da dilettanti, forse, ma non solo opera umana.
 
 Sono le otto di sera, ed è già buio. Dai camini di quasi tutte le case esce fumo, e attraverso qualche scuro rimasto aperto si vede la luce del fuoco: la gente è in casa, barricata.
@@ -71,6 +75,10 @@ Erieth va incontro agli altri, e Tariq gli chiede conto del gufo. «È stato un 
 In quel momento Tariq sente scattare nella mente l'Allarme del carro. Artemis, avvertito, si precipita fuori per primo — c'è di mezzo il suo vino — e gli altri lo seguono. Mentre corrono, Don Matteor racconta a Erieth ciò che ha saputo, e i due si chiedono se gli incappucciati siano legati ai nobili di cui parlava Urwin, che pare siano molto più vicini a Strahd di quanto credessero. Si alza un vento forte che raduna le nuvole proprio sopra la città: la luce della luna sparisce, le tenebre inghiottono tutto.
 
 Al carro non c'è nessuno. La tenda è stata fatta a brandelli, e il falò continua ad ardere come se il vento non esistesse. Tutt'intorno ci sono impronte di lupo, e dal bordo del carro cola un liquido rosso: un asse della botte è stato divelto e metà del vino è andato perso; delle bottiglie se ne sono salvate solo due. Artemis gira la botte per salvare il resto, poi se la prende con gli altri per aver lasciato il carro incustodito, mentre Erieth e Tariq continuano a beccarsi. Erieth è convinto che le artigliate non siano di lupi comuni, ma di lupi mannari: forse portati in città da qualcuno, o forse già lì e risvegliati. Don Matteor, che dai suoi studi conosce queste creature, sa che non sono nemiche dirette del suo credo come i non-morti, ma che più di una volta si sono schierate contro i suoi principi. Si scusa con Artemis: un drappello di una ventina di incappucciati si era avvicinato troppo, e se le voci sono vere lupi e incappucciati stanno dalla stessa parte.
+
+![Incisione: una botte con un asse divelto, il vino che cola nel fango, due bottiglie salve accanto](/images/sessioni/sessione-15-botte-arte.webp)
+
+*Il vino perduto.*
 
 Artemis travasa il vino rimasto riempiendo una botte intera; Tariq, nel frattempo, evoca un nuovo gufo. Il carro viene abbandonato: Don Matteor e Ismark si caricano in spalla la botte, oltre cento chili, e Artemis guida tutti per vicoli e strade secondarie fino alla casupola, dove arrivano sfiniti.
 

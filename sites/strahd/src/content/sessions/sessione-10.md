@@ -18,6 +18,10 @@ bottino:
 
 Nello studio segreto della soffitta, il gruppo esamina il tappeto impolverato: sotto c'è un secondo cerchio di teletrasporto disegnato peggio di quelli sulle pergamene, un evidente tentativo di replicarlo senza successo. [[Tariq]] lo riconosce e spiega agli altri come funzionano questi sigilli: una combinazione univoca di rune collega due punti fissi, ma un cerchio "usa e getta" come questo scompare dopo un solo utilizzo — solo quelli permanenti, in luoghi come templi, restano attivi. Le macchie scure sparse intorno al cerchio, ripulite alla meno peggio, non rivelano nessun pattern riconoscibile.
 
+![Incisione: il tappeto arrotolato a scoprire un cerchio di rune disegnato male sul pavimento, tra macchie scure ripulite a metà](/images/sessioni/sessione-10-cerchio-arte.webp)
+
+*Il cerchio sotto il tappeto.*
+
 Persa la speranza di completarlo o di scoprire dove porti senza un codice di destinazione noto, l'attenzione si sposta sui tre "bambini" fermi nell'angolo. [[Erieth]] ne decapita uno con un tocco della sua lama e poi un Eldritch Blast: la testa rimbalza contro il muro, confermando che si tratta di manichini di legno intagliato vestiti da scolari, non persone vere.
 
 ## L'interrogatorio
@@ -33,6 +37,10 @@ Il gruppo decide di inscenare un suicidio: impiccano il ragazzo a una trave dell
 ## Ritorno alla locanda
 
 Riuniti alla [[Locanda di Urwin]], [[Tariq]] identifica gli anelli sottratti al ragazzo — nessuno magico, ma uno reca lo stemma della casata Vallakovic — e studia il grimorio: trucchetti e incantesimi fino al quinto livello (tra cui palla di fuoco, volare e invisibilità superiore), la conferma che chi lo possedeva in origine fosse un incantatore di potere straordinario.
+
+![Incisione: un grimorio aperto su un cerchio di teletrasporto, due anelli posati sulla pagina, uno con uno stemma](/images/sessioni/sessione-10-grimorio-arte.webp)
+
+*Il grimorio e gli anelli del figlio di Vargas.*
 
 [[Artemis]] scambia intanto poche battute con [[Rictavio]], intento a un solitario alla locanda: gli blocca per gioco una carta e riceve in cambio un'allusione inquietante, un giorno voler leggere "il tuo diario, con tutte le tue avventure" — nessuno gli ha mai detto di tenerne uno.
 

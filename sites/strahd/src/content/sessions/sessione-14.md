@@ -44,6 +44,10 @@ Don Matteor confessa di non capire: quel cavaliere era animato da odio verso le 
 
 Don Matteor la stringe senza troppa convinzione: un'elsa di spada lunga, sottile e raffinata, degna di un re o di un alto nobile. La sente pulsare dal braccio fino al petto, e la stessa voce gli parla di nuovo: «Lasciami vendicare». Lo invade una rabbia fortissima e, per un istante, gli compare davanti il volto di un nobile dai tratti segnati, quasi spigolosi, con lunghi capelli neri curatissimi pettinati all'indietro; il volto si tinge di rosso, l'elsa pulsa ancora, e in lui cresce una voglia di uccidere che forse non aveva mai provato. D'istinto la lascia cadere nell'acqua.
 
+![Incisione: l'elsa caduta in una pozza sulla strada allagata, cerchi di pioggia sull'acqua](/images/sessioni/sessione-14-pozza-arte.webp)
+
+*L'elsa nella pozza.*
+
 La raccoglie con due dita, la ripulisce con un lembo del mantello e la porge di nuovo ad Artemis: è la stessa rabbia del cavaliere, dice, un odio rivolto contro i loro nemici, che però non ha risparmiato nemmeno loro; forse non è il dono che cercavano, ma in questa terra bisogna scendere a compromessi. Artemis però non la riprende: con lui la spada non parla più, nelle sue mani è solo un pezzo di metallo sbilanciato. Se Tariq ha ragione e [[Madama Eva|la vecchia]] ha detto il giusto, servirà a quello che è necessario — e ora sembra aver scelto Don Matteor. Lui la avvolge in una camicia e la ripone nel proprio bagaglio, promettendo di studiarla con calma.
 
 ## Verso Vallaki a piedi

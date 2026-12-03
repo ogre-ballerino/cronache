@@ -20,6 +20,10 @@ Davanti alla tenda più grande dell'[[Accampamento dei Vistani]] montano la guar
 
 Dentro, fiamme magiche gettano una luce rossastra su un tavolino basso coperto di velluto nero, dove una figura curva scruta una sfera di cristallo. La sua voce crepita come erbacce secche: «Finalmente siete arrivati». Chiama ciascuno per nome e indica quattro cuscini già pronti. [[Erieth]], che resta in piedi e la apostrofa come «vecchia», si sente rispondere che non è di buon auspicio rivolgersi così a una matrona vistana: lei è [[Madama Eva]]. [[Artemis]] si scusa per l'irruenza e le offre una bottiglia di quello buono.
 
+![Incisione: una sfera di cristallo su un tavolino di velluto nero, tra due fiamme magiche](/images/sessioni/sessione-12-sfera-arte.webp)
+
+*La sfera di Madama Eva.*
+
 Erieth taglia corto: non gli interessa il destino, vuole solo sapere come andarsene da Barovia, e si dice che i Vistani usino una pozione. Eva risponde che molte cose si dicono in queste terre, non tutte vere, e che l'andare e il venire sono misteri che ognuno deve risolvere da sé. A Tariq, che le confida di avere le divinazioni come bloccate da quando è a Barovia, spiega che [[Strahd von Zarovich|Strahd]] e le nebbie che lo circondano possono produrre effetti del genere. Poi, invece di rispondere alle domande, estrae dalle cianfrusaglie alle sue spalle un mazzo di tarocchi.
 
 ## La lettura dei tarocchi
@@ -67,6 +71,10 @@ Ismark e Ireena, rimasti al carro, sono a disagio. Ismark propone di tornare a c
 Approfittando della discussione, Don Matteor lancia di nascosto un rituale di Individuazione del Magico e scopre due oggetti luminosi: uno in una delle tende, l'altro in un carro. Artemis pratica un piccolo taglio sul retro della tenda e, con la sua vista drow, scorge un Vistano che russa ubriaco, panni e attrezzi, e due bauletti proprio dove Don Matteor ha indicato l'aura.
 
 Al carro ci pensa Artemis. Scivolando tra le ombre del falò senza farsi notare, scassina la porticina posteriore, entra e apre la serratura ben più robusta di un bauletto rinforzato. Dentro ci sono un sacchetto con cento monete d'argento, che lascia dove sono per non lasciarsi guidare dall'avidità, e un oggetto pesante avvolto in uno straccio: l'elsa di una spada, senza lama, di fattura antica e raffinatissima, forse appartenuta a un nobile. La prende, richiude tutto e si allontana verso il fiume.
+
+![Incisione: l'elsa di una spada senza lama in un bauletto aperto, sullo straccio che la avvolgeva, e una luce che ne emana](/images/sessioni/sessione-12-elsa-arte.webp)
+
+*L'elsa nel bauletto.*
 
 Erieth, intanto, allontana Don Matteor, si avvolge nelle ombre fino a diventare invisibile ed entra nella tenda: il Vistano dorme immerso nel tanfo di vino, il bauletto è chiuso e la chiave sembra pendere da una corda al collo dell'uomo. Erieth rinuncia e torna fuori.
 
