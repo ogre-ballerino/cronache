@@ -8,8 +8,9 @@
 // block, the place in the cartouche, into public/images/luoghi/<id>.png, and sets it as
 // the place's `anteprima`.
 // A woodcut has only ink, paper, the rubric and their edges: reduced to a 12-colour
-// palette it looks the same at a quarter of a JPEG's weight (fewer colours turn the
-// rubric brown). A card in flat colours asks for more with <meta name="colours" content="24">.
+// palette it looks the same at a quarter of a JPEG's weight. The quantizer would blend
+// the rubric's few pixels into a brown, so the --rubric of the kit's og.css is pinned
+// into the palette. A card in flat colours asks for more with <meta name="colours" content="24">.
 // Needs Google Chrome, ImageMagick and cwebp.
 // Usage: pnpm og sites/strahd/og/sessione-16.html [more.html …]
 //        pnpm og sites/strahd/og/sessione-04.html --luogo villaggio-di-barovia
@@ -53,8 +54,21 @@ function colours(html) {
   return fs.readFileSync(html, 'utf8').match(/<meta name="colours" content="(\d+)"/)?.[1] ?? '12';
 }
 
-function quantize(png, out, count) {
-  execFileSync('magick', [png, '-dither', 'None', '-colors', count, `PNG8:${out}`], { stdio: 'ignore' });
+function rubric(html) {
+  const css = path.join(path.dirname(html), 'og.css');
+  return fs.existsSync(css) ? fs.readFileSync(css, 'utf8').match(/--rubric:\s*(#[0-9a-f]{6})/i)?.[1] : undefined;
+}
+
+function quantize(png, out, html) {
+  const count = Number(colours(html));
+  const pinned = rubric(html);
+  if (!pinned) {
+    execFileSync('magick', [png, '-dither', 'None', '-colors', String(count), `PNG8:${out}`], { stdio: 'ignore' });
+    return;
+  }
+  const palette = path.join(tmp, 'palette.png');
+  execFileSync('magick', [png, '-dither', 'None', '-colors', String(count - 1), '-unique-colors', '(', '-size', '1x1', `xc:${pinned}`, ')', '+append', palette], { stdio: 'ignore' });
+  execFileSync('magick', [png, '-dither', 'None', '-remap', palette, `PNG8:${out}`], { stdio: 'ignore' });
 }
 
 function parse(file) {
@@ -75,11 +89,11 @@ function renderSession(file) {
 
   const card = path.join(dir, `${name}.png`);
   screenshot(url, 630, path.join(tmp, 'card.png'));
-  quantize(path.join(tmp, 'card.png'), card, colours(html));
+  quantize(path.join(tmp, 'card.png'), card, html);
 
   const arte = path.join(dir, `${name}-arte.webp`);
   screenshot(`${url}?arte`, 450, path.join(tmp, 'arte.png'));
-  quantize(path.join(tmp, 'arte.png'), path.join(tmp, 'arte-quantized.png'), colours(html));
+  quantize(path.join(tmp, 'arte.png'), path.join(tmp, 'arte-quantized.png'), html);
   execFileSync('cwebp', ['-lossless', '-z', '9', path.join(tmp, 'arte-quantized.png'), '-o', arte], { stdio: 'ignore' });
 
   console.log(card);
@@ -103,7 +117,7 @@ function renderPlace(file, id) {
   } finally {
     fs.rmSync(page);
   }
-  quantize(path.join(tmp, 'card.png'), card, colours(html));
+  quantize(path.join(tmp, 'card.png'), card, html);
   fs.writeFileSync(entry, setAnteprima(fs.readFileSync(entry, 'utf8'), `/images/luoghi/${id}.png`));
   console.log(card);
   console.log(entry);
