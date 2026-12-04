@@ -76,7 +76,7 @@ function versatileText(weapon, base) {
   const dice = base.formula.match(/(\d+)d(\d+)/);
   if (!dice) return '';
   const own = weapon.system.damage?.versatile ?? {};
-  return damageText(base.formula.replace(dice[0], `${own.number || dice[1]}d${own.denomination || STEP_UP[dice[2]]}`), base.types);
+  return damageText(base.formula.replace(dice[0], `${own.number || dice[1]}d${own.denomination || STEP_UP[dice[2]]}`));
 }
 
 function attacks(actor, derived) {

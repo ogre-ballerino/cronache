@@ -186,7 +186,7 @@ describe('feature uses', () => {
       derivedItems: { longsword: { attacks: [{ toHit: 2, damage: [{ formula: '1d8 - 1', types: ['slashing'] }] }] } },
     });
     const attack = fromFoundry(actor, { data: '2026-11-24' }).attacchi.find((a) => a.nome === 'Longsword');
-    assert.deepEqual(attack, { nome: 'Longsword', bonus: 2, danni: '1d8-1 slashing (1d10-1 slashing two-handed)' });
+    assert.deepEqual(attack, { nome: 'Longsword', bonus: 2, danni: '1d8-1 slashing (1d10-1 two-handed)' });
   });
 });
 

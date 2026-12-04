@@ -1,0 +1,53 @@
+// A session's d20 rolls (from scripts/foundry.mjs) summed up per character,
+// and Madama Eva's awards, ported from the old n8n dice bot. Only natural
+// faces count, so modifiers don't matter.
+
+const MIN_ROLLS = 10;
+const MIN_ROLLS_FOR_AVERAGE = 5;
+const LOW_FACE = 5;
+const MIN_LOW_STREAK = 3;
+
+/**
+ * @param {{ chi: string, naturale: number }[]} rolls in the order they were rolled
+ * @returns {{ chi: string, tiri: number, media: number, venti: number, uno: number, serieNera: number }[] | null}
+ *   null when there are too few rolls to call it a session
+ */
+export function diceStats(rolls) {
+  if (rolls.length < MIN_ROLLS) return null;
+  const byCharacter = new Map();
+  for (const { chi, naturale } of rolls) {
+    const s = byCharacter.get(chi) ?? { chi, tiri: 0, somma: 0, venti: 0, uno: 0, serie: 0, serieNera: 0 };
+    s.tiri += 1;
+    s.somma += naturale;
+    if (naturale === 20) s.venti += 1;
+    if (naturale === 1) s.uno += 1;
+    s.serie = naturale <= LOW_FACE ? s.serie + 1 : 0;
+    s.serieNera = Math.max(s.serieNera, s.serie);
+    byCharacter.set(chi, s);
+  }
+  return [...byCharacter.values()]
+    .map(({ chi, tiri, somma, venti, uno, serieNera }) => ({ chi, tiri, media: Math.round((somma / tiri) * 10) / 10, venti, uno, serieNera }))
+    .sort((a, b) => b.media - a.media);
+}
+
+// Ties share an award; one nobody earned (no nat 20s, no streak of 3) is null.
+function award(candidates, value, { lowest = false, minimum = 1 } = {}) {
+  if (!candidates.length) return null;
+  const values = candidates.map(value);
+  const best = lowest ? Math.min(...values) : Math.max(...values);
+  if (!lowest && best < minimum) return null;
+  return { chi: candidates.filter((c) => value(c) === best).map((c) => c.chi), valore: best };
+}
+
+/** @param {NonNullable<ReturnType<typeof diceStats>>} stats */
+export function diceAwards(stats) {
+  const regulars = stats.filter((s) => s.tiri >= MIN_ROLLS_FOR_AVERAGE);
+  const averages = regulars.length >= 2;
+  return {
+    fortunato: averages ? award(regulars, (s) => s.media) : null,
+    maledetto: averages ? award(regulars, (s) => s.media, { lowest: true }) : null,
+    venti: award(stats, (s) => s.venti),
+    uno: award(stats, (s) => s.uno),
+    serieNera: award(stats, (s) => s.serieNera, { minimum: MIN_LOW_STREAK }),
+  };
+}

@@ -3,19 +3,25 @@
 // Foundry derives at runtime (saves, skills, AC, HP, spell DC, attack bonuses,
 // slots, uses), so effects, feats and multiclassing come out as Foundry has them.
 // Exports the selected tokens' characters, or every player-owned character.
+// `pnpm foundry schede` runs this same code headless and takes the data it returns.
 
 const actors = canvas.tokens?.controlled.map((t) => t.actor).filter((a) => a?.type === 'character') ?? [];
 const targets = actors.length ? actors : game.actors.filter((a) => a.type === 'character' && a.hasPlayerOwner);
 const save = foundry.utils.saveDataToFile ?? saveDataToFile;
 const number = (v) => (Number.isFinite(Number(v)) && v !== '' && v !== null ? Number(v) : null);
 
-for (const actor of targets) {
+const exported = targets.map((actor) => ({ ...actor.toObject(), cronache: derivedValues(actor) }));
+if (globalThis.cronacheHeadless) return exported;
+for (const data of exported) save(JSON.stringify(data, null, 2), 'text/json', `fvtt-Actor-${data.name.slugify()}-${data._id}.json`);
+ui.notifications.info(`Cronache: ${exported.length} character(s) exported.`);
+
+function derivedValues(actor) {
   const s = actor.system;
   const movement = s.attributes.movement ?? {};
   const senses = s.attributes.senses ?? {};
   const ranges = senses.ranges ?? senses;
   const spells = s.spells ?? {};
-  const cronache = {
+  return {
     systemVersion: game.system.version,
     prof: s.attributes.prof,
     abilities: Object.fromEntries(
@@ -40,10 +46,7 @@ for (const actor of targets) {
     pact: spells.pact?.max ? { level: spells.pact.level, max: spells.pact.max } : null,
     items: Object.fromEntries(actor.items.map((item) => [item.id, itemValues(item)]).filter(([, v]) => v)),
   };
-  const data = { ...actor.toObject(), cronache };
-  save(JSON.stringify(data, null, 2), 'text/json', `fvtt-Actor-${actor.name.slugify()}-${actor.id}.json`);
 }
-ui.notifications.info(`Cronache: ${targets.length} character(s) exported.`);
 
 function itemValues(item) {
   const uses = number(item.system.uses?.max);
