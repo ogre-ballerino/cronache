@@ -1,5 +1,5 @@
 // A session's d20 rolls (from scripts/foundry.mjs) summed up per character,
-// and Madama Eva's awards, ported from the old n8n dice bot. Only natural
+// and the awards the old n8n dice bot handed out. Only natural
 // faces count, so modifiers don't matter.
 
 const MIN_ROLLS = 10;
@@ -50,4 +50,24 @@ export function diceAwards(stats) {
     uno: award(stats, (s) => s.uno),
     serieNera: award(stats, (s) => s.serieNera, { minimum: MIN_LOW_STREAK }),
   };
+}
+
+const decimal = (n) => String(n).replace('.', ',');
+
+const AWARDS = [
+  ['fortunato', 'Il più fortunato', (v) => `media ${decimal(v)}`],
+  ['maledetto', 'Il più maledetto', (v) => `media ${decimal(v)}`],
+  ['venti', 'Più 20 naturali', (v) => String(v)],
+  ['uno', 'Più 1 naturali', (v) => String(v)],
+  ['serieNera', 'La serie nera', (v) => `${v} tiri da 5 in giù di fila`],
+];
+
+/**
+ * The awards as players read them, on the site and on Discord.
+ * @param {NonNullable<ReturnType<typeof diceStats>>} stats
+ * @returns {{ titolo: string, chi: string[], valore: string }[]}
+ */
+export function awardList(stats) {
+  const awards = diceAwards(stats);
+  return AWARDS.flatMap(([key, titolo, format]) => (awards[key] ? [{ titolo, chi: awards[key].chi, valore: format(awards[key].valore) }] : []));
 }

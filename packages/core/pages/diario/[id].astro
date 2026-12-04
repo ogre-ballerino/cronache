@@ -3,6 +3,7 @@ import { entryUrl } from '../../lib/collections.mjs';
 import { getCollection, render } from 'astro:content';
 import config from 'virtual:cronache/config';
 import EntryLayout from '../../layouts/EntryLayout.astro';
+import SessionDice from '../../components/SessionDice.astro';
 import SessionLoot from '../../components/SessionLoot.astro';
 import { ogImage } from '../../lib/og';
 import { imageSize, sessionArt } from '../../lib/portraits';
@@ -33,6 +34,7 @@ const artSize = art ? imageSize(art) : undefined;
   {art && <img slot="header" class="entry-frontispiece" src={art} alt="" width={artSize?.width} height={artSize?.height} />}
   <Content />
   <SessionLoot loot={entry.data.bottino} />
+  <SessionDice dice={entry.data.dadi} />
   <nav slot="after" class="entry-pager" aria-label={config.labels.otherSessions}>
     {prev && (
       <a href={entryUrl('sessions', prev.id)}>&larr; {toRoman(prev.data.numero)}. {prev.data.titolo}</a>

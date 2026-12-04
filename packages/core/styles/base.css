@@ -818,6 +818,63 @@ main {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
+/* The session's dice: closed, small and muted, a curiosity after the story. */
+.dice {
+  margin: 3rem 0 0;
+  font-size: 0.95rem;
+  text-align: left;
+  color: var(--color-ink-muted);
+  hyphens: manual;
+}
+
+.dice summary {
+  cursor: pointer;
+  font-family: var(--font-sc);
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.dice table {
+  margin: 1rem auto 0;
+  border-collapse: collapse;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.dice th,
+.dice td {
+  padding: 0.15rem 0.6rem;
+  font-weight: 400;
+}
+
+.dice th[scope='row'] {
+  text-align: left;
+}
+
+.dice td {
+  text-align: right;
+}
+
+.dice thead th {
+  border-bottom: 1px solid var(--color-hairline);
+  font-family: var(--font-sc);
+}
+
+.dice th a {
+  color: inherit;
+}
+
+.entry-content .dice-awards {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.dice-award {
+  font-style: italic;
+}
+
 /* A character's ties: who, then how, in the margin's muted italic. */
 .entry-content .ties {
   list-style: none;

@@ -53,6 +53,9 @@ import { SHEET_TEXT } from './lib/scheda/text.mjs';
  *   sessions whose time was never set with `/next`; without it, they're all-day events.
  * @property {{ title: string, footer: string }} [letter]
  *   The letter posted the day before the next session (the latest session's `promemoria.lettera`); without it, no letter.
+ * @property {{ title: string, footer: string }} [dice]
+ *   The dice awards posted at 10:00 the morning after a session with `dadi` is published, with its `dadi.discorso`;
+ *   without it, no awards.
  */
 
 const defaults = {
@@ -63,6 +66,7 @@ const defaults = {
     otherSessions: 'Altre sessioni',
     loot: 'Bottino',
     lootTaken: 'Bottino raccolto',
+    dice: 'I dadi della serata',
     ties: 'Legami',
     nextSession: 'Prossima sessione',
     followCalendar: 'Segui il calendario',

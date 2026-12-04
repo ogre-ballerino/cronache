@@ -1,0 +1,41 @@
+---
+import config from 'virtual:cronache/config';
+import { contentDir } from 'virtual:cronache/paths';
+import { awardList } from '../lib/dadi.mjs';
+import { getSlugMap, normalize } from '../lib/wikilinks.mjs';
+
+interface Props {
+  dice?: { personaggi: { chi: string; tiri: number; media: number; venti: number; uno: number; serieNera: number }[] };
+}
+const { dice } = Astro.props;
+const slugMap = getSlugMap(contentDir);
+const link = (chi: string) => slugMap.get(normalize(chi))?.url;
+const decimal = (n: number) => String(n).replace('.', ',');
+---
+{dice && (
+  // Closed by default: a curiosity at the foot of the session, not part of the story.
+  <details class="dice" data-pagefind-ignore>
+    <summary>{config.labels.dice}</summary>
+    <table>
+      <thead>
+        <tr><th scope="col"></th><th scope="col">Tiri</th><th scope="col">Media</th><th scope="col">20</th><th scope="col">1</th></tr>
+      </thead>
+      <tbody>
+        {dice.personaggi.map((p) => (
+          <tr>
+            <th scope="row">{link(p.chi) ? <a href={link(p.chi)}>{p.chi}</a> : p.chi}</th>
+            <td>{p.tiri}</td>
+            <td>{decimal(p.media)}</td>
+            <td>{p.venti}</td>
+            <td>{p.uno}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <ul class="dice-awards">
+      {awardList(dice.personaggi).map((a) => (
+        <li><span class="dice-award">{a.titolo}</span>: {a.chi.join(', ')} <span class="dice-value">({a.valore})</span></li>
+      ))}
+    </ul>
+  </details>
+)}

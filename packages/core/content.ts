@@ -53,6 +53,19 @@ const legami = z
   .array(z.object({ chi: z.string(), come: z.string().transform(curlyQuotes) }).strict())
   .optional();
 
+// The session's d20 rolls per character (`pnpm foundry dadi`); `discorso`: the awards speech in the campaign's voice, posted on
+// Discord by the bot the morning after the session is published.
+const dice = z
+  .object({
+    personaggi: z
+      .array(
+        z.object({ chi: z.string(), tiri: z.number().int().positive(), media: z.number(), venti: z.number().int(), uno: z.number().int(), serieNera: z.number().int() }).strict()
+      )
+      .min(1),
+    discorso: z.string().transform(curlyQuotes).optional(),
+  })
+  .strict();
+
 // Posted on Discord by the bot (bots/discord) before the next session: plain text, no wikilinks.
 const reminders = z
   .object({ lettera: z.string().transform(curlyQuotes).optional(), recap: z.string().transform(curlyQuotes).optional() })
@@ -78,6 +91,7 @@ export function campaignCollections(extra: CollectionFields = {}) {
         luoghiVisitati: z.array(z.string()).default([]),
         bottino: loot.optional(),
         promemoria: reminders.optional(),
+        dadi: dice.optional(),
       },
       extra.sessions
     ),
