@@ -10,7 +10,7 @@ The sheet pages (`/personaggi/<id>/scheda/`) are built from compact JSON snapsho
 **How the engine uses them** (`features.schede`: `'dnd5e'` or `'coc7e'`, see `packages/core/lib/scheda/systems.ts`):
 
 - `pnpm scheda <input> <site> <character id> [--sessione N]` reads a Foundry VTT dnd5e export made with the macro in `scripts/foundry-macro.js` (`lib/scheda/dnd5e/foundry.mjs`) or a filled Chaosium "1920s Era Investigator" PDF (`lib/scheda/coc7e/read.mjs`). Sheets on paper are transcribed by hand into the same JSON.
-- The JSON is the source of truth: fix a wrong value there by hand; the system's `schema.ts` validates it at build time.
+- D&D sites with a Foundry world (a `.env` with `FOUNDRY_SERVER`): Foundry is the source of truth. `pnpm foundry schede <site> [N]` refreshes every snapshot from it (the `new-session` skill runs it after each session); a wrong value is fixed in Foundry, never in the JSON, or the next refresh undoes it. Elsewhere (Call of Cthulhu, D&D without a Foundry world) the JSON is the source of truth, fixed by hand. The system's `schema.ts` validates it at build time.
 - The character page links to `/personaggi/<id>/scheda/` (the latest snapshot, then a history of what changed between snapshots) and to a PDF per snapshot, filled at build time from `packages/core/assets/scheda-<system>.pdf`, with the character's portrait (`-full.webp`, otherwise `immagine`) converted by sharp (`lib/scheda/portrait.ts`).
 - Game terms on the sheet stay in English, as on the printed sheets; only the site's own text is Italian, in `labels.sheetText` (defaults per system in `lib/scheda/text.mjs`).
 - D&D: spells carry only technical details from Foundry's structured data; feature descriptions only for SRD 5.1 features (`lib/scheda/dnd5e/srd.mjs`), credited on the page under CC-BY-4.0. CoC: only the front page's numbers, never the backstory side (phobias, tomes, entities, personal story). Never paste rules text from the books.
@@ -43,11 +43,13 @@ Write corrected copies to the site's `foundry/livello-NN/` folder (or, without o
 
 ## 4. Save the snapshots
 
+With a Foundry world: `pnpm foundry schede <site> N`, N being the session that ended with the level-up. It writes each export to `foundry/livello-NN/` and the snapshot to `src/schede/<id>/livello-NN.json`: a new level takes session N and its date, the current one is refreshed and keeps the session it was reached at. Without one:
+
 ```
 pnpm scheda <export.json> <site> <character id> --sessione N --data YYYY-MM-DD
 ```
 
-Then compare the new file with the previous level's (`git diff --no-index` or read both): HP, AC, save DC and attack bonuses should move the way the level-up says. The numbers are Foundry's own: if one is wrong, the actor in Foundry is wrong (a missing effect, an unequipped item); fix it there and export again. Correct the JSON by hand only when the user asks, and mention it. Feature descriptions are kept only for SRD 5.1 features with 2014 PHB wording (`lib/scheda/dnd5e/srd.mjs`); never paste rules text from the books into the JSON yourself.
+Then compare the new file with the previous level's (`git diff --no-index` or read both): HP, AC, save DC and attack bonuses should move the way the level-up says. The numbers are Foundry's own: if one is wrong, the actor in Foundry is wrong (a missing effect, an unequipped item); fix it there and export again. Without a Foundry world, correct the JSON by hand only when the user asks, and mention it. Feature descriptions are kept only for SRD 5.1 features with 2014 PHB wording (`lib/scheda/dnd5e/srd.mjs`); never paste rules text from the books into the JSON yourself.
 
 ## 5. Verify
 
