@@ -6,6 +6,32 @@ estratto: Dopo una notte di pioggia e una colazione tesa da Madama Eva, il grupp
 luoghiVisitati: [Accampamento dei Vistani]
 anteprima: /images/sessioni/sessione-13.png
 tag: [vistani, imboscata, non-morti]
+dadi:
+  personaggi:
+    - chi: Tariq Cornelius
+      tiri: 6
+      media: 14
+      venti: 2
+      uno: 0
+      serieNera: 0
+    - chi: Erieth
+      tiri: 13
+      media: 12.7
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 10
+      media: 11.7
+      venti: 0
+      uno: 1
+      serieNera: 2
+    - chi: Don Matteor
+      tiri: 7
+      media: 7.1
+      venti: 0
+      uno: 1
+      serieNera: 1
 ---
 
 ## La notte sotto la pioggia

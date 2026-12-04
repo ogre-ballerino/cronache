@@ -20,6 +20,32 @@ bottino:
       chi: Don Matteor
     - nome: Pozione curativa
       chi: Erieth
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 2
+      media: 17
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Tariq Cornelius
+      tiri: 5
+      media: 12.8
+      venti: 1
+      uno: 0
+      serieNera: 0
+    - chi: Erieth
+      tiri: 9
+      media: 11.4
+      venti: 1
+      uno: 0
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 6
+      media: 10.5
+      venti: 0
+      uno: 0
+      serieNera: 1
 ---
 
 ## Impronte nel fango

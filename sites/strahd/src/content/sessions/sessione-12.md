@@ -12,6 +12,32 @@ bottino:
       chi: Artemis
     - nome: Pozione di soffio di fuoco
       chi: Erieth
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 1
+      media: 19
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Artemis Baenre
+      tiri: 9
+      media: 13.9
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Tariq Cornelius
+      tiri: 2
+      media: 10.5
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Erieth
+      tiri: 8
+      media: 8.8
+      venti: 0
+      uno: 0
+      serieNera: 1
 ---
 
 ## La tenda di Madama Eva

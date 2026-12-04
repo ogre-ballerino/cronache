@@ -6,6 +6,32 @@ estratto: Sulla strada per l'accampamento dei Vistani il gruppo cade in una trap
 luoghiVisitati: [Vallaki, Accampamento dei Vistani]
 anteprima: /images/sessioni/sessione-11.png
 tag: [combattimento, vistani]
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 6
+      media: 12.5
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Erieth
+      tiri: 10
+      media: 9.6
+      venti: 1
+      uno: 0
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 5
+      media: 9
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Tariq Cornelius
+      tiri: 4
+      media: 5.3
+      venti: 0
+      uno: 0
+      serieNera: 3
 ---
 
 ## In viaggio verso i Vistani

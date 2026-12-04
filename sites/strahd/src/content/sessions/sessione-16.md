@@ -6,6 +6,33 @@ estratto: Il gruppo lascia Vallaki, passando davanti a una chiesa ridotta a un m
 luoghiVisitati: [Vallaki, Argynvostholt]
 anteprima: /images/sessioni/sessione-16.png
 tag: [vallaki, argynvostholt, cavalieri, drago, chiesa]
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 21
+      media: 11.5
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Erieth
+      tiri: 18
+      media: 11
+      venti: 1
+      uno: 3
+      serieNera: 3
+    - chi: Artemis Baenre
+      tiri: 25
+      media: 8.8
+      venti: 0
+      uno: 2
+      serieNera: 2
+    - chi: Tariq Cornelius
+      tiri: 11
+      media: 8.2
+      venti: 0
+      uno: 0
+      serieNera: 3
+  discorso: "Le carte non mentono, miei cari. Stanotte la Stella vegliava sulla spalla di Don Matteor, e ogni suo lancio è caduto dalla parte giusta. Su Tariq Cornelius, invece, si è posato il Corvo, e nemmeno la fortuna della sua piccola gente è bastata a scacciarlo. Erieth ha pescato dallo stesso mazzo la gloria e la polvere: un colpo da leggenda, e tre volte il nulla. La serie nera se la sono spartita lei e Tariq, come un pane amaro. Tornate dalla vecchia Eva, e portate dadi più docili."
 ---
 
 ## Il mattino nella casupola

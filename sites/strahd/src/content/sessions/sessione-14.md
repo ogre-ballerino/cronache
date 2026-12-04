@@ -10,6 +10,26 @@ bottino:
   oggetti:
     - nome: Medaglione d'oro con stemma
       chi: Tariq
+dadi:
+  personaggi:
+    - chi: Artemis Baenre
+      tiri: 1
+      media: 18
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Tariq Cornelius
+      tiri: 7
+      media: 14.4
+      venti: 2
+      uno: 0
+      serieNera: 0
+    - chi: Don Matteor
+      tiri: 8
+      media: 9.3
+      venti: 0
+      uno: 0
+      serieNera: 1
 ---
 
 ## Il fuoco e la luce
