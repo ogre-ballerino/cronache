@@ -1,7 +1,7 @@
-// Turns a Foundry VTT dnd5e actor export, as written by scripts/foundry-macro.js,
+// Turns a Foundry VTT dnd5e actor export, as written by `pnpm foundry schede` (scripts/foundry.mjs),
 // into the compact sheet the site stores: only what a player reads on a sheet.
 // The numbers (saves, skills, AC, HP, spell DC, attack bonuses, slots, uses)
-// come from the macro's `cronache` block, i.e. as Foundry derived them.
+// come from its `cronache` block, i.e. as Foundry derived them.
 
 import { ARMOR, CLASSES, LANGUAGES, RECOVERY, SENSES, TOOLS, WEAPONS, label } from './labels.mjs';
 import { spellDetails } from './spells.mjs';
@@ -13,12 +13,12 @@ const FILLER_FEATURES = new Set(['Age', 'Alignment', 'Size', 'Speed', 'Languages
 const FEATURE_SOURCE = { class: 'classe', subclass: 'classe', race: 'razza', background: 'background', feat: 'talento' };
 
 /**
- * @param {any} actor an actor export from scripts/foundry-macro.js
+ * @param {any} actor an actor export from scripts/foundry.mjs
  * @param {{ data: string, sessione?: number }} meta
  */
 export function fromFoundry(actor, { data, sessione }) {
   const derived = actor.cronache;
-  if (!derived) throw new Error('No derived values in this export: export it with the macro in scripts/foundry-macro.js.');
+  if (!derived) throw new Error('No derived values in this export: export the characters with pnpm foundry schede.');
   const classes = actor.items
     .filter((i) => i.type === 'class')
     .map((item) => ({

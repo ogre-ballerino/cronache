@@ -17,7 +17,7 @@ const hpAdvancement = (levels) => ({
 
 const SKILL_KEYS = ['acr', 'ani', 'arc', 'ath', 'dec', 'his', 'ins', 'itm', 'inv', 'med', 'nat', 'prc', 'prf', 'per', 'rel', 'slt', 'ste', 'sur'];
 
-// The `cronache` block scripts/foundry-macro.js adds: values as Foundry derives them.
+// The `cronache` block scripts/foundry.mjs adds: values as Foundry derives them.
 function derived({ level, items }) {
   const hp = 8 + 5 * (level - 1) + 2 * level;
   return {
@@ -115,7 +115,7 @@ function warlock({ level = 6, extraItems = [], derivedItems = {} } = {}) {
 describe('fromFoundry', () => {
   const sheet = fromFoundry(warlock(), { data: '2026-11-24', sessione: 13 });
 
-  it('takes the derived numbers from the macro', () => {
+  it('takes the derived numbers from Foundry', () => {
     assert.equal(sheet.livello, 6);
     assert.equal(sheet.competenza, 3);
     assert.equal(sheet.pf, 8 + 5 * 5 + 2 * 6);
@@ -127,15 +127,15 @@ describe('fromFoundry', () => {
     assert.deepEqual(sheet.sensi, ['Darkvision 120 ft']);
   });
 
-  it('rejects a plain export without the macro values', () => {
-    assert.throws(() => fromFoundry({ ...warlock(), cronache: undefined }, { data: '2026-11-24' }), /foundry-macro/);
+  it('rejects a plain export without the derived values', () => {
+    assert.throws(() => fromFoundry({ ...warlock(), cronache: undefined }, { data: '2026-11-24' }), /pnpm foundry schede/);
   });
 
   it('builds attacks from the attack activity', () => {
     assert.deepEqual(sheet.attacchi, [{ nome: '+1 Rapier', bonus: 7, danni: '1d8+4 piercing' }]);
   });
 
-  it('takes spell DC and pact slots from the macro', () => {
+  it('takes spell DC and pact slots from Foundry', () => {
     assert.equal(sheet.incantesimi.cd, 16);
     assert.deepEqual(sheet.incantesimi.patto, { livello: 3, slot: 2 });
     assert.deepEqual(sheet.incantesimi.slot, {});
