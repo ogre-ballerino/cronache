@@ -135,6 +135,7 @@
     "Darkvision 120 ft"
   ],
   "dadiVita": "6d8",
+  "percezionePassiva": 17,
   "attacchi": [
     {
       "nome": "+1 Dagger",
@@ -231,8 +232,7 @@
     },
     {
       "nome": "Cunning Action",
-      "fonte": "classe",
-      "descrizione": "Starting at 2nd level, your quick thinking and agility allow you to move and act quickly. You can take a bonus action on each of your turns in combat. This action can be used only to take the Dash, Disengage, or Hide action."
+      "fonte": "classe"
     },
     {
       "nome": "Steady Aim",
@@ -384,7 +384,7 @@
     },
     {
       "nome": "Thieves' Tools",
-      "quantita": 1,
+      "quantita": 2,
       "magico": false
     },
     {
@@ -405,6 +405,5 @@
     "me": 0,
     "ma": 0,
     "mr": 0
-  },
-  "percezionePassiva": 17
+  }
 }

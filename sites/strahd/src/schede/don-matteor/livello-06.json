@@ -133,6 +133,7 @@
   "velocita": "30 ft",
   "sensi": [],
   "dadiVita": "6d8",
+  "percezionePassiva": 17,
   "attacchi": [
     {
       "nome": "Silvered Mace",
@@ -647,6 +648,5 @@
     "me": 15,
     "ma": 0,
     "mr": 50
-  },
-  "percezionePassiva": 17
+  }
 }

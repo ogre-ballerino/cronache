@@ -133,6 +133,7 @@
   "velocita": "25 ft",
   "sensi": [],
   "dadiVita": "6d6",
+  "percezionePassiva": 11,
   "attacchi": [
     {
       "nome": "Quarterstaff",
@@ -598,6 +599,21 @@
       "quantita": 1,
       "magico": true,
       "sintonia": true
+    },
+    {
+      "nome": "Bag of Tricks, Gray",
+      "quantita": 1,
+      "magico": true
+    },
+    {
+      "nome": "Potion of Healing",
+      "quantita": 2,
+      "magico": true
+    },
+    {
+      "nome": "Hempen Rope (50 feet)",
+      "quantita": 1,
+      "magico": false
     }
   ],
   "monete": {
@@ -606,6 +622,5 @@
     "me": 0,
     "ma": 0,
     "mr": 0
-  },
-  "percezionePassiva": 11
+  }
 }

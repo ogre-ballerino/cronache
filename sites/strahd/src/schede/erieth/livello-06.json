@@ -135,6 +135,7 @@
     "Darkvision 120 ft"
   ],
   "dadiVita": "6d8",
+  "percezionePassiva": 13,
   "attacchi": [
     {
       "nome": "Rapier del Patto",
@@ -145,7 +146,7 @@
   "incantesimi": {
     "caratteristica": "cha",
     "cd": 16,
-    "attacco": 8,
+    "attacco": 7,
     "slot": {},
     "patto": {
       "livello": 3,
@@ -517,6 +518,5 @@
     "me": 0,
     "ma": 0,
     "mr": 0
-  },
-  "percezionePassiva": 13
+  }
 }
