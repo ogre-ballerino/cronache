@@ -2,11 +2,13 @@ import { DurableObject } from 'cloudflare:workers';
 import { announcement, postToDiscord, sameSession } from './announcement.ts';
 import { readBot, type Bot } from './bot.ts';
 import type { Session } from './calendar.ts';
+import { awards, nextMorning } from './dice.ts';
 import { due, nextAlarm, reminder, type Kind } from './reminders.ts';
 import { settings, webhook, type Secrets } from './settings.ts';
 
 // One per campaign: remembers what was announced, and every session date set with /next.
-// Its alarm posts the letter and the recap before the next session.
+// Its alarm posts the letter and the recap before the next session, and the dice awards the morning after a journal
+// entry with dice is published.
 export class Campaign extends DurableObject<Env> {
   // The alarm may run without the name it was reached by, so it's kept; a date set before the reminders existed
   // gets its alarm on the first request.
@@ -18,15 +20,27 @@ export class Campaign extends DurableObject<Env> {
     });
   }
 
-  async announce(site: string, webhook: string): Promise<string> {
+  async announce(site: string, webhook: string, timezone: string): Promise<string> {
     const bot = await readBot(site);
     if (!bot.latest) return 'no sessions yet';
+    await this.queueAwards(bot, timezone);
     const last = await this.ctx.storage.get<string>('announced');
     if (sameSession(last, bot.latest.url)) return 'already announced';
     // The first deploy after setup only records the current session: it was announced before the bot existed.
     if (last !== undefined) await postToDiscord(webhook, announcement({ ...bot, latest: bot.latest }));
     await this.ctx.storage.put('announced', bot.latest.url);
     return last === undefined ? `recorded ${bot.latest.url}` : `announced ${bot.latest.url}`;
+  }
+
+  // Dice can come with the journal entry or in a later deploy: either way, once per entry.
+  private async queueAwards(bot: Bot, timezone: string) {
+    const url = bot.latest?.url;
+    if (!url || !awards(bot)) return;
+    const awarded = await this.ctx.storage.get<string>('awarded');
+    const pending = await this.ctx.storage.get<{ url: string; at: number }>('awards');
+    if (sameSession(awarded, url) || (pending && sameSession(pending.url, url))) return;
+    await this.ctx.storage.put('awards', { url, at: nextMorning(Date.now(), timezone) });
+    await this.arm();
   }
 
   async sessions(): Promise<Session[]> {
@@ -76,7 +90,19 @@ export class Campaign extends DurableObject<Env> {
         for (const kind of kinds) await this.remind(kind, bot, session.start, hook);
       }
     }
+    if (c && hook) await this.postAwards(c.site, hook);
     await this.arm();
+  }
+
+  // Only for the entry that queued them: a newer one queues its own.
+  private async postAwards(site: string, hook: string) {
+    const pending = await this.ctx.storage.get<{ url: string; at: number }>('awards');
+    if (!pending || pending.at > Date.now()) return;
+    const bot = await readBot(site);
+    const message = bot.latest && sameSession(pending.url, bot.latest.url) ? awards(bot) : null;
+    if (message) await postToDiscord(hook, message);
+    await this.ctx.storage.put('awarded', pending.url);
+    await this.ctx.storage.delete('awards');
   }
 
   // Each journal entry's letter and recap are posted once: if the journal hasn't caught up with the last session,
@@ -91,7 +117,9 @@ export class Campaign extends DurableObject<Env> {
   }
 
   private async arm() {
-    const at = nextAlarm(await this.next(), Date.now());
+    const pending = await this.ctx.storage.get<{ url: string; at: number }>('awards');
+    const times = [nextAlarm(await this.next(), Date.now()), pending?.at].filter((t): t is number => t !== undefined);
+    const at = times.length ? Math.min(...times) : undefined;
     if (at) await this.ctx.storage.setAlarm(at);
     else await this.ctx.storage.deleteAlarm();
   }

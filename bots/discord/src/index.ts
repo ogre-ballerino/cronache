@@ -18,7 +18,7 @@ async function onDeploy(request: Request, env: Env & Secrets, name: string) {
     return new Response('Bad signature', { status: 401 });
   }
   if (JSON.parse(body).context !== 'production') return new Response('Not production');
-  return new Response(await campaign(env, name).announce(c.site, hook));
+  return new Response(await campaign(env, name).announce(c.site, hook, c.timezone));
 }
 
 // GET /calendar/<campaign>.ics: the campaign's sessions, to subscribe to.

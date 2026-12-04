@@ -99,6 +99,10 @@ promemoria:
 - **Recap:** the 3 or 4 key moments of this session told as one scene, not a list: narrative present, the site's tone, characters by name. Only facts from the session, nobody credited with what someone else did, theories not presented as certain. Don't start with «Nella puntata precedente» (it's the post's title); end on a complete sentence that leaves the scene open, no ellipsis.
 - Both are plain Discord text: no wikilinks, no headings, no emoji, no lists. Spoiler rules apply as everywhere: they're read by the whole group. Use a YAML block scalar (`|`) for paragraphs.
 
+### Dice
+
+Only for sites with a Foundry VTT world (a `.env` with `FOUNDRY_SERVER`, `FOUNDRY_USER`, `FOUNDRY_PASSWORD`); optional: if it fails, report why and go on. Run `pnpm foundry dadi <site> <N>`: it reads the player characters' d20 rolls from that session's night in Foundry's chat and prints `{ "personaggi": [...] }`, or `null` with fewer than ten rolls (then skip). Nobody may be connected as `FOUNDRY_USER` at that moment (`curl https://<server>/api/status` shows how many users are online). Add it to the frontmatter as `dadi`, unchanged, and, if the config has `discord.dice`, write `dadi.discorso`: the awards speech, posted at 10:00 the morning after the session is published, above the awards and the numbers. Compute the awards with `awardList` from `packages/core/lib/dadi.mjs` (luckiest and unluckiest average, most nat 20s and nat 1s, longest run of 5 or less). The speech is in the voice of `discord.dice` (strahd: Madama Eva, a Vistani seer reading the Tarokka: theatrical, fond, a little ominous); max 100 words, one paragraph, every award named with whoever won it, by character name, but no numbers (the embed shows them), nothing else from the session. Plain text, no emoji.
+
 ## 8. Verify
 
 Run `pnpm -C sites/<site> build` and check the output:
@@ -111,7 +115,7 @@ Run `pnpm -C sites/<site> build` and check the output:
 
 End with a short report:
 
-- Session file created, entities created, entities updated, the woodcut's two images for the user to look at, and the Discord letter and recap to read through.
+- Session file created, entities created, entities updated, the woodcut's two images for the user to look at, and the Discord letter, recap and dice speech to read through.
 - **Ambiguities**: every name or detail you had to interpret, with your choice (e.g. "«Strad» → Strahd von Zarovich", "unclear whether Izek died: left `stato: vivo`").
 - Anything left for the user: map pins to place, a missing session date, the next session date if the site keeps it in `campaign.config.mjs` (`nextSession.at`; sites on the Discord bot get it from `/next`), and for new player characters their portraits (the `add-portrait` skill, once the user has them).
 - A suggested commit message, e.g. `feat(content): add sessione-11`.

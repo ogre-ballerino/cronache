@@ -46,6 +46,7 @@ export default defineCampaign({
     timezone: OGRE_BALLERINO_TIMEZONE,
     slot: { start: '21:00', hours: 3 },
     letter: { title: '🦇 Una lettera dal Castello Ravenloft', footer: 'Strahd von Zarovich' },
+    dice: { title: '🔮 Madama Eva legge i dadi della serata', footer: 'Madama Eva, dal campo dei Vistani' },
   },
   features: { fili: true, schede: 'dnd5e' },
   sections: {

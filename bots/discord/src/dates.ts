@@ -10,7 +10,7 @@ export interface Time {
   mi: number;
 }
 
-function wallClock(t: number, timezone: string): Day & Time {
+export function wallClock(t: number, timezone: string): Day & Time {
   const parts = new Intl.DateTimeFormat('en-GB', {
     timeZone: timezone,
     hourCycle: 'h23',
