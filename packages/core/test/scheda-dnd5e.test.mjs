@@ -4,7 +4,6 @@ import { describe, it } from 'node:test';
 import { PDFDocument } from 'pdf-lib';
 import { fromFoundry } from '../lib/scheda/dnd5e/foundry.mjs';
 import { fillSheetPdf } from '../lib/scheda/dnd5e/pdf.mjs';
-import { evalBonus, pactSlots, proficiencyBonus, spellSlots } from '../lib/scheda/dnd5e/rules.mjs';
 import { spellDetails } from '../lib/scheda/dnd5e/spells.mjs';
 import { isSrdFeature, plainText } from '../lib/scheda/dnd5e/srd.mjs';
 import { diffSheets } from '../lib/scheda/dnd5e/storico.mjs';
@@ -16,9 +15,45 @@ const hpAdvancement = (levels) => ({
   a1: { type: 'HitPoints', value: Object.fromEntries(Array.from({ length: levels }, (_, i) => [i + 1, i === 0 ? 'max' : 'avg'])) },
 });
 
-function warlock({ level = 6, extraItems = [] } = {}) {
+const SKILL_KEYS = ['acr', 'ani', 'arc', 'ath', 'dec', 'his', 'ins', 'itm', 'inv', 'med', 'nat', 'prc', 'prf', 'per', 'rel', 'slt', 'ste', 'sur'];
+
+// The `cronache` block scripts/foundry-macro.js adds: values as Foundry derives them.
+function derived({ level, items }) {
+  const hp = 8 + 5 * (level - 1) + 2 * level;
+  return {
+    systemVersion: '6.1.1',
+    prof: level >= 5 ? 3 : 2,
+    abilities: {
+      str: { value: 8, mod: -1, save: -1, proficient: 0 },
+      dex: { value: 16, mod: 3, save: 3, proficient: 0 },
+      con: { value: 14, mod: 2, save: 2, proficient: 0 },
+      int: { value: 10, mod: 0, save: 0, proficient: 0 },
+      wis: { value: 10, mod: 0, save: 3, proficient: 1 },
+      cha: { value: 18, mod: 4, save: 7, proficient: 1 },
+    },
+    skills: Object.fromEntries(
+      SKILL_KEYS.map((k) => [k, { dec: { total: 7, passive: 17, proficient: 1 }, ste: { total: 9, passive: 19, proficient: 2 } }[k] ?? { total: 0, passive: 10, proficient: 0 }])
+    ),
+    hp,
+    ac: 14,
+    init: 3,
+    speed: { walk: 30, units: 'ft' },
+    senses: { ranges: { darkvision: 120 }, units: 'ft', special: '' },
+    spellcasting: { ability: 'cha', dc: 16, attack: 7 },
+    slots: {},
+    pact: { level: 3, max: 2 },
+    items: {
+      rapier: { attacks: [{ name: 'Attack', toHit: 7, damage: [{ formula: '1d8 + 4', types: ['piercing'] }] }] },
+      darkness: { uses: 1 },
+      ...items,
+    },
+  };
+}
+
+function warlock({ level = 6, extraItems = [], derivedItems = {} } = {}) {
   return {
     name: 'Test',
+    cronache: derived({ level, items: derivedItems }),
     type: 'character',
     system: {
       abilities: abilities({ str: [8], dex: [16], con: [14], int: [10], wis: [10, true], cha: [18, true] }),
@@ -42,6 +77,7 @@ function warlock({ level = 6, extraItems = [] } = {}) {
       },
       { type: 'equipment', name: 'Leather Armor', system: { equipped: true, type: { value: 'light' }, armor: { value: 11 } } },
       {
+        _id: 'rapier',
         type: 'weapon',
         name: '+1 Rapier',
         system: {
@@ -65,6 +101,7 @@ function warlock({ level = 6, extraItems = [] } = {}) {
       { type: 'spell', name: 'Eldritch Blast', system: { level: 0, prepared: 2, method: 'spell', sourceItem: 'class:warlock' } },
       { type: 'spell', name: 'Fireball', system: { level: 3, prepared: 1, method: 'pact', sourceItem: 'class:warlock' } },
       {
+        _id: 'darkness',
         type: 'spell',
         name: 'Darkness',
         system: { level: 2, prepared: 2, method: 'spell', sourceItem: 'race:elf-drow', uses: { max: '1', recovery: [{ period: 'lr' }] } },
@@ -75,28 +112,10 @@ function warlock({ level = 6, extraItems = [] } = {}) {
   };
 }
 
-describe('rules', () => {
-  it('derives proficiency and slots', () => {
-    assert.deepEqual([1, 4, 5, 9, 17].map(proficiencyBonus), [2, 2, 3, 4, 6]);
-    assert.deepEqual(spellSlots([{ levels: 6, progression: 'full' }]), { 1: 4, 2: 3, 3: 3 });
-    assert.deepEqual(spellSlots([{ levels: 5, progression: 'half' }, { levels: 3, progression: 'full' }]), { 1: 4, 2: 3, 3: 2 });
-    assert.deepEqual(pactSlots(6), { livello: 3, slot: 2 });
-    assert.equal(pactSlots(0), null);
-  });
-
-  it('evaluates simple bonus formulas and ignores dice', () => {
-    const ctx = { mods: { cha: 4 }, prof: 3 };
-    assert.equal(evalBonus('+1', ctx), 1);
-    assert.equal(evalBonus('@abilities.cha.mod', ctx), 4);
-    assert.equal(evalBonus('2 + @prof', ctx), 5);
-    assert.equal(evalBonus('1d4', ctx), 0);
-  });
-});
-
 describe('fromFoundry', () => {
   const sheet = fromFoundry(warlock(), { data: '2026-11-24', sessione: 13 });
 
-  it('computes the derived numbers', () => {
+  it('takes the derived numbers from the macro', () => {
     assert.equal(sheet.livello, 6);
     assert.equal(sheet.competenza, 3);
     assert.equal(sheet.pf, 8 + 5 * 5 + 2 * 6);
@@ -108,11 +127,15 @@ describe('fromFoundry', () => {
     assert.deepEqual(sheet.sensi, ['Darkvision 120 ft']);
   });
 
-  it('builds attacks with finesse, magic bonus and proficiency', () => {
+  it('rejects a plain export without the macro values', () => {
+    assert.throws(() => fromFoundry({ ...warlock(), cronache: undefined }, { data: '2026-11-24' }), /foundry-macro/);
+  });
+
+  it('builds attacks from the attack activity', () => {
     assert.deepEqual(sheet.attacchi, [{ nome: '+1 Rapier', bonus: 7, danni: '1d8+4 piercing' }]);
   });
 
-  it('applies equipped item effects and pact slots to spellcasting', () => {
+  it('takes spell DC and pact slots from the macro', () => {
     assert.equal(sheet.incantesimi.cd, 16);
     assert.deepEqual(sheet.incantesimi.patto, { livello: 3, slot: 2 });
     assert.deepEqual(sheet.incantesimi.slot, {});
@@ -136,21 +159,34 @@ describe('fromFoundry', () => {
 });
 
 describe('feature uses', () => {
-  it('resolves class scale values and ability modifiers', () => {
+  it('pairs the derived maximum with the recovery period', () => {
     const actor = warlock({
       extraItems: [
-        { type: 'feat', name: 'Pact Boon', system: { type: { value: 'class' }, uses: { max: '@abilities.cha.mod', recovery: [{ period: 'lr' }] } } },
-        { type: 'feat', name: 'Channel Divinity', system: { type: { value: 'class' }, uses: { max: '@scale.warlock.channel', recovery: [{ period: 'sr' }] } } },
+        { _id: 'boon', type: 'feat', name: 'Pact Boon', system: { type: { value: 'class' }, uses: { max: '@abilities.cha.mod', recovery: [{ period: 'lr' }] } } },
+        { _id: 'channel', type: 'feat', name: 'Channel Divinity', system: { type: { value: 'class' }, uses: { max: '@scale.warlock.channel', recovery: [{ period: 'sr' }] } } },
       ],
+      derivedItems: { boon: { uses: 4 }, channel: { uses: 2 } },
     });
-    actor.items.find((i) => i.type === 'class').system.advancement.s1 = {
-      type: 'ScaleValue',
-      configuration: { identifier: 'channel', scale: { 2: { value: 1 }, 6: { value: 2 }, 18: { value: 3 } } },
-    };
     const uses = Object.fromEntries(fromFoundry(actor, { data: '2026-11-24' }).privilegi.map((p) => [p.nome, p.usi]));
     assert.equal(uses['Pact Boon'], '4/long rest');
     assert.equal(uses['Channel Divinity'], '2/short rest');
     assert.equal(uses['Agonizing Blast'], undefined);
+  });
+
+  it('adds the versatile damage, one die up when the weapon has none', () => {
+    const actor = warlock({
+      extraItems: [
+        {
+          _id: 'longsword',
+          type: 'weapon',
+          name: 'Longsword',
+          system: { equipped: true, properties: ['ver'], type: { value: 'martialM' }, damage: { base: { number: 1, denomination: 8 } } },
+        },
+      ],
+      derivedItems: { longsword: { attacks: [{ toHit: 2, damage: [{ formula: '1d8 - 1', types: ['slashing'] }] }] } },
+    });
+    const attack = fromFoundry(actor, { data: '2026-11-24' }).attacchi.find((a) => a.nome === 'Longsword');
+    assert.deepEqual(attack, { nome: 'Longsword', bonus: 2, danni: '1d8-1 slashing (1d10-1 slashing two-handed)' });
   });
 });
 

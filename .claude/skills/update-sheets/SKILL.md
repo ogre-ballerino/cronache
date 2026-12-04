@@ -9,7 +9,7 @@ The sheet pages (`/personaggi/<id>/scheda/`) are built from compact JSON snapsho
 
 **How the engine uses them** (`features.schede`: `'dnd5e'` or `'coc7e'`, see `packages/core/lib/scheda/systems.ts`):
 
-- `pnpm scheda <input> <site> <character id> [--sessione N]` reads a Foundry VTT dnd5e export (`lib/scheda/dnd5e/foundry.mjs`) or a filled Chaosium "1920s Era Investigator" PDF (`lib/scheda/coc7e/read.mjs`). Sheets on paper are transcribed by hand into the same JSON.
+- `pnpm scheda <input> <site> <character id> [--sessione N]` reads a Foundry VTT dnd5e export made with the macro in `scripts/foundry-macro.js` (`lib/scheda/dnd5e/foundry.mjs`) or a filled Chaosium "1920s Era Investigator" PDF (`lib/scheda/coc7e/read.mjs`). Sheets on paper are transcribed by hand into the same JSON.
 - The JSON is the source of truth: fix a wrong value there by hand; the system's `schema.ts` validates it at build time.
 - The character page links to `/personaggi/<id>/scheda/` (the latest snapshot, then a history of what changed between snapshots) and to a PDF per snapshot, filled at build time from `packages/core/assets/scheda-<system>.pdf`, with the character's portrait (`-full.webp`, otherwise `immagine`) converted by sharp (`lib/scheda/portrait.ts`).
 - Game terms on the sheet stay in English, as on the printed sheets; only the site's own text is Italian, in `labels.sheetText` (defaults per system in `lib/scheda/text.mjs`).
@@ -19,7 +19,7 @@ Exports live in the site's `foundry/livello-NN/` folder when the site's `CLAUDE.
 
 ## 1. Gather
 
-- One export per character (`fvtt-Actor-<name>-<id>.json`). Map each to its character id (the file name in `src/content/personaggi/`); ask if one is ambiguous.
+- One export per character (`fvtt-Actor-<name>-<id>.json`), made with the macro in `scripts/foundry-macro.js`: whoever runs the game pastes it into a script macro in Foundry and runs it (with tokens selected, it exports only those characters). Besides the usual export it writes a `cronache` block with the values Foundry derives (saves, skills, AC, HP, initiative, spell DC and attack, slots, attack bonuses and damage, uses), so effects, feats and multiclassing come out right; `pnpm scheda` refuses a plain "Export Data" file, which lacks them. Map each to its character id (the file name in `src/content/personaggi/`); ask if one is ambiguous.
 - The session that ended with the level-up (`--sessione`) and its date (`--data`, the session's `data`). If the user only says "three sessions ago", count back from the latest `sessions/` file and confirm.
 - Check the export is current: `_stats.modifiedTime` should be after that session. A stale export misses what happened since.
 
@@ -39,7 +39,7 @@ Report findings grouped by character, most serious first. **Don't change anythin
 
 ## 3. Fix the exports (when asked)
 
-Write corrected copies to the site's `foundry/livello-NN/` folder (or, without one, a new folder next to the originals), never over the originals. Keep `system.advancement` as an object keyed by id, give new items fresh 16-character ids, and verify ids stay unique. Tell the user to back up each actor before `Import Data` in Foundry.
+Write corrected copies to the site's `foundry/livello-NN/` folder (or, without one, a new folder next to the originals), never over the originals. Keep `system.advancement` as an object keyed by id, give new items fresh 16-character ids, and verify ids stay unique. Tell the user to back up each actor before `Import Data` in Foundry, then to export it again with the macro: the derived values in a hand-corrected copy are stale.
 
 ## 4. Save the snapshots
 
@@ -47,7 +47,7 @@ Write corrected copies to the site's `foundry/livello-NN/` folder (or, without o
 pnpm scheda <export.json> <site> <character id> --sessione N --data YYYY-MM-DD
 ```
 
-Then compare the new file with the previous level's (`git diff --no-index` or read both): HP, AC, save DC and attack bonuses should move the way the level-up says. If a derived value is wrong because the script can't model a rule, correct it by hand in the JSON and mention it. Feature descriptions are kept only for SRD 5.1 features with 2014 PHB wording (`lib/scheda/dnd5e/srd.mjs`); never paste rules text from the books into the JSON yourself.
+Then compare the new file with the previous level's (`git diff --no-index` or read both): HP, AC, save DC and attack bonuses should move the way the level-up says. The numbers are Foundry's own: if one is wrong, the actor in Foundry is wrong (a missing effect, an unequipped item); fix it there and export again. Correct the JSON by hand only when the user asks, and mention it. Feature descriptions are kept only for SRD 5.1 features with 2014 PHB wording (`lib/scheda/dnd5e/srd.mjs`); never paste rules text from the books into the JSON yourself.
 
 ## 5. Verify
 

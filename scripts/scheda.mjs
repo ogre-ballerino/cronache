@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Saves a character's sheet snapshot for a site with `features.schede`, in
 // sites/<site>/src/schede/<id>/, from:
-// - dnd5e: a Foundry VTT dnd5e actor export (fvtt-Actor-….json), one file per level;
+// - dnd5e: a Foundry VTT dnd5e actor export (fvtt-Actor-….json) written by the macro in
+//   scripts/foundry-macro.js, one file per level;
 // - coc7e: a filled Chaosium "1920s Era Investigator" PDF, one file per chapter (--sessione required).
 // Re-running for the same level or chapter overwrites that snapshot. The date
 // defaults to the session's, or today.
@@ -39,6 +40,7 @@ let slug;
 if (system === 'dnd5e') {
   const actor = JSON.parse(input.toString('utf8'));
   if (actor.type !== 'character' || actor._stats?.systemId !== 'dnd5e') fail('Not a dnd5e character export (expected type "character" and system "dnd5e").');
+  if (!actor.cronache) fail("A plain Foundry export lacks the derived values: export the character with the macro in scripts/foundry-macro.js.");
   sheet = fromFoundry(actor, { data, sessione });
   slug = `livello-${String(sheet.livello).padStart(2, '0')}`;
 } else if (system === 'coc7e') {
