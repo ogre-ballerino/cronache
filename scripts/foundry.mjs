@@ -21,13 +21,20 @@ const siteDir = path.join(root, 'sites', site);
 const env = readEnv(path.join(siteDir, '.env'));
 const characters = readCharacters(path.join(siteDir, 'src/content/personaggi'));
 
-const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : { channel: 'chrome' });
-try {
-  const page = await join(await browser.newPage(), env);
-  if (command === 'schede') await exportSheets(page);
-  else await exportDice(page, Number(numero));
-} finally {
-  await browser.close();
+// Headless Chrome sometimes quits while Foundry loads: start over, up to three times.
+for (let attempt = 1; ; attempt++) {
+  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : { channel: 'chrome' });
+  try {
+    const page = await join(await browser.newPage(), env);
+    if (command === 'schede') await exportSheets(page);
+    else await exportDice(page, Number(numero));
+    break;
+  } catch (error) {
+    if (attempt === 3 || !/has been closed/.test(error.message)) throw error;
+    console.error(`The browser closed (attempt ${attempt}), retrying…`);
+  } finally {
+    await browser.close().catch(() => {});
+  }
 }
 
 async function join(page, { FOUNDRY_SERVER, FOUNDRY_USER, FOUNDRY_PASSWORD }) {
