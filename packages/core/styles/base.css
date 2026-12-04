@@ -2,6 +2,21 @@
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -66,6 +81,19 @@ main {
   gap: 0.5rem 1.5rem;
 }
 
+.site-header-title {
+  font-size: 1.4rem;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  font-family: var(--font-sc);
+}
+
 .site-nav a {
   color: var(--color-ink);
   text-decoration: none;
@@ -87,6 +115,36 @@ main {
 
 .site-header-masthead::after {
   display: none;
+}
+
+.site-header-masthead .site-nav {
+  justify-content: center;
+}
+
+.masthead-kicker {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-sc);
+  color: var(--color-rubric);
+}
+
+.masthead-title {
+  margin: 0;
+}
+
+.masthead-lede {
+  font-style: italic;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .site-nav {
+    justify-content: center;
+    gap: 0.25rem 1rem;
+  }
 }
 
 /* About: the "?" in the nav and its popover */
@@ -239,6 +297,10 @@ main {
   color: var(--color-rubric);
 }
 
+.page-title {
+  margin: 0 0 0.5rem;
+}
+
 .page-lede {
   margin: 0 0 3rem;
   font-style: italic;
@@ -328,6 +390,10 @@ main {
   text-decoration: underline;
 }
 
+.session-index-number {
+  flex: none;
+}
+
 .session-index-leader {
   flex: 1 1 1.5rem;
   border-bottom: 1px dotted var(--color-rule);
@@ -408,6 +474,10 @@ main {
   justify-content: inherit;
   gap: 0 1rem;
   margin: 0.5rem 0 0;
+}
+
+.badge {
+  color: var(--color-ink-muted);
 }
 
 /* NPC list */
@@ -520,6 +590,36 @@ main {
   text-indent: 1.5em;
 }
 
+.entry-content h2 {
+  margin: 0 0 1rem;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.entry-content * + h2::before {
+  display: block;
+  color: var(--color-rubric);
+}
+
+.entry-content h3 {
+  margin: 2rem 0 0.75rem;
+}
+
+.entry-content img {
+  display: block;
+  max-width: min(100%, 520px);
+  height: auto;
+  margin: 2rem auto 0.5rem;
+}
+
+/* The paragraph after an image is its caption. */
+.entry-content p:has(> img) + p {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  text-indent: 0;
+  color: var(--color-ink-muted);
+}
+
 .heading-link {
   position: relative;
   color: inherit;
@@ -607,9 +707,41 @@ main {
   color: var(--color-ink-muted);
 }
 
+.backlinks {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+}
+
+.backlinks h2 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-sc);
+  color: var(--color-ink-muted);
+}
+
+.backlinks dl {
+  display: grid;
+  gap: 0.4rem 1.25rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.backlinks dt {
+  color: var(--color-ink-muted);
+}
+
 .backlinks dd {
   margin: 0;
   min-width: 0;
+}
+
+@media (max-width: 520px) {
+  .backlinks dl {
+    gap: 0;
+  }
+
+  .backlinks dd {
+    margin-bottom: 0.6rem;
+  }
 }
 
 .backlinks ul {
@@ -773,6 +905,16 @@ main {
   text-align: right;
 }
 
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+}
+
+.timeline-meta {
+  display: block;
+}
+
 .timeline-item {
   position: relative;
   padding: 0 0 2.25rem 1.5rem;
@@ -809,6 +951,24 @@ main {
   margin: 0.4rem 0 0;
   font-size: 1.1rem;
   color: var(--color-ink-muted);
+}
+
+.search {
+  --pf-text: var(--color-ink);
+  --pf-text-secondary: var(--color-ink-muted);
+  --pf-text-muted: var(--color-ink-muted);
+  --pf-border: var(--color-rule);
+  --pf-border-focus: var(--color-ink);
+  --pf-skeleton: var(--color-hairline);
+  --pf-skeleton-shine: var(--color-bg);
+  --pf-mark: var(--color-rubric);
+  --pf-outline-focus: var(--color-rubric);
+  --pf-shadow-sm: none;
+  --pf-font: var(--font-body);
+  --pf-input-height: 48px;
+  --pf-summary-font-size: 1rem;
+  --pf-border-radius: 0;
+  --pf-results-gap: 1rem;
 }
 
 .search .pf-result-title {

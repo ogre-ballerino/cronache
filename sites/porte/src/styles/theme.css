@@ -35,17 +35,13 @@ html {
 }
 
 body {
-  margin: 0;
   background: radial-gradient(ellipse 70% 40% at 30% 0%, rgba(110, 150, 70, 0.13), transparent 70%) no-repeat, var(--color-bg);
-  color: var(--color-ink);
-  font-family: var(--font-body);
   font-size: 1.125rem;
   line-height: 1.7;
 }
 
 a {
   color: inherit;
-  text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
 
@@ -54,33 +50,15 @@ a {
 .site-header-title {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  color: var(--color-ink);
-  text-decoration: none;
 }
 
 .site-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.5rem;
-  font-family: var(--font-sc);
   font-size: 1.05rem;
   color: var(--color-ink-muted);
 }
 
 .site-nav a {
   color: var(--color-ink-muted);
-}
-
-@media (max-width: 640px) {
-  .site-header {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .site-nav {
-    justify-content: center;
-    gap: 0.25rem 1rem;
-  }
 }
 
 /* The home masthead: the door on the left, the title on the right, the
@@ -98,19 +76,14 @@ a {
 .site-header-masthead .site-nav {
   grid-column: 1 / -1;
   grid-row: 1;
-  justify-content: center;
   margin-bottom: 3rem;
 }
 
 .masthead-kicker {
-  margin: 0 0 0.6rem;
-  font-family: var(--font-sc);
   font-size: 1.15rem;
-  color: var(--color-rubric);
 }
 
 .masthead-title {
-  margin: 0;
   font-size: clamp(2.3rem, 9.5vw, 5.6rem);
   line-height: 0.92;
   color: #efe9d6;
@@ -125,7 +98,6 @@ a {
 .masthead-lede {
   max-width: 24rem;
   margin: 1.4rem 0 0;
-  font-style: italic;
   color: var(--color-ink-muted);
   text-wrap: balance;
 }
@@ -660,7 +632,6 @@ main .container::before {
 }
 
 .page-title {
-  margin: 0 0 0.5rem;
   font-size: clamp(2.3rem, 6vw, 3.4rem);
   line-height: 1.05;
 }
@@ -679,10 +650,6 @@ main .container::before {
   color: var(--color-ink-muted);
 }
 
-.timeline-meta {
-  display: block;
-}
-
 .entry-image {
   padding: 0.5rem;
   background: #efe8d6;
@@ -693,9 +660,9 @@ main .container::before {
 
 .entry-content h2 {
   margin: 2.25rem 0 0.5rem;
+  text-align: inherit;
   font-family: var(--font-sc);
   font-size: 1.6rem;
-  line-height: 1.2;
   color: var(--color-rubric);
 }
 
@@ -714,10 +681,6 @@ main .container::before {
 
 /* Handouts found in play, pinned into the report. */
 .entry-content img {
-  display: block;
-  max-width: min(100%, 520px);
-  height: auto;
-  margin: 2rem auto 0.5rem;
   padding: 0.5rem;
   background: #efe8d6;
   box-shadow: 0 10px 24px rgba(30, 20, 10, 0.4);
@@ -725,11 +688,7 @@ main .container::before {
 }
 
 .entry-content p:has(> img) + p {
-  margin-bottom: 1.5rem;
-  text-align: center;
-  text-indent: 0;
   font-size: 0.95rem;
-  color: var(--color-ink-muted);
 }
 
 /* Blockquotes read as notes typed on a slip and clipped to the report. */
@@ -760,21 +719,16 @@ main .container::before {
 }
 
 .timeline {
-  list-style: none;
-  margin: 0;
-  padding: 0 0 0 1.5rem;
   border-left: 1px solid var(--color-rule);
 }
 
 .session-index-number {
-  flex: none;
   font-family: var(--font-typed);
 }
 
 .badge {
   font-family: var(--font-typed);
   font-size: 0.9rem;
-  color: var(--color-ink-muted);
 }
 
 .badge-morto,
@@ -785,41 +739,27 @@ main .container::before {
 
 .backlinks {
   margin-top: 3rem;
-  padding-top: 1.25rem;
   border-top: 1px solid var(--color-rule);
 }
 
 .backlinks h2 {
-  margin: 0 0 0.4rem;
-  font-family: var(--font-sc);
   font-size: 1.15rem;
-  color: var(--color-ink-muted);
 }
 
 .backlinks dl {
-  display: grid;
   grid-template-columns: 7.5rem minmax(0, 1fr);
-  gap: 0.4rem 1.25rem;
-  margin: 0;
   font-size: 1rem;
-  line-height: 1.5;
-}
-
-.backlinks dt {
-  font-family: var(--font-typed);
-  font-size: 0.9rem;
-  color: var(--color-ink-muted);
 }
 
 @media (max-width: 520px) {
   .backlinks dl {
     grid-template-columns: minmax(0, 1fr);
-    gap: 0;
   }
+}
 
-  .backlinks dd {
-    margin-bottom: 0.6rem;
-  }
+.backlinks dt {
+  font-family: var(--font-typed);
+  font-size: 0.9rem;
 }
 
 /* ---------- Footer ---------- */
@@ -836,25 +776,13 @@ main .container::before {
 /* ---------- Search ---------- */
 
 .search {
-  --pf-text: var(--color-ink);
-  --pf-text-secondary: var(--color-ink-muted);
-  --pf-text-muted: var(--color-ink-muted);
   --pf-background: var(--color-paper);
-  --pf-border: var(--color-rule);
-  --pf-border-focus: var(--color-ink);
-  --pf-skeleton: var(--color-hairline);
   --pf-skeleton-shine: var(--color-paper);
   --pf-hover: rgba(30, 27, 22, 0.05);
   --pf-mark: rgba(125, 29, 29, 0.2);
-  --pf-outline-focus: var(--color-rubric);
-  --pf-shadow-sm: none;
   --pf-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.25);
-  --pf-font: var(--font-body);
-  --pf-input-height: 48px;
   --pf-input-font-size: 1.15rem;
   --pf-summary-font-size: 0.95rem;
   --pf-result-title-font-size: 1.3rem;
   --pf-result-excerpt-font-size: 1rem;
-  --pf-border-radius: 0;
-  --pf-results-gap: 1rem;
 }
