@@ -14,6 +14,7 @@ import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
 import { fromFoundry } from '../packages/core/lib/scheda/dnd5e/foundry.mjs';
 import { readChaosiumPdf } from '../packages/core/lib/scheda/coc7e/read.mjs';
+import { fail, sessionDate } from './lib/site.mjs';
 
 const usage = 'Usage: pnpm scheda <export.json | sheet.pdf> <site> <character id> [--sessione N] [--data YYYY-MM-DD]';
 const { positionals, values } = parseArgs({
@@ -32,7 +33,7 @@ if (!fs.existsSync(path.join(contentDir, 'personaggi', `${character}.md`))) {
 const { default: config } = await import(pathToFileURL(path.join(siteDir, 'campaign.config.mjs')).href);
 const system = config.features?.schede;
 const sessione = values.sessione ? Number(values.sessione) : undefined;
-const data = values.data ?? sessionDate(sessione) ?? new Date().toISOString().slice(0, 10);
+const data = values.data ?? sessionDate(siteDir, sessione) ?? new Date().toISOString().slice(0, 10);
 const input = fs.readFileSync(path.resolve(inputFile));
 
 let sheet;
@@ -55,18 +56,3 @@ const outFile = path.join(siteDir, 'src/schede', character, `${slug}.json`);
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 fs.writeFileSync(outFile, `${JSON.stringify(sheet, null, 2)}\n`);
 console.log(`${path.relative(root, outFile)} written`);
-
-function sessionDate(numero) {
-  if (!numero) return undefined;
-  const dir = path.join(contentDir, 'sessions');
-  for (const file of fs.readdirSync(dir)) {
-    const text = fs.readFileSync(path.join(dir, file), 'utf8');
-    if (new RegExp(`^numero:\\s*${numero}\\s*$`, 'm').test(text)) return text.match(/^data:\s*(\S+)/m)?.[1];
-  }
-  return undefined;
-}
-
-function fail(message) {
-  console.error(message);
-  process.exit(1);
-}

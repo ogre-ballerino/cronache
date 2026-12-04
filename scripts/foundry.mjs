@@ -8,14 +8,16 @@
 //   the level was reached at; a new level takes session N and its date.
 // - dadi <site> <session number>: the player characters' d20 rolls from that
 //   session's night, per character, as JSON for the session's `dadi` field.
-// Needs Google Chrome (or CHROME pointing at a Chromium build).
+// Needs Playwright's browser, installed once: pnpm exec playwright-core install chromium-headless-shell
 // Usage: pnpm foundry schede <site> [N] | pnpm foundry dadi <site> <N>
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseEnv } from 'node:util';
 import { chromium } from 'playwright-core';
 import { diceStats } from '../packages/core/lib/dadi.mjs';
 import { fromFoundry } from '../packages/core/lib/scheda/dnd5e/foundry.mjs';
+import { fail, sessionDate } from './lib/site.mjs';
 
 const [command, site, numero] = process.argv.slice(2);
 if (!['schede', 'dadi'].includes(command) || !site || (command === 'dadi' && !numero)) fail('Usage: pnpm foundry schede <site> [session number] | pnpm foundry dadi <site> <session number>');
@@ -25,30 +27,26 @@ const siteDir = path.join(root, 'sites', site);
 const env = readEnv(path.join(siteDir, '.env'));
 const characters = readCharacters(path.join(siteDir, 'src/content/personaggi'));
 
-// Headless Chrome sometimes quits while Foundry loads: start over, up to three times.
-for (let attempt = 1; ; attempt++) {
-  const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : { channel: 'chrome' });
-  try {
-    const page = await join(await browser.newPage(), env);
-    if (command === 'schede') await exportSheets(page, numero && Number(numero));
-    else await exportDice(page, Number(numero));
-    break;
-  } catch (error) {
-    if (attempt === 3 || !/has been closed/.test(error.message)) throw error;
-    console.error(`The browser closed (attempt ${attempt}), retrying…`);
-  } finally {
-    await browser.close().catch(() => {});
-  }
+const browser = await chromium.launch();
+try {
+  const page = await join(await browser.newPage(), env);
+  if (command === 'schede') await exportSheets(page, numero && Number(numero));
+  else await exportDice(page, Number(numero));
+} finally {
+  await browser.close();
 }
 
 async function join(page, { FOUNDRY_SERVER, FOUNDRY_USER, FOUNDRY_PASSWORD }) {
   const status = await (await fetch(`https://${FOUNDRY_SERVER}/api/status`)).json();
   if (!status.active) fail(`No world is running on ${FOUNDRY_SERVER}: launch it from Foundry's setup screen first.`);
   await page.goto(`https://${FOUNDRY_SERVER}/join`);
+  // Foundry disables the users already connected.
+  const option = page.locator('select[name=userId] option', { hasText: FOUNDRY_USER });
+  if (await option.isDisabled()) fail(`${FOUNDRY_USER} is connected to Foundry right now: log out there and run this again.`);
   await page.selectOption('select[name=userId]', { label: FOUNDRY_USER });
   await page.fill('input[name=password]', FOUNDRY_PASSWORD);
   await page.click('button[name=join]');
-  await page.waitForURL(/\/game$/, { timeout: 30_000 }).catch(() => fail(`Could not join as ${FOUNDRY_USER}: wrong password, or the user is already connected.`));
+  await page.waitForURL(/\/game$/, { timeout: 30_000 }).catch(() => fail(`Could not join as ${FOUNDRY_USER}: wrong password?`));
   await page.waitForFunction(() => globalThis.game?.ready, null, { timeout: 120_000 });
   return page;
 }
@@ -70,7 +68,7 @@ async function exportSheets(page, n) {
       console.warn(`${id}: new level ${Number(level)}, pass the session that ended with it to save its snapshot`);
       continue;
     }
-    const meta = previous ? { data: previous.data, sessione: previous.sessione } : { data: sessionDate(n), sessione: n };
+    const meta = previous ? { data: previous.data, sessione: previous.sessione } : { data: sessionDate(siteDir, n), sessione: n };
     const sheet = fromFoundry(actor, meta);
     const changed = previous ? Object.keys(sheet).filter((k) => JSON.stringify(sheet[k]) !== JSON.stringify(previous[k])) : ['new level'];
     write(file, sheet);
@@ -85,7 +83,7 @@ function write(file, data) {
 
 // The night of the session: from noon on its date to noon the day after.
 async function exportDice(page, n) {
-  const date = sessionDate(n);
+  const date = sessionDate(siteDir, n);
   if (!date) fail(`No session with numero ${n} in sites/${site}/src/content/sessions/.`);
   const from = Date.parse(`${date}T12:00:00Z`);
   const rolls = await page.evaluate(collectRolls, { from, to: from + 24 * 3600e3 });
@@ -112,9 +110,7 @@ function collectRolls({ from, to }) {
 
 function readEnv(file) {
   if (!fs.existsSync(file)) fail(`Missing ${path.relative(root, file)} with FOUNDRY_SERVER, FOUNDRY_USER and FOUNDRY_PASSWORD.`);
-  const vars = Object.fromEntries(
-    fs.readFileSync(file, 'utf8').split('\n').filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')).trim(), l.slice(l.indexOf('=') + 1).trim()])
-  );
+  const vars = parseEnv(fs.readFileSync(file, 'utf8'));
   for (const key of ['FOUNDRY_SERVER', 'FOUNDRY_USER', 'FOUNDRY_PASSWORD']) if (!vars[key]) fail(`${key} missing from ${path.relative(root, file)}.`);
   return vars;
 }
@@ -133,18 +129,4 @@ function readCharacters(dir) {
     map.set(normalize(id), { id, titolo });
   }
   return map;
-}
-
-function sessionDate(n) {
-  const dir = path.join(siteDir, 'src/content/sessions');
-  for (const file of fs.readdirSync(dir)) {
-    const text = fs.readFileSync(path.join(dir, file), 'utf8');
-    if (new RegExp(`^numero:\\s*${n}\\s*$`, 'm').test(text)) return text.match(/^data:\s*(\S+)/m)?.[1];
-  }
-  return undefined;
-}
-
-function fail(message) {
-  console.error(message);
-  process.exit(1);
 }
