@@ -41,7 +41,7 @@ const View = VIEWS[config.features.schede as keyof typeof VIEWS];
         <a href={sheetPdfUrl(latest)} download={sheetPdfName(latest)}>{config.labels.sheetDownload}</a>
       </p>
     </header>
-    <View sheet={latest.data} />
+    <View sheet={latest.data} notes={character.data.noteScheda} />
     <SheetHistory sheets={sheets} />
   </article>
 </BaseLayout>

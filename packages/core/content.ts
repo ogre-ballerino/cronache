@@ -102,6 +102,7 @@ export function campaignCollections(extra: CollectionFields = {}) {
         stato: z.enum(STATI_PERSONAGGI as [string, ...string[]]).default('vivo'),
         fazione: z.string().optional(),
         legami,
+        noteScheda: z.array(z.string().transform(curlyQuotes)).default([]),
       },
       extra.personaggi
     ),

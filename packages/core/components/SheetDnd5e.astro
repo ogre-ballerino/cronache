@@ -7,8 +7,9 @@ import type { Sheet } from '../lib/scheda/dnd5e/schema';
 // Game terms are in English, as on Foundry and the printed sheet.
 interface Props {
   sheet: Sheet;
+  notes?: string[];
 }
-const { sheet } = Astro.props;
+const { sheet, notes = [] } = Astro.props;
 const sign = (n: number) => (n >= 0 ? `+${n}` : `${n}`);
 const SUFFIX: Record<number, string> = { 1: 'st', 2: 'nd', 3: 'rd' };
 const ordinal = (n: number) => `${n}${SUFFIX[n] ?? 'th'}`;
@@ -168,6 +169,7 @@ const coins = Object.entries(sheet.monete).filter(([, n]) => n > 0);
       </div>
     ))}
   </dl>
+  {notes.map((n) => <p class="sheet-note">{n}</p>)}
 
   <h2>Equipment</h2>
   <ul class="sheet-list sheet-inventory">
