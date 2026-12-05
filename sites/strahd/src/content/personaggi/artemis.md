@@ -13,6 +13,8 @@ legami:
 estratto: Infiltratore del gruppo, abile nel furtivo e nell'invisibilità.
 immagine: /images/personaggi/artemis.webp
 classe: Ladro
+noteScheda:
+  - "La scimitarra è una spada con l'aspetto di una scimitarra: tiene la competenza (+7 al colpo)."
 ---
 
 Origine del gruppo: attira l'odio de [[I Fratelli Banditi|alcuni lestofanti]] a [[Goya]], che si vendicano attaccando suo padre; Artemis difende la casa insieme al [[Padre di Artemis (nome sconosciuto)|padre]], [[Erieth]], [[Tariq]] e [[Don Matteor]], dando così inizio al gruppo. Specializzato in infiltrazione: si è reso invisibile per esplorare la [[Villa del Borgomastro]] dall'esterno, ha seguito gli incappucciati de [[I Veri Nobili di Vallaki]] fino al loro covo, e ha ispezionato con [[Erieth]] la [[Bottega del Becchino]] dove hanno trovato le statuette misteriose e la commissione di bare piene di terra.

@@ -15,6 +15,8 @@ legami:
 estratto: Legato a un misterioso patrono a cui riferisce tramite un rituale di sangue; esegue i suoi ordini senza fare domande.
 immagine: /images/personaggi/erieth.webp
 classe: Warlock
+noteScheda:
+  - "Infernale: lingua in più, legata al patrono infernale."
 ---
 
 Ha un patrono a cui riferisce regolarmente tramite un rituale (si taglia la mano e ne contatta la presenza in un vuoto bianco). Il patrono percepisce tutto ciò che Erieth vede e fa, e gli ha ordinato fin dall'inizio della campagna, a [[Goya]], di recuperare un anello dal dito di uno de [[I Fratelli Banditi|i fratelli banditi]]. Erieth e [[Tariq]] li inseguono fino a casa del [[Padre di Artemis (nome sconosciuto)|padre di Artemis]], dove li affrontano insieme ad [[Artemis]] e [[Don Matteor]]; il fratello che portava l'anello non era però presente. Nello scontro successivo al [[Casolare fuori Goya|casolare]] fuori città, a fine battaglia il terzo fratello ha un dito mozzato e un membro della setta risulta sparito in un bagliore di magia di trasporto — l'anello non è stato recuperato e la missione resta in sospeso.
