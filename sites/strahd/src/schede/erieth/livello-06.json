@@ -173,7 +173,7 @@
         "preparato": false,
         "sempre": false,
         "dettagli": {
-          "school": "Illusion",
+          "school": "Evocation",
           "casting": "1 action",
           "range": "120 ft",
           "components": "V, S, M",
@@ -423,12 +423,10 @@
       "Simple weapons",
       "Rapiers",
       "Shortswords",
-      "Hand crossbows",
-      "Martial weapons"
+      "Hand crossbows"
     ],
     "strumenti": [],
     "lingue": [
-      "Undercommon",
       "Infernal",
       "Common",
       "Elvish"

@@ -145,7 +145,7 @@
     {
       "nome": "Scimitar",
       "bonus": 7,
-      "danni": "1d6+4 piercing"
+      "danni": "1d6+4 slashing"
     }
   ],
   "incantesimi": {
@@ -161,7 +161,7 @@
         "preparato": false,
         "sempre": false,
         "dettagli": {
-          "school": "Illusion",
+          "school": "Evocation",
           "casting": "1 action",
           "range": "120 ft",
           "components": "V, S, M",
@@ -285,7 +285,6 @@
       "Rapiers",
       "Shortswords",
       "Simple weapons",
-      "Whips",
       "Longswords"
     ],
     "strumenti": [
@@ -295,11 +294,8 @@
     ],
     "lingue": [
       "Common",
-      "Goblin",
       "Thieves' Cant",
-      "Undercommon",
-      "Elvish",
-      "Common Sign Language"
+      "Elvish"
     ]
   },
   "equipaggiamento": [
