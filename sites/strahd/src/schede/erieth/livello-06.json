@@ -415,9 +415,7 @@
   ],
   "competenze": {
     "armature": [
-      "Light armor",
-      "Medium armor",
-      "Shields"
+      "Light armor"
     ],
     "armi": [
       "Simple weapons",
