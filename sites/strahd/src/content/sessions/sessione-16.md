@@ -6,6 +6,21 @@ estratto: Il gruppo lascia Vallaki, passando davanti a una chiesa ridotta a un m
 luoghiVisitati: [Vallaki, Argynvostholt]
 anteprima: /images/sessioni/sessione-16.png
 tag: [vallaki, argynvostholt, cavalieri, drago, chiesa]
+promemoria:
+  lettera: |
+    Miei cari ospiti,
+
+    mi dicono che siete stati ad Argynvostholt a chiedere aiuto contro di me. Che pensiero commovente. I padroni di casa, a quanto pare, non erano dello stesso avviso: non tutti, in Barovia, sono ospitali quanto me.
+
+    Domani la nebbia sarà di nuovo con voi, ovunque decidiate di andare. Riguardate Ireena: ci tengo, a lei, più di quanto possiate immaginare.
+
+    S.
+  recap: |
+    Il gruppo lascia Vallaki all'alba con Ismark e Ireena, passando davanti a una chiesa sprangata dall'esterno: attraverso gli occhi del gufo di Tariq, il pavimento è coperto di sangue e di corpi fatti a pezzi. Il cancello ovest è aperto, ma senza graffi: qualcuno, da dentro, ha aperto.
+
+    Oltre il fiume Luna e tre tombe senza nome, una scoperchiata dall'interno, si alza Argynvostholt, custodita da un drago di pietra che accoglie gli ospiti con un soffio di gelo. Dentro, busti di cavalieri, un'ombra di drago che scivola sulle pareti senza che nulla la proietti, e un drago di fiamma che esplode dal focolare.
+
+    Don Matteor grida che sono venuti a chiedere aiuto contro Strahd, ma i tre cavalieri non-morti rispondono con la spada. Ora giacciono a terra, e il gruppo resta nella villa silenziosa senza gli alleati che era venuto a cercare.
 dadi:
   personaggi:
     - chi: Don Matteor
