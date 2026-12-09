@@ -6,6 +6,32 @@ estratto: Durante la festa del borgomastro il gruppo si infiltra nella villa di 
 luoghiVisitati: [Vallaki, Locanda di Urwin, Villa del Borgomastro]
 anteprima: /images/sessioni/sessione-18.png
 tag: [dopo una lunga pausa reale]
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 1
+      media: 20
+      venti: 1
+      uno: 0
+      serieNera: 0
+    - chi: Tariq Cornelius
+      tiri: 3
+      media: 10.7
+      venti: 0
+      uno: 0
+      serieNera: 0
+    - chi: Artemis Baenre
+      tiri: 4
+      media: 9.3
+      venti: 0
+      uno: 0
+      serieNera: 2
+    - chi: Erieth
+      tiri: 7
+      media: 8.7
+      venti: 0
+      uno: 0
+      serieNera: 2
 ---
 
 Sessione giocata dopo una pausa reale di circa due mesi dalla precedente: riprende lo stesso giorno di gioco della sessione del 27 maggio, proseguendo dal mattino dell'assassinio di [[Padre Lucian Petrovich]] fino al pomeriggio della festa del borgomastro.

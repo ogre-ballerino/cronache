@@ -12,6 +12,32 @@ bottino:
       chi: Artemis
     - nome: Pozione che riduce la Forza, in una statuetta
       chi: Artemis
+dadi:
+  personaggi:
+    - chi: Erieth
+      tiri: 10
+      media: 10.8
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 6
+      media: 8.7
+      venti: 1
+      uno: 1
+      serieNera: 1
+    - chi: Tariq Cornelius
+      tiri: 1
+      media: 5
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Don Matteor
+      tiri: 1
+      media: 5
+      venti: 0
+      uno: 0
+      serieNera: 1
 ---
 
 ## Mattina a Vallaki

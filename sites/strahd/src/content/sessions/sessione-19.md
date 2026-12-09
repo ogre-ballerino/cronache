@@ -5,6 +5,26 @@ data: 2026-08-13
 estratto: Erieth risale in cima alla villa del borgomastro, il gruppo lo raggiunge con una corda e scoprono una porta trappola che nasconde un macabro studio segreto.
 luoghiVisitati: [Vallaki, Villa del Borgomastro]
 anteprima: /images/sessioni/sessione-19.png
+dadi:
+  personaggi:
+    - chi: Erieth
+      tiri: 11
+      media: 10.6
+      venti: 1
+      uno: 0
+      serieNera: 2
+    - chi: Tariq Cornelius
+      tiri: 11
+      media: 10.3
+      venti: 2
+      uno: 1
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 8
+      media: 9.1
+      venti: 0
+      uno: 1
+      serieNera: 1
 ---
 
 Il gruppo nota, con un po' di ritardo, un problema nel loro sistema di segnalazione coi corvi organizzato con [[Urwin]]: era pensato solo per avvisare dalla piazza verso la [[Villa del Borgomastro]], non viceversa — un buco nel piano di cui si accorgono solo ora.
