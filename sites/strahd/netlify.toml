@@ -14,6 +14,59 @@
   to = "/diario/"
   status = 301
 
+# Sessions 06–16 became 16–26 when the ten unrecorded ones were counted. Until each of
+# 06–15 is written its old URL leads to the renumbered page; not forced, so the real page
+# wins once it exists, and 302 so browsers don't remember it.
+[[redirects]]
+  from = "/diario/sessione-06/"
+  to = "/diario/sessione-16/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-07/"
+  to = "/diario/sessione-17/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-08/"
+  to = "/diario/sessione-18/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-09/"
+  to = "/diario/sessione-19/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-10/"
+  to = "/diario/sessione-20/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-11/"
+  to = "/diario/sessione-21/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-12/"
+  to = "/diario/sessione-22/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-13/"
+  to = "/diario/sessione-23/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-14/"
+  to = "/diario/sessione-24/"
+  status = 302
+
+[[redirects]]
+  from = "/diario/sessione-15/"
+  to = "/diario/sessione-25/"
+  status = 302
+
 # Umami, first-party (see sites/ogre-ballerino.mjs)
 [[redirects]]
   from = "/stats/script.js"

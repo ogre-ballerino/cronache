@@ -11,7 +11,8 @@ Companion site for a Curse of Strahd (D&D 5e) campaign, at strahd.ogreballerino.
 - `personaggi/`: `classe` (e.g. "Chierico di Lathander"); `stato` is `vivo`|`morto`|`scomparso`|`ritirato`.
 - `png/`: `stato` is `vivo`|`morto`|`scomparso`|`sconosciuto`.
 - Sessions have no `stagione`.
-- `fili/` is enabled, labelled "Trame": the open questions are threads there, not a section of the overview. Threads opened in the unrecorded sessions between 05 and 06 take as `capitolo` the first recorded session that mentions them, or 6, the first after the gap.
+- Sessions 06–15 (11 Feb–29 Apr 2026, counted from the group's chat and the Roll20 log) have no journal yet: their numbers are reserved, and the players are sending their memories of them. Write them with those numbers, never renumber again.
+- `fili/` is enabled, labelled "Trame": the open questions are threads there, not a section of the overview. Threads opened in the unrecorded sessions 06–15 take as `capitolo` the first recorded session that mentions them, or 16, the first after the gap.
 
 ## Site-specific notes
 
@@ -20,5 +21,5 @@ Companion site for a Curse of Strahd (D&D 5e) campaign, at strahd.ogreballerino.
 - Renaming a place also means updating its id in the map's `nodes` array.
 - Character sheets are on (`features.schede`), with Foundry as their source of truth (2014 rules, Plutonium): after every session, `pnpm foundry schede strahd <N>` refreshes the current level's snapshots (items, coins, everything) and starts a new one for whoever levelled up, with session N. Fix a wrong sheet in Foundry, never in the JSON. The exports, as checked and corrected, live in `foundry/livello-NN/` (gitignored: Plutonium fills them with the books' text, which must not reach the public repo).
 - The next session date is set from Discord with `/next` (the `discord-bot` skill); the home page reads it from the bot.
-- **Dice:** the Foundry world's address and login are in `.env` (gitignored): `pnpm foundry schede strahd` exports the characters, `pnpm foundry dadi strahd <N>` a session's rolls (the `new-session` skill's dice step). Madama Eva writes `dadi.discorso`. Sessions 11–13 were played on Roll20: their dice came from the old Directus `rolls` collection.
+- **Dice:** the Foundry world's address and login are in `.env` (gitignored): `pnpm foundry schede strahd` exports the characters, `pnpm foundry dadi strahd <N>` a session's rolls (the `new-session` skill's dice step). Madama Eva writes `dadi.discorso`. Sessions 21–23 were played on Roll20: their dice came from the old Directus `rolls` collection.
 - **Discord letter:** Strahd von Zarovich writes it (`promemoria.lettera`, see the `new-session` skill), from his castle: aristocratic, sardonic, cruelly courteous, an invitation that sounds like a threat. Signed «S.».

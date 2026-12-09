@@ -10,6 +10,6 @@ Chi è il nobile incappucciato che usa la magia di trasporto?
 
 Nella [[sessione-02|sessione 2]], al [[Casolare fuori Goya]], un bagliore viola porta via un membro de [[I Fratelli Banditi|la setta]]: [[Don Matteor]] riconosce una magia di trasporto.
 
-Nella [[sessione-07|sessione 7]] lo stesso bagliore viola compare all'ultimo piano della [[Villa del Borgomastro]]. Nella [[sessione-10|sessione 10]] il [[Figlio di Vargas (nome sconosciuto)|figlio di Vargas]] racconta di un nobile incappucciato, fatto entrare da [[Gertrude]], che ha attivato l'incantesimo a mani nude, senza cerchio, ed è sparito.
+Nella [[sessione-17|sessione 17]] lo stesso bagliore viola compare all'ultimo piano della [[Villa del Borgomastro]]. Nella [[sessione-20|sessione 20]] il [[Figlio di Vargas (nome sconosciuto)|figlio di Vargas]] racconta di un nobile incappucciato, fatto entrare da [[Gertrude]], che ha attivato l'incantesimo a mani nude, senza cerchio, ed è sparito.
 
-Nella [[sessione-13|sessione 13]] [[Madama Eva]] dice che una decina di giorni prima i suoi hanno visto una figura incappucciata sulla vecchia strada di Svalich, verso [[Vallaki]].
+Nella [[sessione-23|sessione 23]] [[Madama Eva]] dice che una decina di giorni prima i suoi hanno visto una figura incappucciata sulla vecchia strada di Svalich, verso [[Vallaki]].
