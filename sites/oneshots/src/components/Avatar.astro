@@ -7,9 +7,10 @@ interface Props {
 }
 const { character, size = 'md' } = Astro.props;
 const { titolo, immagine } = character.data;
+// Two letters don't fit in the small seal.
 const initials = titolo
   .split(/\s+/)
-  .slice(0, 2)
+  .slice(0, size === 'sm' ? 1 : 2)
   .map((w) => w[0])
   .join('');
 ---
