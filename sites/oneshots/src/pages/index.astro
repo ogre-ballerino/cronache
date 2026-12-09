@@ -10,7 +10,7 @@ const BOARD_SIZE = 9;
 
 const adventures = (await getCollection('sessions')).sort((a, b) => b.data.numero - a.data.numero);
 const pinned = adventures.slice(0, BOARD_SIZE);
-const hasCharacters = (await getCollection('personaggi')).length > 0;
+const hasRegulars = (await getCollection('personaggi', ({ data }) => !data.ospite)).length > 0;
 ---
 <BaseLayout masthead>
   <Fragment slot="masthead">
@@ -36,7 +36,7 @@ const hasCharacters = (await getCollection('personaggi')).length > 0;
     <p class="board-more"><a href={sectionUrl('diario')}>Tutti i {adventures.length} avvisi</a></p>
   )}
 
-  {hasCharacters && (
+  {hasRegulars && (
     <section class="board-section">
       <h2 class="board-title">Gli habitué</h2>
       <p class="board-lede">Chi torna più spesso al tavolo.</p>

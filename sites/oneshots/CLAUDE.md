@@ -11,7 +11,7 @@ Companion site for the standalone one-shots played at the Ogre Ballerino, at one
 ## Frontmatter
 
 - `sessions/` (adventures): the filename is the kebab-case title (e.g. `il-faro-spento.md`), not `sessione-NN`. Besides the core fields: `sistema`, `livello` (character level, if the system has levels), `fonte` (the published adventure, omitted for homebrew), `ambientazione`, `personaggi` (the `titolo` of each player character who took part), `esito` (`compiuta`|`fallita`|`in corso`, only when clear from play; `in corso` when it continues another evening). Leave `master` out unless the user gives a nickname to show. A one-shot that spills over into a second evening stays in the same file: append new `##` sections and update `esito`.
-- `personaggi/`: `classe`, `razza`, `sistema`. A character has ONE file for their whole career: before creating one, match the name against the existing characters (including speech-to-text near-misses); a returning character is listed in the adventure's `personaggi` and gets a paragraph appended about this adventure, linking it.
+- `personaggi/`: `classe`, `razza`, `sistema`. A character has ONE file for their whole career: before creating one, match the name against the existing characters (including speech-to-text near-misses); a returning character is listed in the adventure's `personaggi` and gets a paragraph appended about this adventure, linking it. `ospite: true` marks a character who won't be played again (a guest table, a player passing through): they keep their page and their place on the adventure's notice, but stay out of "Gli habitué". Ask when it isn't clear from the user.
 
 ## Site-specific notes
 

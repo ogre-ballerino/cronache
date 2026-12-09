@@ -14,5 +14,10 @@ export const collections = campaignCollections({
     personaggi: z.array(z.string()).default([]),
     esito: z.enum(['compiuta', 'fallita', 'in corso']).optional(),
   },
-  personaggi: { classe: z.string().optional(), razza: z.string().optional(), sistema },
+  personaggi: {
+    classe: z.string().optional(),
+    razza: z.string().optional(),
+    sistema,
+    ospite: z.boolean().default(false),
+  },
 });

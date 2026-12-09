@@ -9,7 +9,7 @@ import { isAlive } from '@cronache/core/lib/status.mjs';
 // Whoever has played the most one-shots comes first.
 const regulars = (
   await Promise.all(
-    (await getCollection('personaggi')).map(async (character) => ({
+    (await getCollection('personaggi', ({ data }) => !data.ospite)).map(async (character) => ({
       character,
       count: await adventureCount(character),
       portrait: fullPortrait(character.id) ?? character.data.immagine,
