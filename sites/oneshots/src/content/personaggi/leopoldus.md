@@ -2,6 +2,7 @@
 titolo: Leopoldus
 classe: Paladino
 sistema: dnd5e
+ospite: true
 stato: vivo
 estratto: Paladino della Gilda dei Guardiani, nobile, educato e chiuso in un'armatura pesante; più pratico che teorico, apre la fila e fa a pezzi i non morti con colpi radiosi.
 tag: [punizione divina, nobile, pennacchio]

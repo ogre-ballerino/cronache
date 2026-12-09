@@ -2,6 +2,7 @@
 titolo: Elvira
 classe: Warlock
 sistema: dnd5e
+ospite: true
 stato: viva
 estratto: Warlock della Gilda dei Guardiani, armata di deflagrazione occulta e falcetto; l'unica a non piegarsi all'urlo della Regina Martire.
 tag: [deflagrazione occulta, comando]

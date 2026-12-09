@@ -2,6 +2,7 @@
 titolo: Maya
 classe: Barbaro
 sistema: dnd5e
+ospite: true
 stato: viva
 estratto: Barbara della Gilda dei Guardiani che chiude sempre la fila; atterrata dalla Regina Martire, si rialza e le pianta la lama nel petto, rimandandola nella sua prigione.
 tag: [furia, retroguardia]

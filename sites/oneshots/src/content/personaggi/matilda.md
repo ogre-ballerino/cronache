@@ -3,6 +3,7 @@ titolo: Matilda
 classe: Ranger
 razza: Halfling
 sistema: dnd5e
+ospite: true
 stato: viva
 estratto: Ranger halfling della Gilda dei Guardiani, la più rissosa del gruppo, che carica i ghoul urlando; legge le tracce, risolve l'enigma della cripta e cura le ferite dei compagni.
 tag: [tracce, arco lungo, scimitarra]

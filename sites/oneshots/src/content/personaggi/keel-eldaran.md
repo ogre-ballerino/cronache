@@ -3,6 +3,7 @@ titolo: Keel Eldaran
 classe: Mago
 razza: Elfo
 sistema: dnd5e
+ospite: true
 stato: vivo
 estratto: Mago elfo della Gilda dei Guardiani, studioso e scontroso, che avrebbe preferito passare il ponte festivo sui libri; è lui a capire come rinforzare i sigilli della Regina Martire.
 tag: [studioso, fuoco, armatura magica]

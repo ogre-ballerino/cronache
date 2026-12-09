@@ -3,6 +3,7 @@ titolo: Dwalin
 classe: Guerriero
 razza: Nano
 sistema: dnd5e
+ospite: true
 stato: vivo
 estratto: Nano guerriero della Gilda dei Guardiani, rancoroso e testardo, che carica con lo spadone sollevato sopra la testa e quando gli manca la magia tira le catene a forza di braccia.
 tag: [spadone, rancore]
