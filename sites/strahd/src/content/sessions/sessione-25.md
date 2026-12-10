@@ -72,7 +72,7 @@ Anche la [[Locanda di Urwin]] li accoglie con una scena amara: uno dei due batte
 
 Al piano di sopra le porte sono aperte e non c'è nessuno. Nella camera matrimoniale di [[Urwin]] Erieth trova in un cassetto il registro dei conti della locanda, un calamaio e due penne fatte con lunghissime piume nere, come di un corvo enorme; Artemis scova un doppio fondo, ma dentro resta solo una ridicola manciata di spiccioli, come se tutto il resto fosse già stato preso. Nella camera dei bambini ci sono giocattoli caduti a terra, letti disfatti, una parte dei vestiti portata via: qui c'è stato meno accanimento.
 
-Di fronte, una porta è quasi spezzata da molteplici graffi di artigli. Dentro c'è la piccola stanza di [[Rictavio]]: un letto con coperte di pelliccia di lupo, una cassapanca vuota, un armadio vuoto, una sedia ribaltata, i resti di una lampada a olio e, a terra, mezzo strappato, un diario rilegato in pelle rossa — quello su cui Erieth lo vedeva sempre scrivere. Erieth lo prende. Ai due sembra strano che Rictavio abbia portato via tutto tranne il diario a cui teneva tanto.
+Di fronte, una porta è quasi spezzata da molteplici graffi di artigli. Dentro c'è la piccola stanza di [[Rictavio]]: un letto con coperte di pelliccia di lupo, cassapanca e armadio vuoti, una sedia ribaltata e, a terra, mezzo strappato, un diario rilegato in pelle rossa — quello su cui Erieth lo vedeva sempre scrivere. Erieth lo prende. Ai due sembra strano che Rictavio abbia portato via tutto tranne il diario a cui teneva tanto.
 
 ## Lo scrigno nel fienile
 

@@ -94,7 +94,7 @@ Le porte di legno, con fasce di ferro arrugginite e battenti a forma di piccoli 
 
 ## L'atrio dei busti
 
-L'atrio sembra la tomba di un re: una grande scalinata sale a balconi di pietra sorretti da pilastri e archi, e sul pianerottolo è appeso un alto arazzo con un nobile in armatura d'argento. Sei doppie porte si aprono tutt'intorno; lungo le pareti, su piedistalli di marmo, tre busti di alabastro raffigurano uomini di bell'aspetto, un quarto giace in frantumi sul pavimento a mosaico. Due lampadari di ferro battuto pendono dal soffitto come mostruosi ragni neri. Sulle armature dei busti il gruppo riconosce il simbolo del drago portato dai cavalieri non-morti incontrati sulla strada.
+L'atrio sembra la tomba di un re: una grande scalinata sale ai balconi di pietra, e sul pianerottolo è appeso un alto arazzo con un nobile in armatura d'argento. Lungo le pareti, su piedistalli di marmo, tre busti di alabastro raffigurano uomini di bell'aspetto; un quarto giace in frantumi sul pavimento. Sulle armature dei busti il gruppo riconosce il simbolo del drago portato dai cavalieri non-morti incontrati sulla strada.
 
 Mentre si guardano intorno, un'enorme ombra di drago scivola sul pavimento e sulle pareti, accompagnata da un sibilo basso e bestiale, e scompare. Non c'è nessuna luce che possa averla proiettata.
 
@@ -108,7 +108,7 @@ Dal fondo della villa arriva un tintinnio di pezzi d'armatura. Il gruppo si chie
 
 ## Le stanze della villa
 
-Nel salotto accanto, tra drappi di velluto lacero e mobili rovesciati, un affresco sbiadito sul soffitto raffigura draghi metallici e uccelli colorati sotto nuvole bianche. Nelle leggende i draghi metallici sono quelli buoni: forse quello di Argynvostholt era davvero un ordine di paladini. Un corridoio di casse sfasciate porta a un cancello chiuso da catena e lucchetto, oltre il quale una scaletta scende all'esterno; Artemis prova ad aprirlo, ma uno dei suoi attrezzi da scasso si spezza. Oltre c'è una stanza circolare con i resti di una mezza dozzina di letti e qualche vestito semplice, poi una cucina saccheggiata, con il pavimento coperto di utensili arrugginiti e stoviglie rotte.
+Nel salotto accanto, saccheggiato come il primo, un affresco sbiadito sul soffitto raffigura draghi metallici in volo. Nelle leggende i draghi metallici sono quelli buoni: forse quello di Argynvostholt era davvero un ordine di paladini. Un corridoio di casse sfasciate porta a un cancello chiuso da catena e lucchetto, oltre il quale una scaletta scende all'esterno; Artemis prova ad aprirlo, ma uno dei suoi attrezzi da scasso si spezza. Oltre c'è una camerata circolare con i resti di una mezza dozzina di letti, poi una cucina saccheggiata.
 
 Nel camino annerito una pentola di ferro dondola sul suo gancio, tintinnando a scatti. Mentre gli altri la fissano, da dietro le porte chiuse sul lato opposto arriva uno stridio metallico. Artemis si sporge verso la pentola, e ne schizza fuori un pipistrello, che lui afferra al volo a mani nude. Dalle finestre della cucina si vede che il giardino dietro la villa è un cimitero. Le finestre sono strette, e Don Matteor, con la sua armatura, non ci passerebbe: o escono tutti o nessuno. Non resta che affrontare il cavaliere. Don Matteor invoca la sua signora e cura tutti.
 
