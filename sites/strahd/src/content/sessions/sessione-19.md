@@ -27,11 +27,9 @@ dadi:
       serieNera: 1
 ---
 
-Il gruppo nota, con un po' di ritardo, un problema nel loro sistema di segnalazione coi corvi organizzato con [[Urwin]]: era pensato solo per avvisare dalla piazza verso la [[Villa del Borgomastro]], non viceversa — un buco nel piano di cui si accorgono solo ora.
-
 ## In cima alla villa
 
-[[Erieth]], ancora invisibile, si è arrampicato fino all'ultima soffitta polverosa raggiunta nella sessione precedente. Nota che la lanterna sul vecchio tavolo contiene dell'olio e sembra usata di recente. Ascolta alla porta (nessun suono, prova perfetta), la apre lentamente: oltre si apre una soffitta molto più grande, piena di mobili vecchi coperti da lenzuola bianche, casse, bauli — attraverso il caos si intravede un sentiero ben battuto. Una finestra si affaccia su quello che è in realtà la prosecuzione del tetto, non un balcone.
+[[Erieth]], ancora invisibile, si è arrampicato fino all'ultima soffitta polverosa della [[Villa del Borgomastro|villa]], raggiunta nella sessione precedente. Nota che la lanterna sul vecchio tavolo contiene dell'olio e sembra usata di recente. Ascolta alla porta (nessun suono, prova perfetta), la apre lentamente: oltre si apre una soffitta molto più grande, piena di mobili vecchi coperti da lenzuola bianche, casse, bauli — attraverso il caos si intravede un sentiero ben battuto. Una finestra si affaccia su quello che è in realtà la prosecuzione del tetto, non un balcone.
 
 Per non interrompere la propria invisibilità, Erieth agita la lanterna spenta per attirare l'attenzione del gufo famiglio di [[Tariq]], in ricognizione nei paraggi. Una volta stabilito il contatto, chiede che gli venga portata su la corda: troppo pesante per il gufo, viene invece sollevata con Mano Magica.
 
