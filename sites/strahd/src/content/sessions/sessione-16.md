@@ -17,7 +17,7 @@ Il gruppo rientra a [[Vallaki]] con il carro del [[Wizard of Wines]], accompagna
 
 ## Trattativa con Urwin
 
-[[Erieth]] entra nella locanda e parla privatamente con [[Urwin]]: si raggiunge un accordo per cui il gruppo cede apparentemente l'intero carico, ma in realtà trattiene una botte e mezza e delle bottiglie. Le botti vuote vengono ricaricate sul carro per mantenere le apparenze, e il carro viene nascosto nella stalla/colombaia di Urwin, sorvegliata dai corvi.
+[[Erieth]] entra nella locanda e parla privatamente con [[Urwin]]: si raggiunge un accordo per cui il gruppo cede apparentemente l'intero carico, ma in realtà trattiene una botte e mezza e delle bottiglie. Le botti vuote vengono ricaricate sul carro per mantenere le apparenze, e il carro viene nascosto nella colombaia di Urwin, che fa anche da stalla, sorvegliata dai corvi.
 
 ![Incisione: la stalla-colombaia di Urwin, con le porte sbarrate a croce e una fila di corvi lungo il tetto](/images/sessioni/sessione-16-colombaia-arte.webp)
 
@@ -27,7 +27,7 @@ Urwin fornisce informazioni preziose su [[Rictavio]] e il suo carro chiuso (simi
 
 ## La lettera di Strahd
 
-Di ritorno in stanza, il gruppo trova una lettera sigillata con lo stemma di [[Strahd von Zarovich]] (corvo rampante + castello): un invito formale a cena al [[Castello Ravenloft]], firmato Conte Strahd von Zarovich. Nessuna traccia magica rilevata.
+Di ritorno in stanza, il gruppo trova una lettera sigillata con lo stemma di [[Strahd von Zarovich]], un corvo rampante sopra un castello: un invito formale a cena al [[Castello Ravenloft]], firmato Conte Strahd von Zarovich. Nessuna traccia magica rilevata.
 
 ## Piano per il giorno dopo
 
@@ -35,8 +35,4 @@ Il gruppo pianifica la festa del borgomastro: [[Don Matteor]], [[Ismark Kolyanov
 
 ## Recupero di Ismark e Ireena
 
-Il gruppo raggiunge la [[Chiesa di Vallaki]], dove Ismark e Ireena si sono rifugiati: la chiesa è più barricata del solito (porta sbarrata, panca incastrata) dopo i tentativi notturni dei vampiri di entrare. Don Matteor convince Ismark a partecipare alla festa del giorno dopo come parte del piano. Il gruppo fa una donazione di 5 monete d'oro a [[Padre Lucian Petrovich]] per i rifugiati.
-
-## Fine serata
-
-Cena in locanda (stufato di lupo); Urwin viene incaricato di tenere d'occhio la casa del borgomastro durante la notte.
+Il gruppo raggiunge la [[Chiesa di Vallaki]], dove Ismark e Ireena si sono rifugiati: la chiesa è più barricata del solito (porta sbarrata, panca incastrata) dopo i tentativi notturni dei vampiri di entrare. Don Matteor convince Ismark a partecipare alla festa del giorno dopo come parte del piano. Il gruppo fa una donazione di 5 monete d'oro a [[Padre Lucian Petrovich]] per i rifugiati. Tornati alla locanda per cena, incaricano Urwin di tenere d'occhio la casa del borgomastro durante la notte.

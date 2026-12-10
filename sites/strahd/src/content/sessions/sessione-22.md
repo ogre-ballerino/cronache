@@ -90,7 +90,7 @@ Lontano dagli altri, in lingua drow, Erieth e Artemis concordano che la «meretr
 
 Al carro il gruppo fa il punto. Tariq è rimasto affascinato da Madama Eva, crede al potere delle sue carte e ricorda che ha dato il permesso di prendere la spada. Erieth è convinto del contrario: i Vistani stanno con Strahd, bivaccano e festeggiano mentre il resto di Barovia è terrorizzato, e vogliono che il gruppo uccida il vampiro al posto loro per prenderne il posto. Propone di prendere al campo ciò che serve e andarsene.
 
-Ismark e Ireena, rimasti al carro, sono a disagio. Ismark propone di tornare a casa loro al [[Villaggio di Barovia]]; Erieth gli ricorda che è la casa in cui Strahd ha trovato sua sorella, ed è costretto ad abbassare lo sguardo. Si offre di fare la guardia al carro, al vino e ai cavalli, ma preferirebbe che Ireena dormisse in mezzo al gruppo, temendo di non poterla proteggere: lei, stizzita, ribatte di saper badare a se stessa, e Artemis le strizza l'occhio. Un Vistano di passaggio — Marcus, il matto del campo — vuole solo giocare a carte e se ne va col suo cagnolino.
+Ismark e Ireena, rimasti al carro, sono a disagio. Ismark propone di tornare a casa loro al [[Villaggio di Barovia]]; Erieth gli ricorda che è la casa in cui Strahd ha trovato sua sorella, ed è costretto ad abbassare lo sguardo. Si offre di fare la guardia al carro, al vino e ai cavalli, ma preferirebbe che Ireena dormisse in mezzo al gruppo, temendo di non poterla proteggere: lei, stizzita, ribatte di saper badare a se stessa, e Artemis le strizza l'occhio.
 
 ## I due oggetti magici
 
@@ -116,6 +116,6 @@ Don Matteor, per farsi vedere tra i Vistani, ascolta il cantastorie raccontare d
 
 ## Identificazioni
 
-Sul carro Tariq identifica l'elsa: è un'arma magica che richiede un legame, con un bonus di +2. Chi vi è legato può evocarne con un gesto la lama, fatta di pura radianza; è accurata, versatile e particolarmente letale contro i non-morti. Ed è senziente, con una volontà propria. Artemis sente che si è già legata a lui. Tariq vorrebbe ringraziare Madama Eva; Artemis ed Erieth replicano che hanno fatto tutto da soli. Tutti concordano di tenere l'elsa nascosta e di toglierla ad Artemis se dovesse prendere il sopravvento.
+Sul carro Tariq identifica l'elsa: è un'arma magica potente, che va legata a sé. Chi vi è legato può evocarne con un gesto la lama, fatta di pura radianza e particolarmente letale contro i non-morti. Ed è senziente, con una volontà propria. Artemis sente che si è già legata a lui. Tariq vorrebbe ringraziare Madama Eva; Artemis ed Erieth replicano che hanno fatto tutto da soli. Tutti concordano di tenere l'elsa nascosta e di toglierla ad Artemis se dovesse prendere il sopravvento.
 
 Resta l'oggetto nella tenda. Erieth rende invisibile Artemis con un tocco — un'energia negativa che gli porta via la gioia della scoperta — e Artemis, silenzioso come un gatto, scassina il bauletto al primo tentativo accanto al Vistano che russa. Dentro c'è una boccetta di liquido arancione come il fuoco; l'altro bauletto è vuoto, senza doppi fondi. Tornato al carro, la consegna a Erieth, che non riesce a capire cosa sia; Tariq la riconosce come una pozione di soffio di fuoco, ed Erieth la tiene per sé. Poi il gruppo va a dormire all'accampamento.

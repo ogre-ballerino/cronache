@@ -27,11 +27,9 @@ dadi:
       serieNera: 1
 ---
 
-Il gruppo nota, con un po' di ritardo, un problema nel loro sistema di segnalazione coi corvi organizzato con [[Urwin]]: era pensato solo per avvisare dalla piazza verso la [[Villa del Borgomastro]], non viceversa — un buco nel piano di cui si accorgono solo ora.
-
 ## In cima alla villa
 
-[[Erieth]], ancora invisibile, si è arrampicato fino all'ultima soffitta polverosa raggiunta nella sessione precedente. Nota che la lanterna sul vecchio tavolo contiene dell'olio e sembra usata di recente. Ascolta alla porta (nessun suono, prova perfetta), la apre lentamente: oltre si apre una soffitta molto più grande, piena di mobili vecchi coperti da lenzuola bianche, casse, bauli — attraverso il caos si intravede un sentiero ben battuto. Una finestra si affaccia su quello che è in realtà la prosecuzione del tetto, non un balcone.
+[[Erieth]], ancora invisibile, si è arrampicato fino all'ultima soffitta polverosa della [[Villa del Borgomastro|villa]], raggiunta nella sessione precedente. Nota che la lanterna sul vecchio tavolo contiene dell'olio e sembra usata di recente. Ascolta alla porta senza sentire alcun suono e la apre lentamente: oltre si apre una soffitta molto più grande, piena di mobili vecchi coperti da lenzuola bianche, casse, bauli — attraverso il caos si intravede un sentiero ben battuto. Una finestra si affaccia su quello che è in realtà la prosecuzione del tetto, non un balcone.
 
 Per non interrompere la propria invisibilità, Erieth agita la lanterna spenta per attirare l'attenzione del gufo famiglio di [[Tariq]], in ricognizione nei paraggi. Una volta stabilito il contatto, chiede che gli venga portata su la corda: troppo pesante per il gufo, viene invece sollevata con Mano Magica.
 
@@ -47,9 +45,9 @@ Procedono con cautela lungo il sentiero tra le cianfrusaglie — Tariq avanti (i
 
 ## La porta con il teschio
 
-Il sentiero termina davanti a una robusta porta di legno con un teschio intagliato e un cartello appeso: "Non va tutto bene". Da oltre la porta proviene la voce di un giovane, che sembra recitare — male — un incantesimo di teletrasporto. Un controllo arcano conferma il sospetto.
+Il sentiero termina davanti a una robusta porta di legno con un teschio intagliato e un cartello appeso: "Non va tutto bene". Da oltre la porta proviene la voce di un giovane, che sembra recitare — male — un incantesimo di teletrasporto. Un esame arcano conferma il sospetto.
 
-Decisi a entrare, spalancano la porta di scatto: scatta una trappola runica esplosiva che li investe con una scarica elettrica (danni pesanti, in parte evitati da Erieth con un balzo indietro riflesso). Dietro la porta si rivela uno studio improvvisato ricavato nella soffitta: tavoli coperti di pergamene con diagrammi di cerchi di teletrasporto, una libreria con una collezione di scheletri di gatto, un tappeto impolverato davanti a una cassapanca — e, nell'angolo nord-ovest della stanza, tre bambini piccoli in piedi, immobili, di spalle.
+Decisi a entrare, spalancano la porta di scatto: scatta una trappola runica esplosiva che li investe con una scarica elettrica che li ferisce gravemente; Erieth la evita in parte con un balzo indietro. Dietro la porta si rivela uno studio improvvisato ricavato nella soffitta: tavoli coperti di pergamene con diagrammi di cerchi di teletrasporto, una libreria con una collezione di scheletri di gatto, un tappeto impolverato davanti a una cassapanca — e, nell'angolo nord-ovest della stanza, tre bambini piccoli in piedi, immobili, di spalle.
 
 ![Incisione: una libreria con una collezione di scheletri di gatto: teschi in fila, uno scheletro intero disteso su un ripiano](/images/sessioni/sessione-19-gatti-arte.webp)
 
