@@ -122,7 +122,7 @@ L'uomo con il garofano si presenta: è [[Albin Grau]], l'uomo dietro *Nosferatu*
 
 La fotografia di HP: Agatha, Grau e Salem alla Weiße Maus.
 
-Hans va al bancone e conosce Belzoni, uomo di mondo di origini italiane, che dice di essere lì da grande appassionato di cabaret. Hans lo invita al tavolo, ma HP non gli crede del tutto: non è lì solo per Anita. Belzoni, con insistenza e qualche marco, si fa servire dell'assenzio, che in Germania è illegale.
+Hans va al bancone e conosce Belzoni, uomo di mondo di origini italiane, che dice di essere lì da grande appassionato di cabaret. Hans lo invita al tavolo, ma HP non gli crede del tutto: non è lì solo per Anita.
 
 Il secondo numero è *Salomè, principessa di Giudea*: un grande vaso di bronzo colmo di sangue, una donna in mantello scarlatto trascinata da una guardia romana, che ne aspira l'odore e si rianima, danza nuda dietro un ventaglio di piume di struzzo e infine si copre di sangue. Qualche schizzo arriva fino al loro tavolo. Ora anche i dubbiosi applaudono, e la sala si scalda: le mani si allungano, le distanze si accorciano. Solo Grau e l'uomo nel palchetto restano lucidi.
 
