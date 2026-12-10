@@ -31,3 +31,5 @@ Nella [[sessione-23|sessione 23]] si è offerta per prima per il turno di guardi
 Nella [[sessione-24|sessione 24]] si è vista davvero in azione per la prima volta: ha piantato la spada nell'occhio di uno zombie e ha affrontato il cavaliere non-morto, scalfendogli l'elmo.
 
 Nella [[sessione-25|sessione 25]], di nuovo a [[Vallaki]] ormai senza guardie, ha mostrato la stessa paura del fratello davanti a una scena già vista a Barovia. Nella casupola dove il gruppo ha passato la notte ha chiuso da sola gli scuri delle finestre.
+
+Nella [[sessione-27|sessione 27]], ad [[Argynvostholt]], ha fatto la guardia all'altra porta durante il breve riposo del gruppo.

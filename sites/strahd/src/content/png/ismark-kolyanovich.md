@@ -27,3 +27,5 @@ Nella [[sessione-23|sessione 23]] ha preferito non conoscere [[Madama Eva]], res
 Nella [[sessione-24|sessione 24]], curato da [[Don Matteor]], è tornato in piedi e ha finito due zombie, l'ultimo decapitandolo al fianco della sorella. Ha aiutato Don Matteor a spostare il tronco che bloccava la strada e a spingere il carro, rimasto senza cavalli, fino a [[Vallaki]].
 
 Nella [[sessione-25|sessione 25]] ha scoperto con [[Ireena]] che il bando da [[Vallaki]] non ha più senso: la città è in rivolta, senza guardie, e la scena gli ha ricordato con terrore quella vista al [[Villaggio di Barovia]]. Ha portato con [[Don Matteor]] la botte di vino fino alla casupola dove il gruppo si è rifugiato, l'ha sprangata con le gambe di un tavolo e ha fatto il secondo turno di guardia.
+
+Nella [[sessione-27|sessione 27]], ad [[Argynvostholt]], ha fatto la guardia al gruppo durante il breve riposo, seduto contro i cardini della porta con la spada pronta, accettando ormai in silenzio il ruolo di retroguardia.

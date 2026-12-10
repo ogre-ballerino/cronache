@@ -81,3 +81,7 @@ Il gruppo scopre che [[Vallaki]] è in piena guerra civile: parte del popolo è 
 ## Ad Argynvostholt
 
 Convinto da [[Don Matteor]] a cercare il posto più vicino tra quelli indicati da [[Madama Eva]], il gruppo lascia [[Vallaki]], dove i corvi sono spariti e la [[Chiesa di Vallaki|chiesa]], sprangata da fuori, è diventata un mattatoio. Lungo la strada trova una tomba senza nome scoperchiata dall'interno. [[Argynvostholt]] è una dimora in rovina custodita da una statua di drago ormai scarica; dentro, un'ombra di drago scivola sui muri e un drago di fiamma esplode da un focolare. I cavalieri non-morti che il gruppo sperava di farsi alleati lo attaccano accecati dall'odio, rifiutando di farlo parlare con il loro comandante: il gruppo ne distrugge tre.
+
+## Il simbolo di Ravenkind
+
+Ad [[Argynvostholt]] un carro dei Vistani lascia davanti alla villa una bara con il nome di [[Tariq]], piena di pipistrelli. Nella cantina il gruppo trova [[Savid]], un elfo del crepuscolo ferito, che racconta di [[Arabelle]], una ragazzina vistana scomparsa, della sposa che [[Strahd von Zarovich|Strahd]] volle tra gli elfi, [[Patrina Velikovna]], e del drago d'argento [[Argynvost]], signore della villa, ucciso dai soldati di Strahd. In cima alla torre, la vetta più alta delle carte di [[Madama Eva]], il gruppo trova il Simbolo Sacro di Ravenkind, e con un lupo evocato dalla borsa dei trucchi alle stanghe del carro parte verso il campo vistano a sud di [[Vallaki]].

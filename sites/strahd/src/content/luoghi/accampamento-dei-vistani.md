@@ -12,3 +12,5 @@ Il gruppo lo raggiunge nella [[sessione-21|sessione 21]]: una radura accanto a u
 Nella [[sessione-22|sessione 22]] il gruppo passa la notte al campo con il permesso di [[Madama Eva]], che gli legge i tarocchi e gli concede di prendere ciò che troverà. Con Individuazione del Magico [[Don Matteor]] vi scopre due oggetti magici: [[Artemis]] sottrae da un carro chiuso un'elsa senziente e, da un bauletto in una tenda, una pozione di soffio di fuoco, senza che i Vistani se ne accorgano.
 
 Nella [[sessione-23|sessione 23]] il gruppo vi passa una notte di pioggia, con turni di guardia, e la mattina dopo fa colazione con [[Madama Eva]] prima di ripartire verso [[Vallaki]]. Eva rivela che esiste un altro piccolo campo vistano, fuori città a sud di Vallaki.
+
+Nella [[sessione-27|sessione 27]] [[Savid]] spiega che il secondo campo vistano, a sud di [[Vallaki]], sta su una collina, e ai suoi piedi vivono gli elfi del crepuscolo. Il gruppo vi si dirige con un carro vistano.

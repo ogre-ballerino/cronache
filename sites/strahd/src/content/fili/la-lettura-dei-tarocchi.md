@@ -13,3 +13,5 @@ Nella [[sessione-22|sessione 22]] Madama Eva legge al gruppo cinque carte: un te
 Nella [[sessione-23|sessione 23]] Eva parla di un altro piccolo campo vistano a sud di [[Vallaki]], di «cugini» con cui non è in buoni rapporti.
 
 Nella [[sessione-26|sessione 26]] [[Don Matteor]] si chiede se il bambino scomparso non sia uno dei bambini rapiti dai lupi a Vallaki.
+
+Nella [[sessione-27|sessione 27]] il gruppo trova ad [[Argynvostholt]] il simbolo sacro: il Simbolo Sacro di Ravenkind. L'elfo [[Savid]] parla di una ragazzina vistana scomparsa dal campo a sud di Vallaki, [[Arabelle]], e [[Don Matteor]] pensa che sia lei il bambino scomparso con la chiave del tesoro. Avvicinata al simbolo, l'elsa vibra, come se i due si fossero ritrovati.
