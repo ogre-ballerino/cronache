@@ -2,7 +2,7 @@
 titolo: "La madre di Strahd"
 tipo: mistero
 stato: aperto
-capitolo: 6
+capitolo: 16
 estratto: "Baba Lysaga si fa chiamare «la madre di Strahd» ed è contraria ai druidi del Wizard of Wines. È un'alleata, o un'altra pedina del conte?"
 ---
 

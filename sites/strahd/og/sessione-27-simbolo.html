@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Sessione XXVII · Il simbolo nella torre</title>
+  <link rel="stylesheet" href="og.css" />
+</head>
+<body>
+  <main class="card">
+
+    <!-- the top of the tower: ravens on the tie beam under the cone, and the sun of platinum among the rags -->
+    <svg class="woodcut" viewBox="-660 -50 1200 630" data-arte="-420 64 1380 517.5" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" />
+          <feDisplacementMap in="SourceGraphic" scale="2.5" />
+        </filter>
+        <filter id="ink" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0.937  0 0 0 0 0.902  0 0 0 0 0.816  9 0 0 0 -6.5" result="specks" />
+          <feComposite in="specks" in2="SourceGraphic" operator="in" result="worn" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="worn" /></feMerge>
+        </filter>
+        <clipPath id="w1"><path d="M205.0 420 V327.0 A65.0 65.0 0 0 1 335.0 327.0 V420 Z" /></clipPath>
+        <clipPath id="w2"><path d="M-258.0 420 V328.0 A48.0 48.0 0 0 1 -162.0 328.0 V420 Z" /></clipPath>
+        <clipPath id="w3"><path d="M702.0 420 V328.0 A48.0 48.0 0 0 1 798.0 328.0 V420 Z" /></clipPath>
+        <clipPath id="floor"><rect x="-700" y="440" width="1940" height="300" /></clipPath>
+        <g id="raven">
+          <path d="M4 0 L2 -9 C-8 -10 -22 -12 -32 -8 L-52 4 L-47 -4 L-54 -3 L-36 -16 C-30 -30 -14 -38 2 -38 C6 -45 12 -48 18 -46 L32 -41 L18 -39 C18 -32 15 -22 8 -13 L8 0 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" stroke-linejoin="round" />
+          <path d="M14 -42 l2 0" stroke="#efe6d0" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M-6 -24 C-14 -20 -22 -18 -30 -13 M-4 -18 C-12 -15 -20 -13 -26 -10" stroke="#efe6d0" stroke-width="1" fill="none" stroke-linecap="round" />
+        </g>
+      </defs>
+
+      <g filter="url(#ink)">
+        <g filter="url(#cut)">
+          <rect x="-700" y="-80" width="1940" height="760" fill="#2a2016" />
+
+          <!-- the cone of the roof: rafters running up to the apex, the hole the ravens fly through -->
+          <g stroke="#efe6d0" fill="none" stroke-linecap="round">
+            <path d="M270 -140 L-620 230" stroke-width="3.4" />
+            <path d="M270 -140 L-510 230" stroke-width="3.4" />
+            <path d="M270 -140 L-400 230" stroke-width="3.4" />
+            <path d="M270 -140 L-290 230" stroke-width="3.4" />
+            <path d="M270 -140 L-180 230" stroke-width="3.4" />
+            <path d="M270 -140 L-70 230" stroke-width="3.4" />
+            <path d="M270 -140 L40 230" stroke-width="3.4" />
+            <path d="M270 -140 L150 230" stroke-width="3.4" />
+            <path d="M270 -140 L260 230" stroke-width="3.4" />
+            <path d="M270 -140 L370 230" stroke-width="3.4" />
+            <path d="M270 -140 L480 230" stroke-width="3.4" />
+            <path d="M270 -140 L590 230" stroke-width="3.4" />
+            <path d="M270 -140 L700 230" stroke-width="3.4" />
+            <path d="M270 -140 L810 230" stroke-width="3.4" />
+            <path d="M270 -140 L920 230" stroke-width="3.4" />
+            <path d="M270 -140 L1030 230" stroke-width="3.4" />
+            <path d="M270 -140 L1140 230" stroke-width="3.4" />
+            <path d="M-700 60 H1240" stroke-width="1.6" />
+          </g>
+          <path d="M240 -58 C248 -78 292 -78 300 -58 C294 -46 246 -46 240 -58 Z" fill="#efe6d0" />
+
+          <!-- king post, struts and the tie beam the ravens sit on -->
+          <path d="M260 -60 H280 V170 H260 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.4" />
+          <path d="M270 80 L150 170 M270 80 L390 170" stroke="#efe6d0" stroke-width="12" stroke-linecap="round" />
+          <path d="M270 80 L150 170 M270 80 L390 170" stroke="#2a2016" stroke-width="7" stroke-linecap="round" />
+          <path d="M-700 170 H1240 V200 H-700 Z" fill="#2a2016" />
+          <path d="M-700 170 H1240 M-700 200 H1240" stroke="#efe6d0" stroke-width="3" />
+          <path d="M-640 185 H-560 M-420 186 H-300 M-80 185 H40 M150 186 H230 M330 185 H440 M560 186 H700 M860 185 H980" stroke="#efe6d0" stroke-width="1.2" />
+
+          <!-- the wall under the eaves, coursed stone -->
+          <path d="M-700 230 H1240" stroke="#efe6d0" stroke-width="5" />
+          <g stroke="#efe6d0" stroke-width="1.4" fill="none" stroke-linecap="round">
+            <path d="M-700 266 H1240" />
+            <path d="M-680 234 V262" />
+            <path d="M-570 234 V262" />
+            <path d="M-460 234 V262" />
+            <path d="M-350 234 V262" />
+            <path d="M-240 234 V262" />
+            <path d="M-130 234 V262" />
+            <path d="M-20 234 V262" />
+            <path d="M90 234 V262" />
+            <path d="M200 234 V262" />
+            <path d="M310 234 V262" />
+            <path d="M420 234 V262" />
+            <path d="M530 234 V262" />
+            <path d="M640 234 V262" />
+            <path d="M750 234 V262" />
+            <path d="M860 234 V262" />
+            <path d="M970 234 V262" />
+            <path d="M1080 234 V262" />
+            <path d="M1190 234 V262" />
+            <path d="M-700 302 H1240" />
+            <path d="M-625 270 V298" />
+            <path d="M-515 270 V298" />
+            <path d="M-405 270 V298" />
+            <path d="M-295 270 V298" />
+            <path d="M-185 270 V298" />
+            <path d="M-75 270 V298" />
+            <path d="M35 270 V298" />
+            <path d="M145 270 V298" />
+            <path d="M255 270 V298" />
+            <path d="M365 270 V298" />
+            <path d="M475 270 V298" />
+            <path d="M585 270 V298" />
+            <path d="M695 270 V298" />
+            <path d="M805 270 V298" />
+            <path d="M915 270 V298" />
+            <path d="M1025 270 V298" />
+            <path d="M1135 270 V298" />
+            <path d="M-700 338 H1240" />
+            <path d="M-680 306 V334" />
+            <path d="M-570 306 V334" />
+            <path d="M-460 306 V334" />
+            <path d="M-350 306 V334" />
+            <path d="M-240 306 V334" />
+            <path d="M-130 306 V334" />
+            <path d="M-20 306 V334" />
+            <path d="M90 306 V334" />
+            <path d="M200 306 V334" />
+            <path d="M310 306 V334" />
+            <path d="M420 306 V334" />
+            <path d="M530 306 V334" />
+            <path d="M640 306 V334" />
+            <path d="M750 306 V334" />
+            <path d="M860 306 V334" />
+            <path d="M970 306 V334" />
+            <path d="M1080 306 V334" />
+            <path d="M1190 306 V334" />
+            <path d="M-700 374 H1240" />
+            <path d="M-625 342 V370" />
+            <path d="M-515 342 V370" />
+            <path d="M-405 342 V370" />
+            <path d="M-295 342 V370" />
+            <path d="M-185 342 V370" />
+            <path d="M-75 342 V370" />
+            <path d="M35 342 V370" />
+            <path d="M145 342 V370" />
+            <path d="M255 342 V370" />
+            <path d="M365 342 V370" />
+            <path d="M475 342 V370" />
+            <path d="M585 342 V370" />
+            <path d="M695 342 V370" />
+            <path d="M805 342 V370" />
+            <path d="M915 342 V370" />
+            <path d="M1025 342 V370" />
+            <path d="M1135 342 V370" />
+            <path d="M-700 410 H1240" />
+            <path d="M-680 378 V406" />
+            <path d="M-570 378 V406" />
+            <path d="M-460 378 V406" />
+            <path d="M-350 378 V406" />
+            <path d="M-240 378 V406" />
+            <path d="M-130 378 V406" />
+            <path d="M-20 378 V406" />
+            <path d="M90 378 V406" />
+            <path d="M200 378 V406" />
+            <path d="M310 378 V406" />
+            <path d="M420 378 V406" />
+            <path d="M530 378 V406" />
+            <path d="M640 378 V406" />
+            <path d="M750 378 V406" />
+            <path d="M860 378 V406" />
+            <path d="M970 378 V406" />
+            <path d="M1080 378 V406" />
+            <path d="M1190 378 V406" />
+          </g>
+
+          <!-- tall arched windows with their leaded panes -->
+          <path d="M-258.0 420 V328.0 A48.0 48.0 0 0 1 -162.0 328.0 V420 Z" fill="#efe6d0" />
+          <g clip-path="url(#w2)" stroke="#2a2016" stroke-width="3" fill="none"><path d="M-766 460 L-326 -120 M-326 460 L-766 -120 M-742 460 L-302 -120 M-302 460 L-742 -120 M-718 460 L-278 -120 M-278 460 L-718 -120 M-694 460 L-254 -120 M-254 460 L-694 -120 M-670 460 L-230 -120 M-230 460 L-670 -120 M-646 460 L-206 -120 M-206 460 L-646 -120 M-622 460 L-182 -120 M-182 460 L-622 -120 M-598 460 L-158 -120 M-158 460 L-598 -120 M-574 460 L-134 -120 M-134 460 L-574 -120 M-550 460 L-110 -120 M-110 460 L-550 -120 M-526 460 L-86 -120 M-86 460 L-526 -120 M-502 460 L-62 -120 M-62 460 L-502 -120 M-478 460 L-38 -120 M-38 460 L-478 -120 M-454 460 L-14 -120 M-14 460 L-454 -120 M-430 460 L10 -120 M10 460 L-430 -120 M-406 460 L34 -120 M34 460 L-406 -120 M-382 460 L58 -120 M58 460 L-382 -120 M-358 460 L82 -120 M82 460 L-358 -120 M-334 460 L106 -120 M106 460 L-334 -120 M-310 460 L130 -120 M130 460 L-310 -120 M-286 460 L154 -120 M154 460 L-286 -120 M-262 460 L178 -120 M178 460 L-262 -120 M-238 460 L202 -120 M202 460 L-238 -120 M-214 460 L226 -120 M226 460 L-214 -120 M-190 460 L250 -120 M250 460 L-190 -120 M-166 460 L274 -120 M274 460 L-166 -120 M-142 460 L298 -120 M298 460 L-142 -120 M-118 460 L322 -120 M322 460 L-118 -120 M-94 460 L346 -120 M346 460 L-94 -120" /></g>
+          <path d="M-258.0 420 V328.0 A48.0 48.0 0 0 1 -162.0 328.0 V420 Z" fill="none" stroke="#2a2016" stroke-width="8" />
+          <path d="M-210 280 V420" stroke="#2a2016" stroke-width="7" />
+          <path d="M-274.0 424 H-146.0" stroke="#efe6d0" stroke-width="5" />
+          <path d="M702.0 420 V328.0 A48.0 48.0 0 0 1 798.0 328.0 V420 Z" fill="#efe6d0" />
+          <g clip-path="url(#w3)" stroke="#2a2016" stroke-width="3" fill="none"><path d="M194 460 L634 -120 M634 460 L194 -120 M218 460 L658 -120 M658 460 L218 -120 M242 460 L682 -120 M682 460 L242 -120 M266 460 L706 -120 M706 460 L266 -120 M290 460 L730 -120 M730 460 L290 -120 M314 460 L754 -120 M754 460 L314 -120 M338 460 L778 -120 M778 460 L338 -120 M362 460 L802 -120 M802 460 L362 -120 M386 460 L826 -120 M826 460 L386 -120 M410 460 L850 -120 M850 460 L410 -120 M434 460 L874 -120 M874 460 L434 -120 M458 460 L898 -120 M898 460 L458 -120 M482 460 L922 -120 M922 460 L482 -120 M506 460 L946 -120 M946 460 L506 -120 M530 460 L970 -120 M970 460 L530 -120 M554 460 L994 -120 M994 460 L554 -120 M578 460 L1018 -120 M1018 460 L578 -120 M602 460 L1042 -120 M1042 460 L602 -120 M626 460 L1066 -120 M1066 460 L626 -120 M650 460 L1090 -120 M1090 460 L650 -120 M674 460 L1114 -120 M1114 460 L674 -120 M698 460 L1138 -120 M1138 460 L698 -120 M722 460 L1162 -120 M1162 460 L722 -120 M746 460 L1186 -120 M1186 460 L746 -120 M770 460 L1210 -120 M1210 460 L770 -120 M794 460 L1234 -120 M1234 460 L794 -120 M818 460 L1258 -120 M1258 460 L818 -120 M842 460 L1282 -120 M1282 460 L842 -120 M866 460 L1306 -120 M1306 460 L866 -120" /></g>
+          <path d="M702.0 420 V328.0 A48.0 48.0 0 0 1 798.0 328.0 V420 Z" fill="none" stroke="#2a2016" stroke-width="8" />
+          <path d="M750 280 V420" stroke="#2a2016" stroke-width="7" />
+          <path d="M686.0 424 H814.0" stroke="#efe6d0" stroke-width="5" />
+          <path d="M205.0 420 V327.0 A65.0 65.0 0 0 1 335.0 327.0 V420 Z" fill="#efe6d0" />
+          <g clip-path="url(#w1)" stroke="#2a2016" stroke-width="3" fill="none"><path d="M-286 460 L154 -138 M154 460 L-286 -138 M-262 460 L178 -138 M178 460 L-262 -138 M-238 460 L202 -138 M202 460 L-238 -138 M-214 460 L226 -138 M226 460 L-214 -138 M-190 460 L250 -138 M250 460 L-190 -138 M-166 460 L274 -138 M274 460 L-166 -138 M-142 460 L298 -138 M298 460 L-142 -138 M-118 460 L322 -138 M322 460 L-118 -138 M-94 460 L346 -138 M346 460 L-94 -138 M-70 460 L370 -138 M370 460 L-70 -138 M-46 460 L394 -138 M394 460 L-46 -138 M-22 460 L418 -138 M418 460 L-22 -138 M2 460 L442 -138 M442 460 L2 -138 M26 460 L466 -138 M466 460 L26 -138 M50 460 L490 -138 M490 460 L50 -138 M74 460 L514 -138 M514 460 L74 -138 M98 460 L538 -138 M538 460 L98 -138 M122 460 L562 -138 M562 460 L122 -138 M146 460 L586 -138 M586 460 L146 -138 M170 460 L610 -138 M610 460 L170 -138 M194 460 L634 -138 M634 460 L194 -138 M218 460 L658 -138 M658 460 L218 -138 M242 460 L682 -138 M682 460 L242 -138 M266 460 L706 -138 M706 460 L266 -138 M290 460 L730 -138 M730 460 L290 -138 M314 460 L754 -138 M754 460 L314 -138 M338 460 L778 -138 M778 460 L338 -138 M362 460 L802 -138 M802 460 L362 -138 M386 460 L826 -138 M826 460 L386 -138" /></g>
+          <path d="M205.0 420 V327.0 A65.0 65.0 0 0 1 335.0 327.0 V420 Z" fill="none" stroke="#2a2016" stroke-width="8" />
+          <path d="M270 262 V420" stroke="#2a2016" stroke-width="7" />
+          <path d="M189.0 424 H351.0" stroke="#efe6d0" stroke-width="5" />
+
+          <!-- the stone floor -->
+          <path d="M-700 440 H1240 V760 H-700 Z" fill="#2a2016" />
+          <path d="M-700 440 H1240" stroke="#efe6d0" stroke-width="4" />
+          <g clip-path="url(#floor)" stroke="#efe6d0" stroke-width="1.4" fill="none">
+            <path d="M270 300 L-1700 760" />
+            <path d="M270 300 L-1480 760" />
+            <path d="M270 300 L-1260 760" />
+            <path d="M270 300 L-1040 760" />
+            <path d="M270 300 L-820 760" />
+            <path d="M270 300 L-600 760" />
+            <path d="M270 300 L-380 760" />
+            <path d="M270 300 L-160 760" />
+            <path d="M270 300 L60 760" />
+            <path d="M270 300 L280 760" />
+            <path d="M270 300 L500 760" />
+            <path d="M270 300 L720 760" />
+            <path d="M270 300 L940 760" />
+            <path d="M270 300 L1160 760" />
+            <path d="M270 300 L1380 760" />
+            <path d="M270 300 L1600 760" />
+            <path d="M270 300 L1820 760" />
+            <path d="M270 300 L2040 760" />
+            <path d="M270 300 L2260 760" />
+            <path d="M-700 470 H1240" stroke-width="1.4" />
+            <path d="M-700 520 H1240" stroke-width="2.0" />
+            <path d="M-700 590 H1240" stroke-width="2.6" />
+          </g>
+
+          <!-- ravens on the beam -->
+          <use href="#raven" transform="translate(-20 170) scale(1.7 1.7)" />
+          <use href="#raven" transform="translate(120 170) scale(1.53 1.53)" />
+          <use href="#raven" transform="translate(430 170) scale(-1.7 1.7)" />
+          <use href="#raven" transform="translate(560 170) scale(-1.4449999999999998 1.4449999999999998)" />
+          <use href="#raven" transform="translate(-230 170) scale(1.53 1.53)" />
+          <use href="#raven" transform="translate(760 170) scale(-1.53 1.53)" />
+          <use href="#raven" transform="translate(870 170) scale(1.36 1.36)" />
+          <!-- one coming in through the roof -->
+          <path transform="translate(150 20) scale(1.3) translate(-150 0)" d="M150 -10 C130 -30 108 -36 84 -32 C100 -24 112 -14 118 -4 C100 -10 86 -8 72 0 C98 2 120 6 134 2 L150 -2 C156 6 166 8 178 4 L170 -4 C176 -20 192 -34 214 -40 C190 -40 168 -28 156 -12 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2" stroke-linejoin="round" />
+
+          <!-- light thrown off by the symbol -->
+          <g stroke="#efe6d0" fill="none" stroke-linecap="round">
+            <path d="M384.0 486.0 L444.0 486.0" stroke-width="1.6" />
+            <path d="M389.7 503.1 L497.5 518.6" stroke-width="2.6" />
+            <path d="M158.2 502.0 L50.3 517.5" stroke-width="2.6" />
+            <path d="M148.0 486.0 L88.0 486.0" stroke-width="1.6" />
+            <path d="M142.5 467.7 L34.6 452.3" stroke-width="2.6" />
+            <path d="M164.7 454.6 L109.2 438.1" stroke-width="1.6" />
+            <path d="M168.6 437.2 L77.1 393.2" stroke-width="2.6" />
+            <path d="M178.1 419.8 L135.6 389.3" stroke-width="1.6" />
+            <path d="M206.7 417.8 L145.6 351.9" stroke-width="2.6" />
+            <path d="M223.3 404.8 L200.4 364.9" stroke-width="1.6" />
+            <path d="M244.6 394.2 L223.2 316.5" stroke-width="2.6" />
+            <path d="M270.0 403.9 L270.0 360.7" stroke-width="1.6" />
+            <path d="M293.8 399.8 L315.3 322.2" stroke-width="2.6" />
+            <path d="M319.7 399.5 L342.7 359.6" stroke-width="1.6" />
+            <path d="M333.3 417.8 L394.4 351.9" stroke-width="2.6" />
+            <path d="M356.3 423.9 L398.7 393.3" stroke-width="1.6" />
+            <path d="M378.1 434.0 L469.6 390.0" stroke-width="2.6" />
+            <path d="M375.3 454.6 L430.8 438.1" stroke-width="1.6" />
+            <path d="M389.7 468.9 L497.5 453.4" stroke-width="2.6" />
+          </g>
+
+          <!-- the heap of rags, pulled back -->
+          <g transform="translate(270 526) scale(1.6) translate(-270 -492)">
+            <path d="M150 520 C160 488 196 470 230 468 C250 462 290 462 312 470 C350 474 384 492 392 520 C340 532 210 534 150 520 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.2" stroke-linejoin="round" />
+            <g stroke="#efe6d0" fill="none" stroke-linecap="round" stroke-width="1.5">
+              <path d="M172 508 C196 494 214 498 232 486 M330 486 C348 496 364 498 378 512 M200 522 C230 512 250 516 270 508 C292 516 316 512 344 524" />
+              <path d="M392 520 C410 526 430 524 446 530 C424 536 400 532 384 526" />
+            </g>
+          </g>
+
+          <!-- the Holy Symbol of Ravenkind: a sun of platinum, the crystal set at its heart -->
+          <g fill="#efe6d0">
+            <path d="M320.6 480.6 L357.4 486.0 L320.6 491.4 Z" />
+            <path d="M318.1 497.0 L345.7 513.1 L309.4 506.3 Z" />
+            <path d="M302.8 510.5 L313.7 532.9 L287.8 515.8 Z" />
+            <path d="M278.7 517.3 L270.0 540.2 L261.3 517.3 Z" />
+            <path d="M252.2 515.8 L226.3 532.9 L237.2 510.5 Z" />
+            <path d="M230.6 506.3 L194.3 513.1 L221.9 497.0 Z" />
+            <path d="M219.4 491.4 L182.6 486.0 L219.4 480.6 Z" />
+            <path d="M221.9 475.0 L194.3 458.9 L230.6 465.7 Z" />
+            <path d="M237.2 461.5 L226.3 439.1 L252.2 456.2 Z" />
+            <path d="M261.3 454.7 L270.0 431.8 L278.7 454.7 Z" />
+            <path d="M287.8 456.2 L313.7 439.1 L302.8 461.5 Z" />
+            <path d="M309.4 465.7 L345.7 458.9 L318.1 475.0 Z" />
+          </g>
+          <g transform="translate(270 486) scale(1.9)">
+            <ellipse rx="27" ry="17" fill="#efe6d0" />
+            <ellipse rx="15" ry="9.5" fill="#2a2016" />
+            <path d="M-8 -3 L0 -7 L8 -3 M0 -7 V7 M-8 3 L0 7 L8 3" stroke="#efe6d0" stroke-width="1" fill="none" />
+            <path d="M-5 -4 l3 -1" stroke="#efe6d0" stroke-width="2" stroke-linecap="round" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </main>
+  <script src="woodcut.js"></script>
+</body>
+</html>

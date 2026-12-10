@@ -1,7 +1,7 @@
 {
   "livello": 6,
   "data": "2026-10-29",
-  "sessione": 12,
+  "sessione": 22,
   "classi": [
     {
       "nome": "Wizard",
@@ -614,6 +614,12 @@
       "nome": "Hempen Rope (50 feet)",
       "quantita": 1,
       "magico": false
+    },
+    {
+      "nome": "Holy Symbol of Ravenkind",
+      "quantita": 1,
+      "magico": true,
+      "sintonia": true
     }
   ],
   "monete": {

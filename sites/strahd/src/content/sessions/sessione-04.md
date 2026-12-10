@@ -5,6 +5,32 @@ data: 2026-01-28
 estratto: Il gruppo raggiunge un villaggio abbandonato dagli dei, incontra Mary e Ismark Kolyanovich, e sente per la prima volta il nome del "diavolo Strahd".
 luoghiVisitati: [Villaggio di Barovia]
 anteprima: /images/sessioni/sessione-04.png
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 5
+      media: 13.6
+      venti: 1
+      uno: 0
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 13
+      media: 11.8
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Erieth
+      tiri: 14
+      media: 11.7
+      venti: 1
+      uno: 2
+      serieNera: 2
+    - chi: Tariq Cornelius
+      tiri: 3
+      media: 9.7
+      venti: 0
+      uno: 0
+      serieNera: 1
 ---
 
 ## Il villaggio sotto le nubi

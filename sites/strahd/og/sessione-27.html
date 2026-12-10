@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Sessione XXVII · La vetta più alta</title>
+  <link rel="stylesheet" href="og.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="cartouche">
+      <p class="number">XXVII</p>
+      <h1 class="title">La vetta più alta</h1>
+      <p class="where">Argynvostholt</p>
+    </div>
+    <!-- the octagonal tower from outside, its top windows blazing, ravens round the cone -->
+    <svg class="woodcut" viewBox="-660 -50 1200 630" data-arte="-330 -40 1200 450" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" />
+          <feDisplacementMap in="SourceGraphic" scale="2.5" />
+        </filter>
+        <filter id="ink" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0.937  0 0 0 0 0.902  0 0 0 0 0.816  9 0 0 0 -6.5" result="specks" />
+          <feComposite in="specks" in2="SourceGraphic" operator="in" result="worn" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="worn" /></feMerge>
+        </filter>
+      </defs>
+
+      <g filter="url(#ink)">
+        <g filter="url(#cut)">
+          <rect x="-700" y="-80" width="1940" height="760" fill="#2a2016" />
+          <g data-sky="-60 430" data-left="-700" data-width="1940" data-seed="31" stroke="#efe6d0" fill="none" stroke-linecap="round"></g>
+          <!-- light thrown from the top room -->
+          <g stroke="#efe6d0" stroke-linecap="round"><path d="M390.0 149.1 L760.7 145.2" stroke-width="2.5" /><path d="M389.1 162.6 L766.7 216.1" stroke-width="1.3" /><path d="M387.1 172.6 L782.9 275.2" stroke-width="2.0" /><path d="M382.9 185.0 L778.6 351.9" stroke-width="2.9" /><path d="M376.3 197.8 L682.9 390.0" stroke-width="3.6" /><path d="M370.6 205.8 L670.7 443.1" stroke-width="4.5" /><path d="M361.4 215.8 L631.6 505.8" stroke-width="3.7" /><path d="M353.2 222.6 L588.7 544.2" stroke-width="3.4" /><path d="M342.0 229.6 L484.1 498.4" stroke-width="4.5" /><path d="M330.2 234.8 L462.4 605.4" stroke-width="4.5" /><path d="M317.6 238.3 L399.4 650.0" stroke-width="2.6" /><path d="M305.1 239.9 L325.2 597.1" stroke-width="4.7" /><path d="M292.5 239.7 L266.4 551.3" stroke-width="1.5" /><path d="M282.7 238.3 L200.8 655.9" stroke-width="2.7" /><path d="M269.4 234.6 L154.2 553.6" stroke-width="3.0" /><path d="M259.0 230.1 L101.4 537.7" stroke-width="3.3" /><path d="M247.9 223.4 L5.9 563.7" stroke-width="3.7" /><path d="M237.5 214.7 L-48.4 510.5" stroke-width="5.0" /><path d="M229.8 206.3 L-20.7 407.3" stroke-width="4.4" /><path d="M222.2 195.3 L-138.5 405.6" stroke-width="3.3" /><path d="M217.1 185.1 L-84.3 313.0" stroke-width="4.3" /><path d="M213.3 174.0 L-111.5 264.0" stroke-width="1.3" /><path d="M210.7 161.0 L-214.8 213.3" stroke-width="1.4" /><path d="M210.0 148.9 L-143.3 144.7" stroke-width="1.6" /><path d="M210.7 138.5 L-185.9 87.3" stroke-width="4.5" /><path d="M212.9 127.3 L-154.7 31.5" stroke-width="1.2" /><path d="M217.8 113.4 L-95.7 -26.0" stroke-width="4.5" /><path d="M224.0 101.8 L-84.7 -94.2" stroke-width="5.0" /><path d="M229.8 93.7 L-12.2 -100.1" stroke-width="3.4" /><path d="M237.3 85.4 L10.6 -148.4" stroke-width="2.6" /><path d="M248.4 76.2 L64.9 -186.2" stroke-width="1.2" /><path d="M259.8 69.5 L107.5 -235.4" stroke-width="4.8" /><path d="M271.2 64.7 L159.5 -266.0" stroke-width="2.8" /><path d="M281.8 61.9 L204.0 -313.9" stroke-width="3.4" /><path d="M294.1 60.2 L269.0 -319.6" stroke-width="4.8" /><path d="M306.2 60.2 L330.6 -295.0" stroke-width="3.9" /><path d="M317.4 61.7 L382.9 -271.1" stroke-width="4.9" /><path d="M330.2 65.2 L454.8 -284.5" stroke-width="1.0" /><path d="M341.1 70.0 L512.7 -263.9" stroke-width="1.1" /><path d="M352.2 76.7 L574.1 -234.5" stroke-width="1.2" /><path d="M361.8 84.5 L609.2 -177.8" stroke-width="3.7" /><path d="M369.5 92.8 L672.0 -156.3" stroke-width="4.0" /><path d="M376.0 101.8 L635.9 -63.2" stroke-width="3.7" /><path d="M383.2 115.7 L690.7 -11.2" stroke-width="2.8" /><path d="M386.8 126.0 L716.0 35.1" stroke-width="2.5" /><path d="M389.1 137.1 L733.5 87.1" stroke-width="3.4" /></g>
+          <!-- the villa's dark bulk, a third fallen in -->
+          <path fill="#2a2016" d="M-700 470 V380 H-420 V330 L-380 300 L-340 330 V360 H-160 V300 H-150 V286 H-140 V300 H-120 V286 H-110 V300 H-100 V286 H-90 V300 H-80 V380 H120 V330 L170 290 L220 330 V470 Z" />
+          <path fill="#2a2016" d="M380 470 V320 L440 280 L500 320 V360 L520 340 L540 372 L560 350 L580 390 L600 380 L640 410 L700 400 V470 Z" />
+          <!-- the octagonal tower -->
+          <path fill="#2a2016" d="M222 480 V180 H378 V480 Z" />
+          <path d="M262 180 V480 M338 180 V480" stroke="#efe6d0" stroke-width="2" />
+          <g stroke="#efe6d0" stroke-width="1.4"><path d="M232 220 H252 M272 250 H328 M348 230 H368 M232 300 H252 M272 330 H328 M348 310 H368 M232 380 H252 M272 410 H328 M348 390 H368" /></g>
+          <!-- its top room: a ring of tall arched windows, burning white -->
+          <path fill="#2a2016" d="M206 182 H394 V112 H206 Z" />
+          <path d="M228 176 V132 A12 12 0 0 1 252 132 V176 Z M288 176 V128 A12 12 0 0 1 312 128 V176 Z M348 176 V132 A12 12 0 0 1 372 132 V176 Z" fill="#efe6d0" />
+          <path d="M240 120 V176 M300 116 V176 M360 120 V176 M228 150 H252 M288 150 H312 M348 150 H372" stroke="#2a2016" stroke-width="2.4" />
+          <!-- the pitched roof -->
+          <path fill="#2a2016" d="M190 116 L300 -30 L410 116 Z" />
+          <path d="M300 -30 L246 116 M300 -30 L354 116 M300 -30 V116" stroke="#efe6d0" stroke-width="1.6" />
+          <path d="M300 -30 V-58" stroke="#2a2016" stroke-width="5" />
+          <!-- ravens round the cone -->
+                    <path d="M0 0 C-20 -20 -42 -26 -66 -22 C-50 -14 -38 -4 -32 6 C-50 0 -64 2 -78 10 C-52 12 -30 16 -16 12 L0 8 C6 16 16 18 28 14 L20 6 C26 -10 42 -24 64 -30 C40 -30 18 -18 6 -2 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.0" stroke-linejoin="round" transform="translate(120 20) rotate(0) scale(1.0 1.0)" />
+          <path d="M0 0 C-20 -20 -42 -26 -66 -22 C-50 -14 -38 -4 -32 6 C-50 0 -64 2 -78 10 C-52 12 -30 16 -16 12 L0 8 C6 16 16 18 28 14 L20 6 C26 -10 42 -24 64 -30 C40 -30 18 -18 6 -2 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.5" stroke-linejoin="round" transform="translate(430 -10) rotate(0) scale(-0.8 0.8)" />
+          <path d="M0 0 C-20 -20 -42 -26 -66 -22 C-50 -14 -38 -4 -32 6 C-50 0 -64 2 -78 10 C-52 12 -30 16 -16 12 L0 8 C6 16 16 18 28 14 L20 6 C26 -10 42 -24 64 -30 C40 -30 18 -18 6 -2 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.2" stroke-linejoin="round" transform="translate(470 110) rotate(-10) scale(0.9 0.9)" />
+          <path d="M0 0 C-20 -20 -42 -26 -66 -22 C-50 -14 -38 -4 -32 6 C-50 0 -64 2 -78 10 C-52 12 -30 16 -16 12 L0 8 C6 16 16 18 28 14 L20 6 C26 -10 42 -24 64 -30 C40 -30 18 -18 6 -2 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.9" stroke-linejoin="round" transform="translate(60 150) rotate(0) scale(-0.7 0.7)" />
+          <path d="M0 0 C-20 -20 -42 -26 -66 -22 C-50 -14 -38 -4 -32 6 C-50 0 -64 2 -78 10 C-52 12 -30 16 -16 12 L0 8 C6 16 16 18 28 14 L20 6 C26 -10 42 -24 64 -30 C40 -30 18 -18 6 -2 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.5" stroke-linejoin="round" transform="translate(-200 60) rotate(0) scale(0.8 0.8)" />
+          <path d="M0 0 C-20 -20 -42 -26 -66 -22 C-50 -14 -38 -4 -32 6 C-50 0 -64 2 -78 10 C-52 12 -30 16 -16 12 L0 8 C6 16 16 18 28 14 L20 6 C26 -10 42 -24 64 -30 C40 -30 18 -18 6 -2 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.5" stroke-linejoin="round" transform="translate(720 40) rotate(0) scale(-0.8 0.8)" />
+          <!-- the promontory and fog -->
+          <path d="M-700 470 C-400 460 0 476 300 468 C600 460 900 474 1240 466 V700 H-700 Z" fill="#2a2016" />
+          <g stroke="#efe6d0" fill="none" stroke-linecap="round">
+            <path d="M-700 482 C-500 474 -200 488 100 478 C300 472 500 486 800 476 C1000 470 1140 478 1240 474" stroke-width="5" />
+            <path d="M-600 510 C-300 502 0 516 300 506 C600 498 900 512 1200 502" stroke-width="2.6" />
+            <path d="M-500 540 C-200 534 100 546 400 536 C700 528 1000 540 1200 534" stroke-width="1.4" />
+          </g>
+        </g>
+      </g>
+    </svg>
+  </main>
+  <script src="woodcut.js"></script>
+</body>
+</html>

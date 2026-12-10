@@ -12,6 +12,6 @@ Le reliquie di Sant'Andral, che la tenevano consacrata, vengono rubate e ritrova
 
 Teatro dell'assassinio di Padre Lucian Petrovich per mano di [[Erieth]], compiuto durante la messa: il caos che ne segue include nubi nere che oscurano il cielo di Vallaki e i fedeli che fuggono urlando che "il diavolo è tra noi".
 
-Nella [[sessione-15|sessione 15]] un abitante ha confermato a [[Don Matteor]] la morte del prete, ma non sapeva nulla della sorte delle reliquie di Sant'Andral; il gruppo intende verificare se siano ancora sotto la chiesa.
+Nella [[sessione-25|sessione 25]] un abitante ha confermato a [[Don Matteor]] la morte del prete, ma non sapeva nulla della sorte delle reliquie di Sant'Andral; il gruppo intende verificare se siano ancora sotto la chiesa.
 
-Nella [[sessione-16|sessione 16]] il gruppo l'ha trovata con le porte sprangate dall'esterno e le vetrate sacre sfondate da fuori; da sotto la porta usciva una chiazza scura. Attraverso gli occhi del suo gufo [[Tariq]] ha visto il pavimento e le pareti coperti di sangue, pezzi di corpi sparsi ovunque e, in fondo, qualcosa di non riconoscibile teso con tiranti tra i muri. Il gruppo non è entrato, e le reliquie di Sant'Andral sono rimaste dove sono.
+Nella [[sessione-26|sessione 26]] il gruppo l'ha trovata con le porte sprangate dall'esterno e le vetrate sacre sfondate da fuori; da sotto la porta usciva una chiazza scura. Attraverso gli occhi del suo gufo [[Tariq]] ha visto il pavimento e le pareti coperti di sangue, pezzi di corpi sparsi ovunque e, in fondo, qualcosa di non riconoscibile teso con tiranti tra i muri. Il gruppo non è entrato, e le reliquie di Sant'Andral sono rimaste dove sono.

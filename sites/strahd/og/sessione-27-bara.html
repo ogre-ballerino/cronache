@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Sessione XXVII · La bara di Tariq</title>
+  <link rel="stylesheet" href="og.css" />
+</head>
+<body>
+  <main class="card">
+    <!-- the coffin seen from above on the cart, its lid slid aside with the name cut into it, bats pouring out -->
+    <svg class="woodcut" viewBox="0 0 1200 450" data-arte="0 0 1200 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" />
+          <feDisplacementMap in="SourceGraphic" scale="2.5" />
+        </filter>
+        <filter id="ink" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0.937  0 0 0 0 0.902  0 0 0 0 0.816  9 0 0 0 -6.5" result="specks" />
+          <feComposite in="specks" in2="SourceGraphic" operator="in" result="worn" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="worn" /></feMerge>
+        </filter>
+        <path id="bat" d="M0 -6 C-4 -14 -10 -16 -14 -12 C-24 -22 -42 -24 -58 -14 C-46 -10 -42 -2 -44 8 C-36 2 -26 4 -22 12 C-18 4 -10 2 -6 6 L0 16 L6 6 C10 2 18 4 22 12 C26 4 36 2 44 8 C42 -2 46 -10 58 -14 C42 -24 24 -22 14 -12 C10 -16 4 -14 0 -6 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.2" stroke-linejoin="round" />
+      </defs>
+
+      <g filter="url(#ink)">
+        <g filter="url(#cut)">
+          <rect x="-40" y="-40" width="1280" height="530" fill="#2a2016" />
+          <!-- the cart's bed, seen from above -->
+          <g stroke="#efe6d0" fill="none"><path d="M-40 -10 H1240 M-40 52 H1240 M-40 114 H1240 M-40 176 H1240 M-40 238 H1240 M-40 300 H1240 M-40 362 H1240 M-40 424 H1240" stroke-width="2.4" /><path d="M-20 10 C60 4 140 16 220 10 M400 10 C480 4 560 16 640 10 M820 10 C900 4 980 16 1060 10 M70 72 C150 66 230 78 310 72 M490 72 C570 66 650 78 730 72 M910 72 C990 66 1070 78 1150 72 M160 134 C240 128 320 140 400 134 M580 134 C660 128 740 140 820 134 M1000 134 C1080 128 1160 140 1240 134 M-20 196 C60 190 140 202 220 196 M400 196 C480 190 560 202 640 196 M820 196 C900 190 980 202 1060 196 M70 258 C150 252 230 264 310 258 M490 258 C570 252 650 264 730 258 M910 258 C990 252 1070 264 1150 258 M160 320 C240 314 320 326 400 320 M580 320 C660 314 740 326 820 320 M1000 320 C1080 314 1160 326 1240 320 M-20 382 C60 376 140 388 220 382 M400 382 C480 376 560 388 640 382 M820 382 C900 376 980 388 1060 382 M70 444 C150 438 230 450 310 444 M490 444 C570 438 650 450 730 444 M910 444 C990 438 1070 450 1150 444" stroke-width="1.2" /><path d="M420 -10 V52 M880 114 V176 M240 238 V300 M1000 362 V424" stroke-width="2" />
+            <circle cx="90" cy="52" r="4" fill="#efe6d0" /><circle cx="1110" cy="300" r="4" fill="#efe6d0" /><circle cx="300" cy="424" r="4" fill="#efe6d0" /></g>
+
+          <!-- the coffin: the box, black inside -->
+          <path d="M180.0 150.0 L370.4 115.0 L860.0 155.0 L860.0 325.0 L370.4 365.0 L180.0 330.0 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="6" stroke-linejoin="round" />
+          <path d="M200.0 162.96 L379.20000000000005 133.0 L840.0 170.0 L840.0 310.0 L379.20000000000005 347.0 L200.0 317.03999999999996 Z" fill="none" stroke="#efe6d0" stroke-width="1.8" stroke-linejoin="round" />
+          <!-- the lid, slid half off, the name cut into it -->
+          <g transform="translate(-150 70) rotate(-9 520 240)">
+            <path d="M180.0 150.0 L370.4 115.0 L860.0 155.0 L860.0 325.0 L370.4 365.0 L180.0 330.0 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="6" stroke-linejoin="round" />
+            <path d="M210.0 168.0 L383.6 140.0 L830.0 175.0 L830.0 305.0 L383.6 340.0 L210.0 312.0 Z" fill="none" stroke="#efe6d0" stroke-width="2" stroke-linejoin="round" />
+            <text x="520" y="254" text-anchor="middle" font-family="'IM Fell English', Georgia, serif" font-size="46" letter-spacing="6" fill="#efe6d0">TARIQ CORNELIUS</text>
+            <path d="M260 280 C340 288 420 286 480 292 M600 196 C660 192 720 198 780 194" stroke="#efe6d0" stroke-width="1.2" fill="none" />
+          </g>
+          <!-- the swarm, rising out of the gap -->
+          <use href="#bat" transform="translate(597 221) rotate(-18) scale(0.75)" />
+          <use href="#bat" transform="translate(677 182) rotate(0) scale(0.81)" />
+          <use href="#bat" transform="translate(726 173) rotate(3) scale(0.88)" />
+          <use href="#bat" transform="translate(751 157) rotate(-6) scale(0.94)" />
+          <use href="#bat" transform="translate(805 172) rotate(11) scale(1.00)" />
+          <use href="#bat" transform="translate(809 143) rotate(-19) scale(1.07)" />
+          <use href="#bat" transform="translate(884 178) rotate(5) scale(1.13)" />
+          <use href="#bat" transform="translate(953 126) rotate(12) scale(1.20)" />
+          <use href="#bat" transform="translate(946 106) rotate(9) scale(1.26)" />
+          <use href="#bat" transform="translate(1044 102) rotate(-21) scale(1.32)" />
+          <use href="#bat" transform="translate(1054 73) rotate(-11) scale(1.39)" />
+          <use href="#bat" transform="translate(1145 59) rotate(19) scale(1.45)" />
+        </g>
+      </g>
+    </svg>
+  </main>
+  <script src="woodcut.js"></script>
+</body>
+</html>

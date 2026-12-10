@@ -6,6 +6,26 @@ estratto: Un manto di nebbia avvolge il casolare durante la notte; sulla strada 
 luoghiVisitati: [Casolare fuori Goya]
 anteprima: /images/sessioni/sessione-03.png
 tag: [colpo di scena]
+dadi:
+  personaggi:
+    - chi: Don Matteor
+      tiri: 9
+      media: 13.6
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Artemis Baenre
+      tiri: 8
+      media: 11.9
+      venti: 0
+      uno: 0
+      serieNera: 1
+    - chi: Tariq Cornelius
+      tiri: 6
+      media: 10.3
+      venti: 0
+      uno: 0
+      serieNera: 1
 ---
 
 ## Il risveglio nella nebbia

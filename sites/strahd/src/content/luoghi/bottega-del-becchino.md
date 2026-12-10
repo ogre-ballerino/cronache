@@ -11,4 +11,4 @@ Alla seconda visita la bottega risulta vuota: Van der Vort è scomparso. [[Eriet
 
 La notte prima di lasciare [[Vallaki]], ormai libera dai vampiri, fa da nascondiglio al gruppo, sorvegliata da qualche corvo di [[Urwin]].
 
-Nella [[sessione-16|sessione 16]], uscendo da [[Vallaki]], il gruppo l'ha trovata con la porta principale aperta e i vetri del piano di sopra tutti rotti: abbandonata.
+Nella [[sessione-26|sessione 26]], uscendo da [[Vallaki]], il gruppo l'ha trovata con la porta principale aperta e i vetri del piano di sopra tutti rotti: abbandonata.

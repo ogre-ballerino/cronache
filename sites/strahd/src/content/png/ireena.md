@@ -24,10 +24,12 @@ Vargas ordina comunque di disarmarla ed espellerla dalla città quando si infuri
 
 Nell'imboscata sulla strada per l'accampamento, vedendo il fratello attaccato da una vampira, si è lanciata contro di lei con spada e scudo, senza riuscire a colpirla. All'[[Accampamento dei Vistani]] resta con [[Ismark Kolyanovich]] a sorvegliare il carro.
 
-Nella [[sessione-12|sessione 12]], all'accampamento, si è irritata con [[Ismark Kolyanovich|Ismark]] che la tratta come una bambola da difendere: «Posso tranquillamente badare a me stessa». Anche lei però non si fida dei Vistani.
+Nella [[sessione-22|sessione 22]], all'accampamento, si è irritata con [[Ismark Kolyanovich|Ismark]] che la tratta come una bambola da difendere: «Posso tranquillamente badare a me stessa». Anche lei però non si fida dei Vistani.
 
-Nella [[sessione-13|sessione 13]] si è offerta per prima per il turno di guardia notturno all'[[Accampamento dei Vistani]] e ha voluto conoscere [[Madama Eva]]: intimidita come una scolaretta, si è sentita dire «lo so chi sei, cara. Non temere, qui sei al sicuro». Eva non le ha tolto gli occhi di dosso, ma lei non ha mostrato di riconoscerla. Sulla strada verso [[Vallaki]], nell'imboscata dei non-morti, si è messa in posizione di difesa.
+Nella [[sessione-23|sessione 23]] si è offerta per prima per il turno di guardia notturno all'[[Accampamento dei Vistani]] e ha voluto conoscere [[Madama Eva]]: intimidita come una scolaretta, si è sentita dire «lo so chi sei, cara. Non temere, qui sei al sicuro». Eva non le ha tolto gli occhi di dosso, ma lei non ha mostrato di riconoscerla. Sulla strada verso [[Vallaki]], nell'imboscata dei non-morti, si è messa in posizione di difesa.
 
-Nella [[sessione-14|sessione 14]] si è vista davvero in azione per la prima volta: ha piantato la spada nell'occhio di uno zombie e ha affrontato il cavaliere non-morto, scalfendogli l'elmo.
+Nella [[sessione-24|sessione 24]] si è vista davvero in azione per la prima volta: ha piantato la spada nell'occhio di uno zombie e ha affrontato il cavaliere non-morto, scalfendogli l'elmo.
 
-Nella [[sessione-15|sessione 15]], di nuovo a [[Vallaki]] ormai senza guardie, ha mostrato la stessa paura del fratello davanti a una scena già vista a Barovia. Nella casupola dove il gruppo ha passato la notte ha chiuso da sola gli scuri delle finestre.
+Nella [[sessione-25|sessione 25]], di nuovo a [[Vallaki]] ormai senza guardie, ha mostrato la stessa paura del fratello davanti a una scena già vista a Barovia. Nella casupola dove il gruppo ha passato la notte ha chiuso da sola gli scuri delle finestre.
+
+Nella [[sessione-27|sessione 27]], ad [[Argynvostholt]], ha fatto la guardia all'altra porta durante il breve riposo del gruppo.

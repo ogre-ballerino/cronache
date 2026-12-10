@@ -23,4 +23,4 @@ Riceve il gruppo (e [[Ismark Kolyanovich]] in veste di "Borgomastro di Barovia i
 
 Ha un figlio segreto — vedi [[Figlio di Vargas (nome sconosciuto)]] — tenuto nascosto in uno studio ricavato nella soffitta della villa, dove si dilettava di magia proibita appresa da un grimorio della biblioteca di famiglia. Il gruppo lo scopre, lo interroga e ne inscena il suicidio; non è chiaro se e quando Vargas scoprirà la verità sulla sua morte.
 
-Nella [[sessione-15|sessione 15]] il gruppo ha saputo che una parte della popolazione di [[Vallaki]] è insorta: Vargas si è rifugiato nella [[Villa del Borgomastro|sua magione]], difeso da ciò che resta della guardia. Due guardie sono state trovate linciate nelle gogne della piazza, e i suoi manifesti giacciono strappati a terra.
+Nella [[sessione-25|sessione 25]] il gruppo ha saputo che una parte della popolazione di [[Vallaki]] è insorta: Vargas si è rifugiato nella [[Villa del Borgomastro|sua magione]], difeso da ciò che resta della guardia. Due guardie sono state trovate linciate nelle gogne della piazza, e i suoi manifesti giacciono strappati a terra.
