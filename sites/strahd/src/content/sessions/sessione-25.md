@@ -72,7 +72,7 @@ Anche la [[Locanda di Urwin]] li accoglie con una scena amara: uno dei due batte
 
 Al piano di sopra le porte sono aperte e non c'è nessuno. Nella camera matrimoniale di [[Urwin]] Erieth trova in un cassetto il registro dei conti della locanda, un calamaio e due penne fatte con lunghissime piume nere, come di un corvo enorme; Artemis scova un doppio fondo, ma dentro resta solo una ridicola manciata di spiccioli, come se tutto il resto fosse già stato preso. Nella camera dei bambini ci sono giocattoli caduti a terra, letti disfatti, una parte dei vestiti portata via: qui c'è stato meno accanimento.
 
-Di fronte, una porta è quasi spezzata da molteplici graffi di artigli. Dentro c'è la piccola stanza di [[Rictavio]]: un letto con coperte di pelliccia di lupo, una cassapanca vuota, un armadio vuoto, una sedia ribaltata, i resti di una lampada a olio e, a terra, mezzo strappato, un diario rilegato in pelle rossa — quello su cui Erieth lo vedeva sempre scrivere. Erieth lo prende: racconta viaggi in carrozza lunghi e faticosi e lunghe conversazioni con una certa Drusilla; l'ultima pagina accenna a un ometto senza gambe di nome Filmor Stank. Ai due sembra strano che Rictavio abbia portato via tutto tranne il diario a cui teneva tanto.
+Di fronte, una porta è quasi spezzata da molteplici graffi di artigli. Dentro c'è la piccola stanza di [[Rictavio]]: un letto con coperte di pelliccia di lupo, una cassapanca vuota, un armadio vuoto, una sedia ribaltata, i resti di una lampada a olio e, a terra, mezzo strappato, un diario rilegato in pelle rossa — quello su cui Erieth lo vedeva sempre scrivere. Erieth lo prende. Ai due sembra strano che Rictavio abbia portato via tutto tranne il diario a cui teneva tanto.
 
 ## Lo scrigno nel fienile
 
@@ -112,7 +112,7 @@ Artemis travasa il vino rimasto riempiendo una botte intera; Tariq, nel frattemp
 
 Ismark finisce di sprangare la porta piantando di sbieco le gambe del tavolo, mentre Ireena chiude gli scuri delle tre finestre. Don Matteor propone ad Artemis di controllare l'indomani se le reliquie di Sant'Andral siano ancora sotto la chiesa, e Artemis consegna a Tariq le cinque fiale e la sacca grigia; Tariq le ripone nella bisaccia, per esaminarle con calma.
 
-Sono le undici. Erieth prende il primo turno di guardia e legge il diario di Rictavio: viaggi con la sua cara Drusilla, difficoltà incontrate, e le stranezze che va cercando — un uomo-papera capace di saltare più di dieci metri, un bambino con mezza faccia viola. La storia del circo sembra vera. Barovia è nominata: Rictavio scrive di non aver ancora trovato nulla di veramente interessante, ma di non volersi fermare, e che Drusilla lo seguirà comunque. Finito il turno, Erieth sveglia Ismark. Nella notte si sentono diversi ululati, ma lontani, fuori dalle mura.
+Sono le undici. Erieth prende il primo turno di guardia e legge il diario di Rictavio: lunghi viaggi in carrozza con la sua cara Drusilla, le difficoltà incontrate e le stranezze che va cercando — un uomo-papera capace di saltare più di dieci metri, un bambino con mezza faccia viola e, nell'ultima pagina, un ometto senza gambe di nome Filmor Stank. La storia del circo sembra vera. Barovia è nominata: Rictavio scrive di non aver ancora trovato nulla di veramente interessante, ma di non volersi fermare, e che Drusilla lo seguirà comunque. Finito il turno, Erieth sveglia Ismark. Nella notte si sentono diversi ululati, ma lontani, fuori dalle mura.
 
 ## La voce dell'elsa
 

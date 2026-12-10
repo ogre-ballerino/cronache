@@ -90,7 +90,7 @@ Lontano dagli altri, in lingua drow, Erieth e Artemis concordano che la «meretr
 
 Al carro il gruppo fa il punto. Tariq è rimasto affascinato da Madama Eva, crede al potere delle sue carte e ricorda che ha dato il permesso di prendere la spada. Erieth è convinto del contrario: i Vistani stanno con Strahd, bivaccano e festeggiano mentre il resto di Barovia è terrorizzato, e vogliono che il gruppo uccida il vampiro al posto loro per prenderne il posto. Propone di prendere al campo ciò che serve e andarsene.
 
-Ismark e Ireena, rimasti al carro, sono a disagio. Ismark propone di tornare a casa loro al [[Villaggio di Barovia]]; Erieth gli ricorda che è la casa in cui Strahd ha trovato sua sorella, ed è costretto ad abbassare lo sguardo. Si offre di fare la guardia al carro, al vino e ai cavalli, ma preferirebbe che Ireena dormisse in mezzo al gruppo, temendo di non poterla proteggere: lei, stizzita, ribatte di saper badare a se stessa, e Artemis le strizza l'occhio. Un Vistano di passaggio — Marcus, il matto del campo — vuole solo giocare a carte e se ne va col suo cagnolino.
+Ismark e Ireena, rimasti al carro, sono a disagio. Ismark propone di tornare a casa loro al [[Villaggio di Barovia]]; Erieth gli ricorda che è la casa in cui Strahd ha trovato sua sorella, ed è costretto ad abbassare lo sguardo. Si offre di fare la guardia al carro, al vino e ai cavalli, ma preferirebbe che Ireena dormisse in mezzo al gruppo, temendo di non poterla proteggere: lei, stizzita, ribatte di saper badare a se stessa, e Artemis le strizza l'occhio.
 
 ## I due oggetti magici
 

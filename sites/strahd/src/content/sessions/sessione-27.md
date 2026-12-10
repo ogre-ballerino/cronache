@@ -60,11 +60,11 @@ Con i tre cavalieri del drago a terra, il gruppo si guarda intorno nella sala do
 
 Al centro della sala c'è un tavolo lungo sei metri, con le gambe scolpite a forma di drago, circondato da sedie dagli schienali intagliati come ali ripiegate, molte rovesciate o in frantumi. Sopra pende un lampadario di cristallo che emana una tenue luce bianca; in due nicchie stanno due statue a grandezza naturale di cavalieri con elmi e scudi a forma di ala di drago. La pioggia filtra dalle fessure del soffitto, scorre lungo la parete ovest e forma una grande pozzanghera sul pavimento. A est, tra pannelli di vetro colorato con draghi d'argento in volo, una coppia di porte a vetri piombati, incrinati e rotti, dà su una stanza buia e nebbiosa che sembra una cappella.
 
-[[Artemis]] fruga i corpi dei cavalieri senza trovare nulla. Sul lampadario ardono fiamme da candela, perfettamente ferme, ma le candele non ci sono. [[Erieth]] si apposta a sentire se arriva qualcuno dalla cappella: nient'altro che il vento che fischia tra le vetrate rotte. Il gruppo fa la conta delle ferite: lo scontro ha lasciato il segno su tutti.
+[[Artemis]] fruga i corpi dei cavalieri senza trovare nulla. Sul lampadario ardono fiamme da candela, perfettamente ferme, ma le candele non ci sono; dalla cappella arriva soltanto il fischio del vento tra le vetrate rotte.
 
 ## Un carro sul selciato
 
-In quel silenzio, tutti sentono un carro entrare sul selciato davanti all'ingresso della villa e fermarsi. Qualcuno salta giù; poco dopo, uno solo, rimonta a cavallo e si allontana. Erieth si nasconde dietro una statua e fa cenno agli altri; il gruppo fa il giro largo dal corridoio per non lasciarsi alle spalle stanze inesplorate e si affaccia sul retro del carro. Il gufo di [[Tariq]] vola fuori da una finestra rotta e si posa a cassetta: il carro è abbandonato, senza più il cavallo né le stanghe che lo tenevano. Sul pianale c'è solo una cassa lunga e rettangolare, coperta da un telo di iuta polveroso e fradicio.
+In quel silenzio, tutti sentono un carro entrare sul selciato davanti all'ingresso della villa e fermarsi. Qualcuno salta giù; poco dopo, uno solo, rimonta a cavallo e si allontana. [[Erieth]] si nasconde dietro una statua e fa cenno agli altri; il gruppo fa il giro largo dal corridoio per non lasciarsi alle spalle stanze inesplorate e si affaccia sul retro del carro. Il gufo di [[Tariq]] vola fuori da una finestra rotta e si posa a cassetta: il carro è abbandonato, senza più il cavallo né le stanghe che lo tenevano. Sul pianale c'è solo una cassa lunga e rettangolare, coperta da un telo di iuta polveroso e fradicio.
 
 Erieth scende la scalinata d'ingresso evitando il gradino della trappola e, con la mano magica, tira via il telo: sotto c'è una bara di poco pregio. Sul coperchio è inciso un nome: Tariq Cornelius. «Tariq, qua sembra ci sia qualcosa per te. Buona notizia: c'è il tuo nome su questa.»
 
@@ -86,10 +86,6 @@ Al centro di una ruota, sul coprimozzo, Artemis nota un piccolo ricamo intagliat
 
 A terra, dove il conducente è sceso, restano le impronte di stivali comuni, umani, senza alcun segno particolare; poi quelle di un cavallo ferrato, che costeggia la casa, scende lungo il fianco della collina e si perde nel bosco verso sud.
 
-## Il riposo nella torretta
-
-Prima di proseguire, il gruppo si chiude per mezz'ora in una delle due torrette già esplorate, quella con la camerata. Ismark si siede a gambe incrociate contro l'angolo dei cardini, pronto a colpire chiunque apra; Ireena fa lo stesso davanti all'altra porta. Il silenzio della villa è quasi disarmante: quando non sta succedendo qualcosa, non si sente nulla.
-
 ## L'elfo tra le botti
 
 Tornando verso la sala del banchetto, Artemis ed Erieth notano una porta rimasta aperta, su una stanza che il gruppo aveva appena intravisto: una cantina con decine di botti di vino impilate lungo i muri, su una struttura ormai in rovina, e un odore acido e rancido di vino guastato da moltissimo tempo. Dietro le botti qualcuno respira forte: un uomo, schiacciato nell'angolo con gli stivali contro il muro. Quando gli intimano di uscire, da sopra un barile spunta la punta di una spada corta di pessima qualità.
@@ -106,7 +102,7 @@ Prima che Don Matteor torni dentro, Savid lo trattiene: non è bene che stiano l
 
 ## La cappella del Signore del Mattino
 
-Passando accanto al tavolo, Don Matteor nota che le fiamme senza candela sono incredibilmente ferme. Oltre le porte a vetri si apre la cappella: pilastri di legno screpolati reggono un balcone a forma di U, scale a chiocciola salgono oltre stretti archi, e una porta nella parete nord è sbarrata da una trave. In fondo, sul lato est, un altare di pietra decorato con un bassorilievo di sole nascente è fiancheggiato da candelabri di ferro accesi della stessa luce immobile. Una delle alte finestre ad arco dietro l'altare è in frantumi: schegge colorate coprono il pavimento, e una nebbia fitta riempie la stanza.
+Oltre le porte a vetri si apre la cappella: pilastri di legno screpolati reggono un balcone a forma di U, scale a chiocciola salgono oltre stretti archi, e una porta nella parete nord è sbarrata da una trave. In fondo, sul lato est, un altare di pietra decorato con un bassorilievo di sole nascente è fiancheggiato da candelabri di ferro accesi della stessa luce immobile. Una delle alte finestre ad arco dietro l'altare è in frantumi: schegge colorate coprono il pavimento, e una nebbia fitta riempie la stanza.
 
 Don Matteor riconosce i segni del Signore del Mattino, il dio venerato anche nelle chiese di Barovia e di Vallaki, e la vetrata centrale rivolta a est, perché il sole nascente illumini l'altare come un faro. Artemis tasta l'altare palmo a palmo senza trovare meccanismi; sui fianchi, tra i simboli dell'alba, è scolpito un enorme drago. Il pavimento è un mosaico di pietra levigatissima, di una fattura che non si vede più, ma senza iscrizioni. Il soffitto sale come in una torre; il gufo di Tariq vola fino al balcone: un trono di legno intagliato, rivolto verso l'altare, e un lampadario di ferro con portacandele a forma di minuscoli draghi d'argento. Nessuno. «Guardate verso la vetta più alta», aveva detto Madama Eva: il gruppo sale.
 

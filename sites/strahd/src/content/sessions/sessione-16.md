@@ -35,8 +35,4 @@ Il gruppo pianifica la festa del borgomastro: [[Don Matteor]], [[Ismark Kolyanov
 
 ## Recupero di Ismark e Ireena
 
-Il gruppo raggiunge la [[Chiesa di Vallaki]], dove Ismark e Ireena si sono rifugiati: la chiesa è più barricata del solito (porta sbarrata, panca incastrata) dopo i tentativi notturni dei vampiri di entrare. Don Matteor convince Ismark a partecipare alla festa del giorno dopo come parte del piano. Il gruppo fa una donazione di 5 monete d'oro a [[Padre Lucian Petrovich]] per i rifugiati.
-
-## Fine serata
-
-Cena in locanda (stufato di lupo); Urwin viene incaricato di tenere d'occhio la casa del borgomastro durante la notte.
+Il gruppo raggiunge la [[Chiesa di Vallaki]], dove Ismark e Ireena si sono rifugiati: la chiesa è più barricata del solito (porta sbarrata, panca incastrata) dopo i tentativi notturni dei vampiri di entrare. Don Matteor convince Ismark a partecipare alla festa del giorno dopo come parte del piano. Il gruppo fa una donazione di 5 monete d'oro a [[Padre Lucian Petrovich]] per i rifugiati. Tornati alla locanda per cena, incaricano Urwin di tenere d'occhio la casa del borgomastro durante la notte.
