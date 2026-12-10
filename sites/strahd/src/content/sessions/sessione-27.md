@@ -70,7 +70,7 @@ Erieth scende la scalinata d'ingresso evitando il gradino della trappola e, con 
 
 ## La bara di Tariq
 
-Il gruppo sistema Ismark e Ireena vicino all'ingresso a guardare le altre porte, perché nessuno lo colga alle spalle. Don Matteor vorrebbe curarsi ancora, ma Erieth lo convince a risparmiare la sua magia: un breve riposo farà lo stesso servizio. Tariq, superstizioso, non ha alcuna voglia di aprire il proprio regalo; così Erieth sale sul carro, controlla che non ci siano segni o artigliate, dà un colpo di stivale alla cassa, che sembra vuota, infila la lama tra il coperchio e il legno e solleva.
+Il gruppo sistema Ismark e Ireena vicino all'ingresso a guardare le altre porte, perché nessuno lo colga alle spalle. Tariq, superstizioso, non ha alcuna voglia di aprire il proprio regalo; così Erieth sale sul carro, controlla che non ci siano segni o artigliate, dà un colpo di stivale alla cassa, che sembra vuota, infila la lama tra il coperchio e il legno e solleva.
 
 Dalla bara esce uno sciame di pipistrelli, che gli passa attraverso e si alza in volo verso il gruppo. Erieth lo spazza via con due Eldritch Blast: le bestiole si schiantano contro la parete di roccia della villa e cadono a mucchi, l'una sull'altra. La bara è vuota, salvo il guano.
 
@@ -120,7 +120,7 @@ Artemis passa correndo sul poco che resta dei gradini attaccati al muro, in punt
 
 La scala porta in cima alla torre: un pavimento di pietra, un tetto a falde alto nove metri, finestre ad arco con grate di piombo e vetri trasparenti. Sulle travi incrociate sono appollaiati i corvi, che entrano ed escono da piccole aperture nel tetto e osservano il gruppo; erano giorni che non se ne vedevano. Tariq chiede loro se tra loro c'è qualche amico di Urwin: i corvi gracchiano sempre più forte, poi tacciono.
 
-In un angolo, sotto la finestra, ci sono degli stracci buttati a terra, e sotto gli stracci qualcosa. Le mani magiche di Tariq ed Erieth partono insieme, arriva prima quella di Tariq: sotto c'è un amuleto di platino a forma di sole, con un grande cristallo rosso incastonato al centro. Tariq lo identifica: è il Simbolo Sacro di Ravenkind. Contiene cariche che si rinnovano ogni alba, e con queste può paralizzare i vampiri che gli stanno vicino, rafforzare un chierico che scaccia i non-morti, o accendersi di luce solare per dieci minuti.
+In un angolo, sotto la finestra, ci sono degli stracci buttati a terra, e sotto gli stracci qualcosa. Le mani magiche di Tariq ed Erieth partono insieme, arriva prima quella di Tariq: sotto c'è un amuleto di platino a forma di sole, con un grande cristallo rosso incastonato al centro. Tariq lo identifica: è il Simbolo Sacro di Ravenkind. Il suo potere si rinnova a ogni alba ed è terribile contro i vampiri e i non-morti; può perfino accendersi della luce del sole.
 
 ![Incisione: la cima della torre, con i corvi appollaiati sulla trave sotto il tetto e il simbolo sacro a forma di sole tra gli stracci](/images/sessioni/sessione-27-simbolo-arte.webp)
 
