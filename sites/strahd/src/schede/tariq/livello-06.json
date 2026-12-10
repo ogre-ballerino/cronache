@@ -614,6 +614,12 @@
       "nome": "Hempen Rope (50 feet)",
       "quantita": 1,
       "magico": false
+    },
+    {
+      "nome": "Holy Symbol of Ravenkind",
+      "quantita": 1,
+      "magico": true,
+      "sintonia": true
     }
   ],
   "monete": {
