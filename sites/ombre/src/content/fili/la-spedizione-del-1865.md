@@ -14,3 +14,5 @@ Nel capitolo [[Il caveau di Berlino]] la tesi di Evelyn, *[[I Segreti di Nophru-
 Nel capitolo [[La Tessitrice di Incubi]], nelle [[Terre del Sogno]], Hans racconta quello che accadde in Egitto. Al risveglio, nel corpo di [[Alistair]], non ne ricorda più nulla.
 
 Nel capitolo [[Il volto nello specchio]], quando [[Giovanni Belzoni|Belzoni]] nomina l'[[Oasi di Siwa]], Hans lo fissa con lo sguardo dei soldati sotto shock e fugge in preda al terrore. [[Kurt Weber|Kurt]] indica agli investigatori quello che non stanno seguendo: che cosa accadde durante la spedizione, che fine hanno fatto Evelyn e Simon, e chi la finanziò davvero.
+
+Nel capitolo [[Stanza 333]], in treno per Amburgo, [[HP Lawrence|HP]] riconosce in Hans i sintomi dei soldati sotto shock: un meccanismo di difesa blocca il ricordo della spedizione, e più Hans ne sente parlare, più la sua mente ci attinge. Sbloccarlo darebbe molte risposte, ma senza un ambiente controllato e degli specialisti potrebbe distruggergli la mente.

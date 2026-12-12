@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Capitolo X · Stanza 333</title>
+  <link rel="stylesheet" href="og.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="cartouche">
+      <p class="number">Capitolo X</p>
+      <h1 class="title">Stanza 333</h1>
+      <p class="where">Berlino, 30 agosto 1925</p>
+    </div>
+
+    <!-- The Adlon, third floor: the corridor in perspective and the door of room 333 ajar, light pouring onto the carpet -->
+    <svg class="woodcut" viewBox="0 0 1200 630" data-arte="590 70 880 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <filter id="cut" x="-5%" y="-5%" width="110%" height="110%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" />
+          <feDisplacementMap in="SourceGraphic" scale="2.5" />
+        </filter>
+        <filter id="ink" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0.055  0 0 0 0 0.09  0 0 0 0 0.082  9 0 0 0 -6.1" result="specks" />
+          <feComposite in="specks" in2="SourceGraphic" operator="in" result="worn" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="worn" /></feMerge>
+        </filter>
+        <clipPath id="end"><path d="M1037 203 L1123 203 L1123 293 L1037 293 Z" /></clipPath>
+        <clipPath id="gap"><path d="M761 107 L819 133 L819 511 L761 569 Z" /></clipPath>
+        <clipPath id="spill"><path d="M761 569 L819 511 L1218 396 L1488 680 Z" /></clipPath>
+      </defs>
+
+      <g filter="url(#ink)">
+        <g filter="url(#cut)">
+          <rect x="-400" y="-40" width="2000" height="720" fill="#0e1715" />
+          <g clip-path="url(#end)" data-sky="202 293" data-left="1037" data-width="86" data-seed="17" stroke="#d8cfb6" fill="none" stroke-linecap="round"></g>
+          <g stroke="#d8cfb6" stroke-width="1.6" fill="none"><path d="M784 788 L1056 293 M1376 788 L1104 293 M784 788 L1376 788 M825 713 L1335 713 M860 649 L1300 649 M891 594 L1269 594 M917 547 L1243 547 M939 506 L1221 506 M959 471 L1201 471 M975 440 L1185 440 M990 414 L1170 414 M1002 391 L1158 391 M1013 372 L1147 372 M1022 355 L1138 355 M1030 341 L1130 341 M1037 328 L1123 328 M1043 317 L1117 317 M1048 308 L1112 308 M1052 300 L1108 300 M1056 293 L1104 293 M542 -341 L1037 203 M542 788 L1037 293 M1618 -341 L1123 203 M1618 788 L1123 293" /></g>
+          <g stroke="#d8cfb6" stroke-width="1" fill="none" opacity="0.7"><path d="M542 438 L1037 265 M1618 438 L1123 265" /></g>
+          <g stroke="#d8cfb6" stroke-width="1.6" fill="none"><path d="M954 193 L975 203 L975 355 L954 376 Z M1000 214 L1010 218 L1010 320 L1000 330 Z M1023 225 L1028 227 L1028 302 L1023 307 Z M1349 129 L1267 166 L1267 437 L1349 519 Z M1223 186 L1196 198 L1196 366 L1223 393 Z M1170 210 L1158 215 L1158 328 L1170 340 Z M1141 222 L1136 225 L1136 306 L1141 311 Z" /></g>
+          <g clip-path="url(#spill)" data-sky="395 684" data-left="761" data-width="727" data-seed="23" stroke="#d8cfb6" fill="none" stroke-linecap="round"></g>
+          <path d="M761 107 L819 133 L819 511 L761 569 Z" fill="#d8cfb6" />
+          <path d="M819 133 L758 142 L758 489 L819 511 Z" fill="#0e1715" stroke="#d8cfb6" stroke-width="2" />
+          <path d="M747 77 L885 149 L885 445 L747 583 Z" fill="none" stroke="#d8cfb6" stroke-width="3.5" />
+          <g stroke="#d8cfb6" stroke-width="1.2" fill="none" opacity="0.6"><path d="M848 176 L872 184 L872 302 L848 308 Z M848 338 L872 329 L872 437 L848 459 Z" /></g>
+          <g transform="translate(834 83) skewY(30)"><rect x="-30" y="-17" width="60" height="34" fill="#d8cfb6" /><text x="0" y="11" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="30" font-weight="700" fill="#0e1715">333</text></g>
+          <circle cx="1080" cy="81" r="15" fill="#b0904e" /><circle cx="1080" cy="81" r="38" fill="none" stroke="#b0904e" stroke-width="1.2" />
+          <circle cx="1080" cy="155" r="8" fill="#b0904e" /><circle cx="1080" cy="155" r="21" fill="none" stroke="#b0904e" stroke-width="1.2" />
+          <circle cx="1080" cy="189" r="5" fill="#b0904e" /><circle cx="1080" cy="189" r="14" fill="none" stroke="#b0904e" stroke-width="1.2" />
+        </g>
+      </g>
+    </svg>
+  </main>
+  <script src="woodcut.js"></script>
+</body>
+</html>

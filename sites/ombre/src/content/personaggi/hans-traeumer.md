@@ -27,3 +27,5 @@ Nel capitolo [[La danza di Astarte]] la sua lunga vita gli torna in mente come u
 Compare nella [[La fotografia del 1865|fotografia della spedizione]].
 
 Nel capitolo [[Il volto nello specchio]] passa il sabato per conto suo. La sera dice di sentirsi combattuto: come si è comportato non è nella sua indole, ma non capita tutti i giorni di svegliarsi a ventisei anni. A cena, quando [[Giovanni Belzoni|Belzoni]] nomina l'[[Oasi di Siwa]], lo fissa per un istante di troppo; quando [[HP Lawrence|HP]] prova a riportarlo al presente, passa dal vuoto al terrore, rovescia i bicchieri e fugge dal ristorante.
+
+Nel capitolo [[Stanza 333]], all'ultima cena a Berlino, è taciturno e si perde nei ricordi: il corpo è quello di un ventiseienne, ma è come se la vecchiaia lo mangiasse da dentro. Quando si parla di Siwa va come in trance. In treno per Amburgo divide lo scompartimento con [[HP Lawrence|HP]], che riconosce in lui i sintomi dei soldati sotto shock: la sua mente blocca il ricordo della spedizione del 1865, e forzarla senza specialisti potrebbe distruggerla.
