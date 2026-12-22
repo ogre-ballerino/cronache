@@ -1,7 +1,7 @@
 ---
 titolo: Gertrude
 ruolo: Serva della Villa del Borgomastro
-stato: morto
+stato: morta
 luogo: Villa del Borgomastro
 legami:
   - chi: Figlio di Vargas (nome sconosciuto)

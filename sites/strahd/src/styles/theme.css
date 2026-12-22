@@ -175,7 +175,8 @@ a {
   letter-spacing: 0.08em;
 }
 
-.badge-morto {
+.badge-morto,
+.badge-morta {
   color: var(--color-rubric);
 }
 
