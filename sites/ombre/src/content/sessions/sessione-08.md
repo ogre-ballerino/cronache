@@ -42,7 +42,7 @@ HP prende il diario di Chung e prova a leggerle una frase, per vedere se la rico
 
 ## Il Berliner Bote
 
-La nave per gli Stati Uniti parte lunedì da Amburgo, il treno notturno domenica sera dall'[[Anhalter Bahnhof]], e l'albergo è pagato fino a domenica. Jade e Chung fanno colazione in camera; gli altri scendono nella hall, dove il concierge, un omone con i baffi a manubrio, offre loro il *[[Der Berliner Bote|Berliner Bote]]*, un giornale per metà in tedesco e per metà in inglese. HP, davanti alla data, si deve sedere.
+La nave per gli Stati Uniti parte lunedì da Amburgo, il treno notturno domenica sera dal [[Lehrter Bahnhof]], e l'albergo è pagato fino a domenica. Jade e Chung fanno colazione in camera; gli altri scendono nella hall, dove il concierge, un omone con i baffi a manubrio, offre loro il *[[Der Berliner Bote|Berliner Bote]]*, un giornale per metà in tedesco e per metà in inglese. HP, davanti alla data, si deve sedere.
 
 Due notizie colpiscono tutti. Una parte della collezione egizia del museo di etnologia sta per partire per l'America, grazie a mecenati americani. E venerdì [[Anita Berber]], la ballerina più scandalosa di Berlino, debutta alla [[Weiße Maus]] con *Astarte*. Di lei hanno letto tutti: in Jugoslavia fu arrestata come spia per aver insultato il re, e i giornali peggiori la dicono sua amante. HP si ricorda invece che in città c'è [[Erich Fromm]], giovane psicoanalista della scuola di [[Sigmund Freud|Freud]], con uno studio all'ospedale della Charité.
 
