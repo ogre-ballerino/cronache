@@ -2,7 +2,7 @@
 titolo: Il culto di Har-akhti
 tipo: minaccia
 capitolo: 8
-estratto: Alla Weiße Maus la danza di Anita Berber ha travolto tutti in un rito di magia sessuale. Kurt le dà un nome, Har-akhti, e avverte che intorno a lei c'è un culto. Che ruolo ha il marito, Henri Châtin-Hofmann?
+estratto: La danza di Anita Berber alla Weiße Maus era un rito di Har-akhti, e intorno alla dea c'è un culto. Per HP Anita è solo uno strumento, e il marito Henri si lascia guidare da Grau e dal barone. Chi tiene le fila del culto, e a che cosa è servita l'energia di quella notte?
 ---
 
 Chi c'è dietro la danza di [[Anita Berber]], e che cosa vuole il culto che circonda [[Har-akhti]]?

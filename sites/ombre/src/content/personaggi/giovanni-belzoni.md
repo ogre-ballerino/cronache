@@ -4,7 +4,7 @@ professione: Archeologo
 stato: vivo
 legami:
   - chi: Anita Berber
-    come: ha ottenuto un appuntamento con lei
+    come: l'ha incontrata all'Hotel Adlon
   - chi: Nyarlathotep
     come: ne ha già incontrato il simbolo in Egitto
 estratto: Gigante padovano di quarantasette anni, ex uomo forzuto dei palcoscenici londinesi diventato egittologo di fama mondiale. Rumoroso, appariscente, veste all'araba anche in Occidente. Gli investigatori lo conoscono a Berlino, alla Weiße Maus.
