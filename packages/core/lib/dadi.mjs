@@ -30,6 +30,26 @@ export function diceStats(rolls) {
     .sort((a, b) => b.media - a.media);
 }
 
+/**
+ * One character's rolls over every session that has them.
+ * @param {{ dadi?: { personaggi: NonNullable<ReturnType<typeof diceStats>> } }[]} sessions
+ * @param {(chi: string) => boolean} isCharacter
+ */
+export function campaignDice(sessions, isCharacter) {
+  const rows = sessions.flatMap(({ dadi }) => dadi?.personaggi.filter(({ chi }) => isCharacter(chi)) ?? []);
+  if (!rows.length) return null;
+  const total = (value) => rows.reduce((sum, row) => sum + value(row), 0);
+  const tiri = total((r) => r.tiri);
+  return {
+    serate: rows.length,
+    tiri,
+    media: Math.round((total((r) => r.media * r.tiri) / tiri) * 10) / 10,
+    venti: total((r) => r.venti),
+    uno: total((r) => r.uno),
+    serieNera: Math.max(...rows.map((r) => r.serieNera)),
+  };
+}
+
 // Ties share an award; one nobody earned (no nat 20s, no streak of 3) is null.
 function award(candidates, value, { lowest = false, minimum = 1 } = {}) {
   if (!candidates.length) return null;

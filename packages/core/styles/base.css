@@ -880,6 +880,13 @@ main {
   text-align: center;
 }
 
+.entry-content .dice-note {
+  margin-top: 0.75rem;
+  text-align: center;
+  text-indent: 0;
+  font-style: italic;
+}
+
 .dice-award {
   font-style: italic;
 }

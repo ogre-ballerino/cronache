@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
-import { diceAwards, diceStats } from '../lib/dadi.mjs';
+import { campaignDice, diceAwards, diceStats } from '../lib/dadi.mjs';
 
 const rolls = (chi, faces) => faces.map((naturale) => ({ chi, naturale }));
 
@@ -15,6 +15,25 @@ describe('diceStats', () => {
       { chi: 'Tariq', tiri: 5, media: 15.2, venti: 2, uno: 0, serieNera: 0 },
       { chi: 'Erieth', tiri: 5, media: 8.2, venti: 1, uno: 1, serieNera: 3 },
     ]);
+  });
+});
+
+describe('campaignDice', () => {
+  const row = (chi, tiri, media, venti, uno, serieNera) => ({ chi, tiri, media, venti, uno, serieNera });
+  const sessions = [
+    { dadi: { personaggi: [row('Tariq', 10, 12, 2, 0, 1), row('Erieth', 5, 9, 0, 1, 3)] } },
+    {},
+    { dadi: { personaggi: [row('tariq', 30, 10, 1, 1, 2)] } },
+  ];
+
+  it('weighs the average by the number of rolls and keeps the longest streak', () => {
+    assert.deepEqual(campaignDice(sessions, (chi) => chi.toLowerCase() === 'tariq'), {
+      serate: 2, tiri: 40, media: 10.5, venti: 3, uno: 1, serieNera: 2,
+    });
+  });
+
+  it('is null for a character without rolls', () => {
+    assert.equal(campaignDice(sessions, (chi) => chi === 'Artemis'), null);
   });
 });
 

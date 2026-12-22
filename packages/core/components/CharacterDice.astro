@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import config from 'virtual:cronache/config';
+import { contentDir } from 'virtual:cronache/paths';
+import { entryUrl } from '../lib/collections.mjs';
+import { campaignDice } from '../lib/dadi.mjs';
+import { getSlugMap, normalize } from '../lib/wikilinks.mjs';
+
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const slugMap = getSlugMap(contentDir);
+const url = entryUrl('personaggi', id);
+const sessions = (await getCollection('sessions')).map((s) => s.data);
+const dice = campaignDice(sessions, (chi) => slugMap.get(normalize(chi))?.url === url);
+---
+{dice && (
+  <details class="dice" data-pagefind-ignore>
+    <summary>{config.labels.campaignDice}</summary>
+    <table>
+      <thead>
+        <tr><th scope="col">Serate</th><th scope="col">Tiri</th><th scope="col">Media</th><th scope="col">20</th><th scope="col">1</th><th scope="col">Serie nera</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>{dice.serate}</td>
+          <td>{dice.tiri}</td>
+          <td>{String(dice.media).replace('.', ',')}</td>
+          <td>{dice.venti}</td>
+          <td>{dice.uno}</td>
+          <td>{dice.serieNera}</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="dice-note">I d20 delle serate di cui abbiamo i tiri. La serie nera: i tiri da 5 in giù di fila.</p>
+  </details>
+)}
