@@ -1,10 +1,11 @@
 ---
 titolo: Barone Grünau
 ruolo: Mecenate dei reperti egizi
+fazione: Fraternitas Saturni
 luogo: Berlino
 legami:
   - chi: Fraternitas Saturni
-    come: ne fa parte, secondo Valdémar
+    come: ne fa parte, e vuole portarvi i Borboriti
   - chi: Heinrich Müller
     come: gli ha imposto il trasferimento dei reperti egizi
   - chi: Gregor Gregorius

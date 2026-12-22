@@ -2,7 +2,7 @@
 titolo: La Fraternitas e la danza
 tipo: mistero
 capitolo: 8
-estratto: Il barone Grünau e Albin Grau sono gli unici rimasti lucidi durante la danza di Anita Berber, ed entrambi sono legati alla Fraternitas Saturni. Che cosa lega la loggia alla danza, e perché l'anello del barone ne porta uno stemma quasi identico?
+estratto: Il barone Grünau e Albin Grau, gli unici rimasti lucidi durante la danza di Anita Berber, hanno promesso la fama a suo marito Henri. Il barone vuole portare i Borboriti nella Fraternitas Saturni. Quanto ne sa la loggia, e di chi è lo stemma sul suo anello?
 ---
 
 Che cosa lega il [[Barone Grünau|barone Grünau]], [[Albin Grau]] e la [[Fraternitas Saturni]] alla danza di [[Anita Berber]]?

@@ -61,7 +61,7 @@ Altre brevi notizie: il presidente del Reich von Hindenburg arriva oggi a Neudec
 
 **Spettacoli di oggi:** Weiße Maus, oggi grande programma di varietà; venerdì la grande prima del dramma danzato *Astarte* con Anita Berber, in cassa restano solo pochi biglietti. Theater am Schiffbauerdamm, *Il mercante di Venezia*, ore 20. Mockba-Palast, cinegiornale e film sonoro, spettacoli continui.
 
-**Séance spiritualiste.** Ogni martedì e venerdì, ore 21: sedute medianiche dirette dall'ipnotizzatore Valdémar. Risposte a domande al di là della soglia. Ingresso limitato, si prega di prenotare.
+**Séance spiritualiste.** Ogni martedì e venerdì, ore 21: sedute medianiche dirette dall'ipnotizzatore [[Victor Valdémar|Valdémar]]. Risposte a domande al di là della soglia. Ingresso limitato, si prega di prenotare.
 
 **Antiquariato.** Curiosità egizie, maschere funerarie, figure ushabti e scritti rari, accuratamente autenticati. Visita su appuntamento. [[Antiquitäten und Kuriositäten]], Berlino.
 

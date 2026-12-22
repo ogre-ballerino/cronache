@@ -107,6 +107,7 @@ const defaults = {
       label: 'Luoghi',
       lede: 'Villaggi, città e altri luoghi della campagna.',
       description: 'I luoghi visitati o sentiti nominare dalla compagnia nel corso della campagna.',
+      groups: 'Ordini e società',
     },
     handout: {
       label: 'Handout',

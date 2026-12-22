@@ -12,7 +12,7 @@ Mesi dopo, a [[Boston]], un uomo con gli occhiali da sole lascia a HP un bigliet
 
 ## Berlino
 
-A [[Berlino]], nell'*Antiquarium Tenebris* della [[Biblioteca di Stato Prussiana]], una biblioteca che non vuole lasciarli andare, gli investigatori leggono di Nyarlathotep e dei suoi avatar: [[Aza'ghul]], il Djinn Seduttore, e [[Qal'Lith]], la Tessitrice di Incubi. Nel caveau della banca trovano lo specchio di ossidiana in cui ognuno vede i propri morti. L'antiquario [[Kurt Weber|Kurt]], dei [[Barbagianni]], vende loro lo Specchio di Luce Pura, in cambio di una cortesia ancora da saldare.
+A [[Berlino]], nell'*Antiquarium Tenebris* della [[Biblioteca di Stato Prussiana]], una biblioteca che non vuole lasciarli andare, gli investigatori leggono di Nyarlathotep e dei suoi avatar: [[Aza'ghul]], il Djinn Seduttore, e [[Qal'Lith]], la Tessitrice di Incubi. Nel caveau della banca trovano lo specchio di ossidiana in cui ognuno vede i propri morti. L'antiquario [[Kurt Weber|Kurt]], dei [[Barbagianni]], vende loro lo Specchio di Luce Pura, in cambio di una cortesia.
 
 ## Le Terre del Sogno
 
@@ -28,7 +28,7 @@ Alistair sceglie di restare nel sogno. Al risveglio Hans, senza più alcun ricor
 
 ## Har-akhti
 
-Il mattino dopo [[Giovanni Belzoni]] si unisce al gruppo: anche lui è stato mandato alla Weiße Maus da un [[Il biglietto di Belzoni|biglietto senza firma]], nella stessa calligrafia di quelli che portarono HP a Hans e il gruppo da Kurt. L'ipnotizzatore [[Victor Valdémar]] rivela che il barone e Grau sono legati alla [[Fraternitas Saturni]], una loggia di rituali sessuali, e la sua seduta mostra a HP un volto di donna nello specchio. Le casse del museo vengono dall'[[Oasi di Siwa]], e il nome basta a far fuggire Hans in preda al terrore. Da Kurt la dea della danza ha un nome, [[Har-akhti]], il volto femminile del Caos Strisciante, circondata da un culto; e Kurt, come prezzo dello Specchio di Luce Pura, reclama [[Salem]].
+Il mattino dopo [[Giovanni Belzoni]] si unisce al gruppo: anche lui è stato mandato alla Weiße Maus da un [[Il biglietto di Belzoni|biglietto senza firma]], nella stessa calligrafia di quelli che portarono HP a Hans e il gruppo da Kurt. L'ipnotizzatore [[Victor Valdémar]] rivela che il barone e Grau sono legati alla [[Fraternitas Saturni]], una loggia di rituali sessuali, e la sua seduta mostra a HP un volto di donna nello specchio. Le casse del museo vengono dall'[[Oasi di Siwa]], e il nome basta a far fuggire Hans in preda al terrore. Da Kurt la dea della danza ha un nome, [[Har-akhti]], il volto femminile del Caos Strisciante, circondata da un culto; e Kurt dichiara saldata la cortesia per lo Specchio di Luce Pura: gli hanno riportato il suo gatto, [[Salem]]. Davanti alla resistenza di Agatha glielo lascia, ma avverte che ormai è anche un po' suo.
 
 ## Addio a Berlino
 

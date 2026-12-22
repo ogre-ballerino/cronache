@@ -305,6 +305,13 @@ img.portrait-lost {
   font-size: 1.05rem;
 }
 
+/* The sarcophagus's signs are drawn on the page, not pasted into it. */
+.segni img {
+  border: 0;
+  box-shadow: none;
+  filter: none;
+}
+
 /* Blockquotes are the handwritten notes in the margins of the tome. */
 .entry-content blockquote {
   margin: 1.75rem 0 1.75rem auto;

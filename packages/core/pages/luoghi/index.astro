@@ -5,21 +5,31 @@ import CardGrid from '../../components/CardGrid.astro';
 import Card from '../../components/Card.astro';
 import { getCollection } from 'astro:content';
 import config from 'virtual:cronache/config';
+import { isGroup } from '../../lib/places.mjs';
 
 const places = (await getCollection('luoghi')).sort((a, b) => a.data.titolo.localeCompare(b.data.titolo));
-const { title, heading, lede, description } = config.sections.luoghi;
+const { title, heading, lede, description, groups } = config.sections.luoghi;
+const sections: { label?: string; entries: typeof places }[] = [
+  { entries: places.filter((l) => !isGroup(l.data.tipo)) },
+  { label: groups, entries: places.filter((l) => isGroup(l.data.tipo)) },
+].filter((s) => s.entries.length > 0);
 ---
 <BaseLayout title={title} description={description}>
   <h1 class="page-title">{heading}</h1>
   <p class="page-lede">{lede}</p>
-  <CardGrid>
-    {places.map((l) => (
-      <Card
-        href={entryUrl('luoghi', l.id)}
-        title={l.data.titolo}
-        excerpt={l.data.estratto}
-        meta={[l.data.tipo, l.data.regione].filter(Boolean).join(' · ')}
-      />
-    ))}
-  </CardGrid>
+  {sections.map((s) => (
+    <>
+      {s.label && <h2 class="group-heading">{s.label}</h2>}
+      <CardGrid>
+        {s.entries.map((l) => (
+          <Card
+            href={entryUrl('luoghi', l.id)}
+            title={l.data.titolo}
+            excerpt={l.data.estratto}
+            meta={[l.data.tipo, l.data.regione].filter(Boolean).join(' · ')}
+          />
+        ))}
+      </CardGrid>
+    </>
+  ))}
 </BaseLayout>
