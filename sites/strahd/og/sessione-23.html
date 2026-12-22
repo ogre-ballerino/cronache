@@ -38,20 +38,24 @@
           <!-- the marsh -->
           <path d="M-680 356 C-300 344 0 358 260 352 C520 346 700 356 920 352 V600 H-680 Z" fill="#2a2016" />
 
-          <path d="M-329 360 C-326 275 -319 209 -316 189 C-313 209 -314 275 -311 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M-318 247 q-21 -13 -43 -34 M-319 298 q16 -10 32 -26 M-319 302 q-16 -10 -32 -26 M-317 242 q12 -7 23 -18 M-318 263 q-14 -8 -28 -22" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M-229 360 C-226 273 -224 206 -221 186 C-218 206 -214 273 -211 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M-221 229 q-17 -10 -34 -27 M-220 315 q18 -11 36 -29 M-220 301 q-27 -16 -54 -43 M-221 232 q20 -12 39 -31 M-221 231 q-19 -11 -37 -30" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M-69 360 C-66 247 -57 154 -54 134 C-51 154 -54 247 -51 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M-58 269 q-26 -15 -51 -41 M-57 238 q22 -13 44 -35 M-57 227 q-17 -10 -33 -27 M-57 254 q18 -11 36 -29 M-57 261 q-14 -8 -27 -22" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M11 360 C14 252 23 164 26 144 C29 164 26 252 29 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M25 179 q-17 -10 -33 -27 M23 234 q21 -13 42 -34 M22 289 q-24 -14 -48 -38 M23 249 q14 -8 28 -22 M22 280 q-21 -12 -41 -33" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M551 360 C554 275 556 210 559 190 C562 210 566 275 569 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M560 256 q-16 -10 -32 -25 M560 304 q21 -12 41 -33 M560 293 q-16 -10 -32 -25 M560 298 q18 -11 36 -29 M560 310 q-24 -14 -48 -38" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M651 360 C654 247 655 154 658 134 C661 154 666 247 669 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M658 206 q-22 -13 -44 -36 M659 298 q15 -9 31 -25 M658 194 q-20 -12 -40 -32 M659 217 q12 -7 25 -20 M659 247 q-24 -15 -49 -39" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M771 360 C774 250 783 159 786 139 C789 159 786 250 789 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M782 278 q-26 -16 -52 -42 M783 255 q22 -13 45 -36 M782 287 q-29 -17 -57 -46 M784 225 q20 -12 41 -33 M782 277 q-22 -13 -44 -36" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+          <!-- trees, cut where the ground swallows them -->
+          <clipPath id="ground"><rect x="-700" y="-80" width="1660" height="421" /></clipPath>
+          <g clip-path="url(#ground)">
+            <path d="M-329 360 C-326 275 -319 209 -316 189 C-313 209 -314 275 -311 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M-318 247 q-21 -13 -43 -34 M-319 298 q16 -10 32 -26 M-319 302 q-16 -10 -32 -26 M-317 242 q12 -7 23 -18 M-318 263 q-14 -8 -28 -22" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M-229 360 C-226 273 -224 206 -221 186 C-218 206 -214 273 -211 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M-221 229 q-17 -10 -34 -27 M-220 315 q18 -11 36 -29 M-220 301 q-27 -16 -54 -43 M-221 232 q20 -12 39 -31 M-221 231 q-19 -11 -37 -30" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M-69 360 C-66 247 -57 154 -54 134 C-51 154 -54 247 -51 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M-58 269 q-26 -15 -51 -41 M-57 238 q22 -13 44 -35 M-57 227 q-17 -10 -33 -27 M-57 254 q18 -11 36 -29 M-57 261 q-14 -8 -27 -22" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M11 360 C14 252 23 164 26 144 C29 164 26 252 29 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M25 179 q-17 -10 -33 -27 M23 234 q21 -13 42 -34 M22 289 q-24 -14 -48 -38 M23 249 q14 -8 28 -22 M22 280 q-21 -12 -41 -33" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M551 360 C554 275 556 210 559 190 C562 210 566 275 569 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M560 256 q-16 -10 -32 -25 M560 304 q21 -12 41 -33 M560 293 q-16 -10 -32 -25 M560 298 q18 -11 36 -29 M560 310 q-24 -14 -48 -38" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M651 360 C654 247 655 154 658 134 C661 154 666 247 669 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M658 206 q-22 -13 -44 -36 M659 298 q15 -9 31 -25 M658 194 q-20 -12 -40 -32 M659 217 q12 -7 25 -20 M659 247 q-24 -15 -49 -39" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M771 360 C774 250 783 159 786 139 C789 159 786 250 789 360 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M782 278 q-26 -16 -52 -42 M783 255 q22 -13 45 -36 M782 287 q-29 -17 -57 -46 M784 225 q20 -12 41 -33 M782 277 q-22 -13 -44 -36" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+          </g>
 
           <!-- the knight in the mist -->
           <g transform="translate(300.0 62.0) scale(0.3906)"><g transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#efe6d0" stroke="none"><path d="M2525 7136 c-34 -15 -233 -192 -288 -256 -33 -38 -97 -179 -97 -212

@@ -42,22 +42,26 @@
           <path d="M238 332 L282 332 L420 600 L100 600 Z" fill="#efe6d0" />
           <path d="M252 340 L190 600 M268 340 L330 600 M260 360 V600" stroke="#2a2016" stroke-width="2" />
 
-          <path d="M-269 336 C-266 251 -262 187 -259 167 C-256 187 -254 251 -251 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M-260 256 q-21 -12 -41 -33 M-259 230 q11 -7 22 -18 M-260 292 q-28 -17 -55 -44 M-260 267 q16 -9 31 -25 M-259 193 q-14 -8 -28 -23" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M-159 336 C-156 228 -153 139 -150 119 C-147 139 -144 228 -141 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M-150 199 q-12 -7 -25 -20 M-150 199 q22 -13 44 -35 M-150 214 q-21 -13 -43 -34 M-150 194 q11 -7 22 -18 M-150 183 q-17 -10 -35 -28" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M31 336 C34 249 28 182 31 162 C34 182 46 249 49 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M33 202 q-15 -9 -30 -24 M34 217 q21 -13 43 -34 M34 218 q-22 -13 -44 -35 M35 251 q23 -14 47 -38 M35 246 q-25 -15 -50 -40" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M71 336 C74 226 69 136 72 116 C75 136 86 226 89 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M77 263 q-16 -10 -32 -26 M73 153 q14 -8 28 -22 M75 198 q-14 -9 -29 -23 M76 214 q16 -10 33 -26 M76 235 q-21 -12 -41 -33" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M461 336 C464 238 475 159 478 139 C481 159 476 238 479 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M475 206 q-23 -14 -45 -36 M476 186 q22 -13 43 -34 M475 208 q-12 -7 -25 -20 M476 185 q21 -13 42 -34 M476 180 q-16 -10 -32 -25" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M511 336 C514 232 511 149 514 129 C517 149 526 232 529 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M516 181 q-17 -10 -33 -26 M518 249 q13 -8 26 -21 M516 178 q-22 -13 -43 -34 M518 273 q26 -16 53 -42 M517 233 q-14 -8 -27 -22" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M631 336 C634 249 642 182 645 162 C648 182 646 249 649 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M644 202 q-10 -6 -19 -16 M643 229 q11 -7 22 -18 M644 218 q-14 -9 -29 -23 M644 201 q21 -13 42 -34 M643 240 q-25 -15 -51 -40" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
-          <path d="M751 336 C754 249 749 181 752 161 C755 181 766 249 769 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
-          <path d="M755 229 q-11 -7 -22 -17 M757 272 q19 -11 38 -30 M755 228 q-13 -8 -25 -20 M758 288 q28 -17 56 -45 M756 259 q-27 -16 -53 -43" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+          <!-- trees, cut where the ground swallows them -->
+          <clipPath id="ground"><rect x="-700" y="-80" width="1660" height="399" /></clipPath>
+          <g clip-path="url(#ground)">
+            <path d="M-269 336 C-266 251 -262 187 -259 167 C-256 187 -254 251 -251 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M-260 256 q-21 -12 -41 -33 M-259 230 q11 -7 22 -18 M-260 292 q-28 -17 -55 -44 M-260 267 q16 -9 31 -25 M-259 193 q-14 -8 -28 -23" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M-159 336 C-156 228 -153 139 -150 119 C-147 139 -144 228 -141 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M-150 199 q-12 -7 -25 -20 M-150 199 q22 -13 44 -35 M-150 214 q-21 -13 -43 -34 M-150 194 q11 -7 22 -18 M-150 183 q-17 -10 -35 -28" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M31 336 C34 249 28 182 31 162 C34 182 46 249 49 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M33 202 q-15 -9 -30 -24 M34 217 q21 -13 43 -34 M34 218 q-22 -13 -44 -35 M35 251 q23 -14 47 -38 M35 246 q-25 -15 -50 -40" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M71 336 C74 226 69 136 72 116 C75 136 86 226 89 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M77 263 q-16 -10 -32 -26 M73 153 q14 -8 28 -22 M75 198 q-14 -9 -29 -23 M76 214 q16 -10 33 -26 M76 235 q-21 -12 -41 -33" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M461 336 C464 238 475 159 478 139 C481 159 476 238 479 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M475 206 q-23 -14 -45 -36 M476 186 q22 -13 43 -34 M475 208 q-12 -7 -25 -20 M476 185 q21 -13 42 -34 M476 180 q-16 -10 -32 -25" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M511 336 C514 232 511 149 514 129 C517 149 526 232 529 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M516 181 q-17 -10 -33 -26 M518 249 q13 -8 26 -21 M516 178 q-22 -13 -43 -34 M518 273 q26 -16 53 -42 M517 233 q-14 -8 -27 -22" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M631 336 C634 249 642 182 645 162 C648 182 646 249 649 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M644 202 q-10 -6 -19 -16 M643 229 q11 -7 22 -18 M644 218 q-14 -9 -29 -23 M644 201 q21 -13 42 -34 M643 240 q-25 -15 -51 -40" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+            <path d="M751 336 C754 249 749 181 752 161 C755 181 766 249 769 336 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="1.6" />
+            <path d="M755 229 q-11 -7 -22 -17 M757 272 q19 -11 38 -30 M755 228 q-13 -8 -25 -20 M758 288 q28 -17 56 -45 M756 259 q-27 -16 -53 -43" stroke="#2a2016" stroke-width="5.0" stroke-linecap="round" fill="none" />
+          </g>
 
           <!-- stone pillars -->
           <path d="M112 332 V150 H164 V332 Z M356 332 V150 H408 V332 Z" fill="#2a2016" stroke="#efe6d0" stroke-width="2.4" />
