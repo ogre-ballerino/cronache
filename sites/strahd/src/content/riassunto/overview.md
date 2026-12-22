@@ -30,21 +30,21 @@ Le reliquie di Sant'Andral, rubate dalla [[Chiesa di Vallaki]] (che la tenevano 
 
 Rientrati in camera, trovano una lettera con sigillo di ceralacca: Strahd si scusa per la maleducazione e li invita a cena al castello. Detect Magic non rileva nulla: la lettera non è magica. Resta sul tavolino della stanza, non accettata.
 
-## Il quadro attuale a Vallaki
+## Vallaki prima della rivolta
 
-[[Barone Vargas]] impone la "felicità di stato" con metodi violenti: la gente sorride per le guardie, ma è stanca e terrorizzata (gente incatenata e torturata, secondo Urwin). Odia Strahd e sostiene che il dominio su queste terre spetterebbe a lui o a un suo discendente; è vanitoso e manipolabile facendo leva sulla sua importanza nobiliare.
+[[Barone Vargas]] imponeva la "felicità di stato" con metodi violenti: la gente sorrideva per le guardie, ma era stanca e terrorizzata (gente incatenata e torturata, secondo Urwin). Odiava Strahd e sosteneva che il dominio su queste terre spettasse a lui o a un suo discendente; era vanitoso e manipolabile facendo leva sulla sua importanza nobiliare.
 
 [[Izek]], capitano delle guardie (braccio demoniaco), è ossessionato da Ireena. Ireena non è figlia naturale del vecchio borgomastro: fu trovata fuori città a 16-17 anni; anche Strahd è ossessionato da lei.
 
 Dalla [[Villa del Borgomastro]] Don Matteor aveva rilevato due aure magiche: una era lo specchio che con una formula può evocare un assassino spettrale (mai trovato), l'altra si è rivelata essere lo studio segreto in soffitta del [[Figlio di Vargas (nome sconosciuto)|figlio segreto di Barone Vargas]], fonte dei bagliori viola visti dall'esterno (vedi sotto).
 
-[[I Veri Nobili di Vallaki|Una setta incappucciata]], riconducibile a una casata locale, è più setta che milizia: vestiti uguali, cappucci, nessuna armatura. [[Artemis]] li ha seguiti fino all'ingresso della loro casa senza riuscire a scoprire altro.
+[[I Veri Nobili di Vallaki|Una setta incappucciata]], riconducibile a una casata locale, era più setta che milizia: vestiti uguali, cappucci, nessuna armatura. [[Artemis]] li aveva seguiti fino all'ingresso della loro casa senza riuscire a scoprire altro.
 
-[[Rictavio]], alla locanda da un mese, dice di dirigere un circo ambulante in cerca di talenti e stranezze — [[Erieth]] lo ritiene poco credibile: lo ha seguito mentre portava cibo alla rimessa dei carri, dove è salito su un carro chiuso e ci ha gettato dentro qualcosa. La [[Torre Abbandonata]] fuori città, di nuovo abitata con un carro identico parcheggiato davanti, interessa molto Don Matteor.
+[[Rictavio]], alla locanda da un mese, diceva di dirigere un circo ambulante in cerca di talenti e stranezze — [[Erieth]] lo riteneva poco credibile: lo aveva seguito mentre portava cibo alla rimessa dei carri, dove era salito su un carro chiuso e ci aveva gettato dentro qualcosa. La [[Torre Abbandonata]] fuori città, di nuovo abitata con un carro identico parcheggiato davanti, interessava molto Don Matteor.
 
-Possibili alleati o terze parti: il clan di Urwin (mannari-corvo), i cavalieri con il simbolo del drago di [[Argynvostholt]] (segnalati da un non-morto), e [[Baba Lysaga]], che si fa chiamare "la madre di Strahd" — posizione ambigua, contraria ai druidi ma di lealtà incerta.
+Possibili alleati o terze parti, a quel punto: il clan di Urwin (mannari-corvo), i cavalieri con il simbolo del drago di [[Argynvostholt]] (segnalati da un non-morto), e [[Baba Lysaga]], che si fa chiamare "la madre di Strahd" — posizione ambigua, contraria ai druidi ma di lealtà incerta.
 
-## Fine "stagione 1"
+## L'omicidio in chiesa
 
 Il patrono di Erieth gli ordina di uccidere "il prete", senza specificare quale. Erieth esegue in [[Chiesa di Vallaki|chiesa a Vallaki]] giocando tra invisibilità e oscurità, senza essere visto: la gente scappa urlando al demonio. Lascia vicino al corpo un punteruolo rubato dalla bottega del becchino per far ricadere la colpa su di lui. Il cielo si addensa in nubi pesanti e vorticose sopra Barovia.
 
