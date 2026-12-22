@@ -15,6 +15,11 @@ export function toRoman(n: number): string {
   return out;
 }
 
+/** "VI–XV", or just "VI" when it's a single number. */
+export function romanSpan(from: number, to: number): string {
+  return from === to ? toRoman(from) : `${toRoman(from)}–${toRoman(to)}`;
+}
+
 export function longDate(d: Date): string {
   return d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
 }

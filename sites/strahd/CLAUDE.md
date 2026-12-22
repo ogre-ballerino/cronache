@@ -11,7 +11,7 @@ Companion site for a Curse of Strahd (D&D 5e) campaign, at strahd.ogreballerino.
 - `personaggi/`: `classe` (e.g. "Chierico di Lathander"); `stato` is `vivo`|`morto`|`scomparso`|`ritirato`.
 - `png/`: `stato` is `vivo`|`morto`|`scomparso`|`sconosciuto`.
 - Sessions have no `stagione`.
-- Sessions 06–15 (11 Feb–29 Apr 2026, counted from the group's chat and the Roll20 log) have no journal yet: their numbers are reserved, and the players are sending their memories of them. Write them with those numbers, never renumber again.
+- Sessions 06–15 (11 Feb–29 Apr 2026, counted from the group's chat and the Roll20 log) have no journal yet: their numbers are reserved (the home page and the diary show them as one «In ricostruzione» row, which goes as they're written), and the players are sending their memories of them. Write them with those numbers, never renumber again.
 - `fili/` is enabled, labelled "Trame": the open questions are threads there, not a section of the overview. Threads opened in the unrecorded sessions 06–15 take as `capitolo` the first recorded session that mentions them, or 16, the first after the gap.
 
 ## Site-specific notes
