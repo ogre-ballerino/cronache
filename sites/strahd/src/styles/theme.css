@@ -265,6 +265,34 @@ a {
   grid-area: basso;
 }
 
+/* The same cards in their thread, each with what became of it. */
+.carte {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+  /* Below the drop cap: beside it, the grid would shrink. */
+  clear: both;
+  padding: 0.5rem 0 2rem;
+  text-align: left;
+}
+
+.carte img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.carte strong {
+  font-family: var(--font-display);
+  font-size: 1.15em;
+  font-weight: 400;
+}
+
+.carte em {
+  color: var(--color-rubric);
+}
+
 .entry-content blockquote {
   margin: 1.5rem 2rem;
   font-style: italic;
