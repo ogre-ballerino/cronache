@@ -14,7 +14,7 @@ anteprima: /images/sessioni/sessione-05.png
 
 Gira le carte. La Torre: il suicidio. In gioventù, nell'[[Ordine dei Gufi]], prese parte a un rituale per evocare un antico uccello: i partecipanti, drogati, dovevano accecarsi con i pugnali per vedere ciò che gli occhi non vedono, e poi uccidersi. Dopo la prima lama nell'occhio ebbe un attimo di lucidità, finse di andare avanti, e fuggì.
 
-Il Diavolo: [[Rupert Merriweather|Rupert]] che la lascia, e il potere. Dovevano andarsene insieme da [[Arkham]]; lei, cartomante trentenne, era pronta a cambiare vita. Lo aspettò per ore sul pontile, e non ne seppe più nulla.
+Il Diavolo: [[Rupert Merriweather|Rupert]] che la lascia. Dovevano andarsene insieme da [[Arkham]]; lei, cartomante trentenne, era pronta a cambiare vita. Lo aspettò per ore sul pontile, e non ne seppe più nulla.
 
 L'Appeso rovesciato: le truffe del passato, ma in positivo. La Morte rovesciata: la paura di perdere. Sente la voce di [[Salem]], che le si strofina sulle mani e le dà sollievo.
 
