@@ -8,7 +8,7 @@ import { coreDir } from 'virtual:cronache/paths';
 import { cardSvg } from '../lib/card.mjs';
 import { enabledCollections } from '../lib/collections.mjs';
 import { CARD_COLLECTIONS } from '../lib/og';
-import { isAlive } from '../lib/status.mjs';
+import { isAlive, isUnknown } from '../lib/status.mjs';
 
 // sharp is the core's dependency, not the site's: the prerendered chunk can't import it by name.
 const sharp: typeof import('sharp') = createRequire(path.join(coreDir, 'package.json'))('sharp');
@@ -20,7 +20,7 @@ type Entry = { titolo: string; estratto?: string; ruolo?: string; stato?: string
 function kind(data: Entry) {
   if (data.fonte !== undefined) return data.fonte;
   if (data.tipo !== undefined) return [data.tipo, data.regione, data.stato === 'chiuso' && data.stato].filter(Boolean).join(' · ');
-  const stato = data.stato && !isAlive(data.stato) && data.stato !== 'sconosciuto' && data.stato;
+  const stato = data.stato && !isAlive(data.stato) && !isUnknown(data.stato) && data.stato;
   return [stato, data.ruolo].filter(Boolean).join(' · ');
 }
 
