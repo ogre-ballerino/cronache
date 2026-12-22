@@ -10,7 +10,7 @@ legami:
   - chi: Ordine dei Gufi
     come: ne fuggì durante un rituale suicida
   - chi: Kurt Weber
-    come: le ha sostituito il dito; reclama Salem
+    come: le ha sostituito il dito; dice che Salem è un po' suo
   - chi: Albin Grau
     come: lo ammira; ha il suo numero di telefono
 estratto: Cartomante con un passato nell'Ordine dei Gufi, qualche truffa alle spalle e un gatto, Salem, che la segue anche nei sogni. Esce dalle Terre del Sogno invecchiata di diciassette anni, e a Berlino si innamora del cinema.
