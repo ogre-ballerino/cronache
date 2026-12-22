@@ -19,7 +19,7 @@ Il gruppo affronta [[Qal'Lith]]. [[Agatha Fletcher|Agatha]] invoca il potere del
 
 ## Il ritorno
 
-Dalle Terre del Sogno si esce come si è entrati, grazie al Cristallizzatore: un oggetto, o una creatura, a testa. [[Rita Peacock|Rita]], la sua pistola e la catenina di Alistair non tornano: ormai fanno parte dei sogni.
+Dalle [[Terre del Sogno]] si esce come si è entrati, grazie al Cristallizzatore: un oggetto, o una creatura, a testa. [[Rita Peacock|Rita]], la sua pistola e la catenina di Alistair non tornano: ormai fanno parte dei sogni.
 
 Hans racconta quello che accadde nel 1865, in Egitto. Alistair decide di restare. Salem salta nel portale portandosi dietro Agatha.
 

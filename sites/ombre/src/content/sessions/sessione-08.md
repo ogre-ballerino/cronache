@@ -30,7 +30,7 @@ promemoria:
 
 [[HP Lawrence|HP]] apre il suo taccuino. La nota che ha scritto nel sogno, sulle ultime pagine e a rovescio, è ancora lì: è successo tutto davvero. Dell'incubo gli restano i suoni e le sensazioni più che le immagini, le ossa del volto di Antoine che scricchiolano sotto i suoi stivali. Regge.
 
-[[Agatha Fletcher|Agatha]] trova accanto a sé [[Salem]], che sembra il gatto di sempre. Con la schiena che le ricorda i diciassette anni in più, riprende il bastone e apre le tende: sono passate le dieci e mezza, fa caldo, e Berlino è viva di automobili, sirene e grida.
+[[Agatha Fletcher|Agatha]] trova accanto a sé [[Salem]], che sembra il gatto di sempre. Con la schiena che le ricorda i diciassette anni in più, riprende il bastone e apre le tende: sono passate le dieci e mezza, fa caldo, e [[Berlino]] è viva di automobili, sirene e grida.
 
 ## Chung
 
@@ -94,7 +94,7 @@ Giovedì mattina, mentre Jade saluta il gruppo, Hans rientra con gli abiti della
 
 Hans telefona al museo e chiede del direttore, presentandosi come il professor Traeumer, esperto di geroglifici e papiri. Il direttore, [[Heinrich Müller]], riconosce la sua voce: si sono conosciuti la notte prima, all'Eldorado. Si vedono nel primo pomeriggio, e Müller, contrario anche lui al trasferimento, si lascia sfuggire qualcosa: a volerlo, e a pagarlo per intero, è stato il [[Barone Grünau|barone Grünau]], che non ha badato a spese tra assicurazioni e trasporto. Le casse partono lunedì, sulla Mauretania.
 
-Agatha si fa dare dal concierge una rivista di cinema, e con HP passa il giovedì e il venerdì tra i teatri e i cinematografi dell'avanguardia espressionista, e all'Haus Vaterland, una cupola dove con un marco si entra in tutte le cucine del mondo. HP telefona all'ipnotizzatore Valdémar, che sul giornale annuncia sedute medianiche, e ottiene un appuntamento per sabato pomeriggio.
+Agatha si fa dare dal concierge una rivista di cinema, e con HP passa il giovedì e il venerdì tra i teatri e i cinematografi dell'avanguardia espressionista, e all'Haus Vaterland, una cupola dove con un marco si entra in tutte le cucine del mondo. HP telefona all'ipnotizzatore [[Victor Valdémar|Valdémar]], che sul giornale annuncia sedute medianiche, e ottiene un appuntamento per sabato pomeriggio.
 
 ## La Weiße Maus
 
@@ -114,7 +114,7 @@ Hans si chiede chi sia Astarte, e gli torna in mente: una dea babilonese della l
 
 ## Le danze
 
-Il direttore del cabaret presenta Anita Berber e suo marito, il ballerino Henri Châtin-Hofmann. Il primo numero è *Morphium*: seduta in una vecchia poltrona, in un abito nero dal colletto alto, Anita guarda il pubblico negli occhi e si inietta una siringa di liquido biancastro, poi danza a scatti, tra estasi e dolore, fino a crollare. Un commesso ubriaco la insulta; lei esce dal sipario e gli scaglia un bicchiere in fronte. Il pubblico ride.
+Il direttore del cabaret presenta Anita Berber e suo marito, il ballerino [[Henri Châtin-Hofmann]]. Il primo numero è *Morphium*: seduta in una vecchia poltrona, in un abito nero dal colletto alto, Anita guarda il pubblico negli occhi e si inietta una siringa di liquido biancastro, poi danza a scatti, tra estasi e dolore, fino a crollare. Un commesso ubriaco la insulta; lei esce dal sipario e gli scaglia un bicchiere in fronte. Il pubblico ride.
 
 L'uomo con il garofano si presenta: è [[Albin Grau]], l'uomo dietro *Nosferatu*. Agatha, che il film l'ha visto due giorni prima, è in estasi. Grau ammette che al botteghino è andato male, che ha scritto un seguito che nessuno girerà, e che in tutti i suoi film c'è un elemento esoterico. Agatha si fa fare un autografo e gli legge i tarocchi: per lui esce la Stella, rinascita e speranza; la seconda carta, per Hans, è la Morte. Grau le bacia la mano, e la zampa a Salem, e le offre un liquore con scaglie d'oro. HP li fotografa, con un flash che illumina il locale a giorno.
 
