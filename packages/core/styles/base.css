@@ -356,6 +356,23 @@ main {
   hyphens: auto;
 }
 
+.latest-session-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.75rem;
+}
+
+.latest-session-recap {
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.latest-session-recap + .latest-session-recap {
+  text-indent: 1.5em;
+}
+
 .read-more {
   margin: 1.1rem 0 0;
   font-style: italic;
@@ -586,7 +603,8 @@ main {
 /* Justified 20px type in a phone-width column opens wide gaps between words. */
 @media (max-width: 600px) {
   .entry-content,
-  .latest-session .drop-cap {
+  .latest-session .drop-cap,
+  .latest-session-recap {
     text-align: left;
   }
 }

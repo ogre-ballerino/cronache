@@ -87,7 +87,7 @@ Only if the site has an `og/` folder (e.g. `sites/strahd/og/`); otherwise skip t
 
 ## 7. Discord reminders
 
-Only for sites with `discord` in `campaign.config.mjs`; otherwise skip this step. The bot posts two texts from the latest session before the next one: the letter the day before (only if the config has `discord.letter`), the recap three hours before (strahd's home page also shows it, in place of the `estratto`). Write them in the session's frontmatter:
+Only for sites with `discord` in `campaign.config.mjs`; otherwise skip this step. The bot posts two texts from the latest session before the next one: the letter the day before (only if the config has `discord.letter`), the recap three hours before (strahd's and ombre's home pages also show it, in place of the `estratto`). Write them in the session's frontmatter:
 
 ```yaml
 promemoria:

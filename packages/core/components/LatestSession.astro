@@ -1,0 +1,27 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { entryUrl } from '../lib/collections.mjs';
+import { longDate, toRoman } from '../lib/format';
+import { imageSize, sessionArt } from '../lib/portraits';
+
+interface Props {
+  session: CollectionEntry<'sessions'>;
+  kicker: string;
+}
+const { session, kicker } = Astro.props;
+const { titolo, numero, data, estratto, promemoria } = session.data;
+const url = entryUrl('sessions', session.id);
+const art = sessionArt(session.id);
+const artSize = art ? imageSize(art) : undefined;
+const recap = (promemoria?.recap ?? estratto ?? '').trim().split(/\n{2,}/).filter(Boolean);
+---
+<section class="latest-session">
+  <p class="kicker kicker-split">
+    <span>{kicker} · {toRoman(numero)}</span>
+    <span>{longDate(data)}</span>
+  </p>
+  <h2><a href={url}>{titolo}</a></h2>
+  {art && <img class="latest-session-art" src={art} alt="" width={artSize?.width} height={artSize?.height} />}
+  {recap.map((paragraph, i) => <p class:list={['latest-session-recap', { 'drop-cap': i === 0 }]}>{paragraph}</p>)}
+  <p class="read-more"><a href={url}>Continua a leggere</a></p>
+</section>

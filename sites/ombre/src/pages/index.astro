@@ -1,17 +1,16 @@
 ---
 import BaseLayout from '@cronache/core/layouts/BaseLayout.astro';
 import { entryUrl } from '@cronache/core/lib/collections.mjs';
+import LatestSession from '@cronache/core/components/LatestSession.astro';
 import NextSession from '@cronache/core/components/NextSession.astro';
 import SessionIndex from '@cronache/core/components/SessionIndex.astro';
 import { getCollection } from 'astro:content';
 import config from 'virtual:cronache/config';
-import { toRoman, longDate } from '@cronache/core/lib/format';
 import { fullPortrait } from '@cronache/core/lib/portraits';
 import { isAlive, isLost } from '@cronache/core/lib/status.mjs';
 import Sigil from '../components/Sigil.astro';
 
 const sessions = (await getCollection('sessions')).sort((a, b) => b.data.numero - a.data.numero);
-const latest = sessions[0];
 
 const characters = (await getCollection('personaggi')).sort((a, b) =>
   a.data.titolo.localeCompare(b.data.titolo)
@@ -32,17 +31,7 @@ const castRows = [
 
   <NextSession />
 
-  {latest && (
-    <section class="latest-session">
-      <p class="kicker kicker-split">
-        <span>Ultimo capitolo · {toRoman(latest.data.numero)}</span>
-        <span>{longDate(latest.data.data)}</span>
-      </p>
-      <h2><a href={entryUrl('sessions', latest.id)}>{latest.data.titolo}</a></h2>
-      {latest.data.estratto && <p class="drop-cap">{latest.data.estratto}</p>}
-      <p class="read-more"><a href={entryUrl('sessions', latest.id)}>Continua a leggere</a></p>
-    </section>
-  )}
+  {sessions[0] && <LatestSession session={sessions[0]} kicker="Ultimo capitolo" />}
 
   {party.length > 0 && (
     <section>
