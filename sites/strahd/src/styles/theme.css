@@ -107,6 +107,29 @@ a {
   line-height: 1.08;
 }
 
+.latest-session-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.75rem;
+}
+
+.latest-session-recap {
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.latest-session-recap + .latest-session-recap {
+  text-indent: 1.5em;
+}
+
+@media (max-width: 600px) {
+  .latest-session-recap {
+    text-align: left;
+  }
+}
+
 .cast-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

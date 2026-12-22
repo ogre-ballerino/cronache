@@ -5,10 +5,13 @@ import NextSession from '@cronache/core/components/NextSession.astro';
 import SessionIndex from '@cronache/core/components/SessionIndex.astro';
 import { getCollection } from 'astro:content';
 import { toRoman, longDate } from '@cronache/core/lib/format';
-import { fullPortrait } from '@cronache/core/lib/portraits';
+import { fullPortrait, imageSize, sessionArt } from '@cronache/core/lib/portraits';
 
 const sessions = (await getCollection('sessions')).sort((a, b) => b.data.numero - a.data.numero);
 const latest = sessions[0];
+const art = latest && sessionArt(latest.id);
+const artSize = art ? imageSize(art) : undefined;
+const recap = (latest?.data.promemoria?.recap ?? latest?.data.estratto ?? '').trim().split(/\n{2,}/).filter(Boolean);
 
 const characters = (await getCollection('personaggi')).sort((a, b) =>
   a.data.titolo.localeCompare(b.data.titolo)
@@ -30,7 +33,8 @@ const party = characters.filter((p) => fullPortrait(p.id));
         <span>{longDate(latest.data.data)}</span>
       </p>
       <h2><a href={entryUrl('sessions', latest.id)}>{latest.data.titolo}</a></h2>
-      {latest.data.estratto && <p class="drop-cap">{latest.data.estratto}</p>}
+      {art && <img class="latest-session-art" src={art} alt="" width={artSize?.width} height={artSize?.height} />}
+      {recap.map((paragraph, i) => <p class:list={['latest-session-recap', { 'drop-cap': i === 0 }]}>{paragraph}</p>)}
       <p class="read-more"><a href={entryUrl('sessions', latest.id)}>Continua a leggere</a> &rarr;</p>
     </section>
   )}
