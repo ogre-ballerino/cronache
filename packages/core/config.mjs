@@ -67,6 +67,9 @@ const defaults = {
     loot: 'Bottino',
     lootTaken: 'Bottino raccolto',
     dice: 'I dadi della serata',
+    campaignDice: 'I dadi della campagna',
+    /** In place of the sessions whose numbers are skipped, in the indexes. */
+    missingSessions: 'In ricostruzione',
     ties: 'Legami',
     nextSession: 'Prossima sessione',
     followCalendar: 'Segui il calendario',

@@ -198,3 +198,14 @@ function smooth(pts: P[]) {
     luoghi in <a href="/luoghi/">Luoghi</a>.
   </p>
 </BaseLayout>
+
+<script>
+  // Narrow screens scroll the map: open it on the party, not on its western edge.
+  const wrap = document.querySelector('.map-wrap');
+  const here = wrap?.querySelector('.map-here');
+  if (wrap && here) {
+    const pin = here.getBoundingClientRect();
+    const frame = wrap.getBoundingClientRect();
+    wrap.scrollLeft += pin.left + pin.width / 2 - (frame.left + frame.width / 2);
+  }
+</script>

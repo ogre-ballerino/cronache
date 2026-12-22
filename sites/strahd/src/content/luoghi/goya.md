@@ -2,7 +2,7 @@
 titolo: Goya
 tipo: città
 regione: Morgren
-estratto: Città natale del gruppo, capitale del regno omonimo, a nord del continente di Morgren tra la costa e la catena dei Monti Goyaman.
+estratto: Città da cui parte la campagna, capitale del regno omonimo, a nord del continente di Morgren tra la costa e la catena dei Monti Goyaman.
 anteprima: /images/luoghi/goya.png
 ---
 

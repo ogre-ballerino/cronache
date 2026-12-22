@@ -2,7 +2,8 @@
 import { entryUrl } from '../lib/collections.mjs';
 import type { CollectionEntry } from 'astro:content';
 import config from 'virtual:cronache/config';
-import { toRoman, seasonTitle } from '../lib/format';
+import { romanSpan, toRoman, seasonTitle } from '../lib/format';
+import { withGaps } from '../lib/gaps';
 import { groupBySeason } from '../lib/seasons';
 
 interface Props {
@@ -14,16 +15,23 @@ const seasons = groupBySeason(Astro.props.sessions);
   <>
     {stagione && <h3 class="season-heading">{seasonTitle(stagione, config)}</h3>}
     <ol class="session-index">
-      {sessions.map((s) => (
-        <li>
-          <span class="session-index-number">{toRoman(s.data.numero)}</span>
-          <a href={entryUrl('sessions', s.id)}>{s.data.titolo}</a>
-          <span class="session-index-leader" aria-hidden="true"></span>
-          <span class="session-index-date">
-            {s.data.data.toLocaleDateString('it-IT', { day: 'numeric', month: 'short' })}
-          </span>
-        </li>
-      ))}
+      {withGaps(sessions).map((row) =>
+        'gap' in row ? (
+          <li class="session-index-gap">
+            <span class="session-index-number">{romanSpan(...row.gap)}</span>
+            <span>{config.labels.missingSessions}</span>
+          </li>
+        ) : (
+          <li>
+            <span class="session-index-number">{toRoman(row.session.data.numero)}</span>
+            <a href={entryUrl('sessions', row.session.id)}>{row.session.data.titolo}</a>
+            <span class="session-index-leader" aria-hidden="true"></span>
+            <span class="session-index-date">
+              {row.session.data.data.toLocaleDateString('it-IT', { day: 'numeric', month: 'short' })}
+            </span>
+          </li>
+        )
+      )}
     </ol>
   </>
 ))}

@@ -3,7 +3,8 @@ import { entryUrl } from '../../lib/collections.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import config from 'virtual:cronache/config';
-import { toRoman, longDate, seasonTitle } from '../../lib/format';
+import { romanSpan, toRoman, longDate, seasonTitle } from '../../lib/format';
+import { withGaps } from '../../lib/gaps';
 import { groupBySeason } from '../../lib/seasons';
 
 const seasons = groupBySeason(await getCollection('sessions'));
@@ -16,16 +17,28 @@ const { title, heading, lede, description } = config.sections.diario;
   {seasons.map(({ stagione, sessions }) => {
     const timeline = (
       <ol class="timeline">
-        {sessions.map((s) => (
-          <li class="timeline-item">
-            <span class="timeline-marker" aria-hidden="true"></span>
-            <div class="timeline-body">
-              <span class="timeline-meta">{config.labels.session} {toRoman(s.data.numero)} · {longDate(s.data.data)}</span>
-              <a class="timeline-title" href={entryUrl('sessions', s.id)}>{s.data.titolo}</a>
-              {s.data.estratto && <p class="timeline-excerpt">{s.data.estratto}</p>}
-            </div>
-          </li>
-        ))}
+        {withGaps(sessions).map((row) => {
+          if ('gap' in row) {
+            return (
+              <li class="timeline-item timeline-gap">
+                <span class="timeline-marker" aria-hidden="true"></span>
+                <span class="timeline-meta">{config.labels.session} {romanSpan(...row.gap)}</span>
+                <p class="timeline-excerpt">{config.labels.missingSessions}</p>
+              </li>
+            );
+          }
+          const s = row.session;
+          return (
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <div class="timeline-body">
+                <span class="timeline-meta">{config.labels.session} {toRoman(s.data.numero)} · {longDate(s.data.data)}</span>
+                <a class="timeline-title" href={entryUrl('sessions', s.id)}>{s.data.titolo}</a>
+                {s.data.estratto && <p class="timeline-excerpt">{s.data.estratto}</p>}
+              </div>
+            </li>
+          );
+        })}
       </ol>
     );
     return stagione ? (

@@ -8,7 +8,7 @@ legami:
     come: ne è affascinato, crede alle sue carte
   - chi: Don Matteor
     come: lo ha avvertito sui due drow
-estratto: Mago e collezionista di profezie, figlio di un erudito occidentale e di una mistica d'oriente, entrato da solo nelle nebbie di Barovia inseguendo una profezia.
+estratto: Mago e collezionista di profezie, figlio di un erudito occidentale e di una mistica d'oriente, arrivato da solo a Goya inseguendo una profezia.
 immagine: /images/personaggi/tariq.webp
 classe: Mago
 ---
@@ -23,7 +23,7 @@ Porta due nomi. Cornelius è l'identità pubblica e accademica, quella con cui f
 
 Per decenni ha attraversato continenti raccogliendo i metodi divinatori di culture diverse: carte, astrologia, ossa, rune, foglie di tè. Le carte sono il suo strumento principale, l'astrolabio quello per leggere le stelle. Annota le visioni nei suoi diari in versi criptici. Alcune profezie si sono avverate, altre lo perseguitano ancora; forse una di queste riguardava una perdita che non è riuscito a impedire.
 
-È venuto a ovest inseguendo una profezia trovata in un testo antico, convinto che fosse solo materia di studio, ed è entrato da solo nelle nebbie. A Barovia ha scoperto un'ironia crudele: chi porta il nome di una stella è intrappolato in una terra dove le stelle non si vedono mai. Le visioni, qui, arrivano più forti, più letterali e più oscure, e per la prima volta in vita sua non può sottrarsi a ciò che vede.
+È venuto a ovest inseguendo una profezia trovata in un testo antico, convinto che fosse solo materia di studio. A [[Goya]] è arrivato da solo; nelle nebbie è entrato con gli altri. A Barovia ha scoperto un'ironia crudele: chi porta il nome di una stella è intrappolato in una terra dove le stelle non si vedono mai. Le visioni, qui, arrivano più forti, più letterali e più oscure, e per la prima volta in vita sua non può sottrarsi a ciò che vede.
 
 ## A Barovia
 

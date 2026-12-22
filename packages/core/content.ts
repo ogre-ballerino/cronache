@@ -66,7 +66,7 @@ const dice = z
   })
   .strict();
 
-// Posted on Discord by the bot (bots/discord) before the next session: plain text, no wikilinks.
+// Posted on Discord by the bot (bots/discord) before the next session, and a site's home page may show the recap too: plain text, no wikilinks.
 const reminders = z
   .object({ lettera: z.string().transform(curlyQuotes).optional(), recap: z.string().transform(curlyQuotes).optional() })
   .strict();
