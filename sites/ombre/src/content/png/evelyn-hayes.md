@@ -1,7 +1,7 @@
 ---
 titolo: Evelyn Hayes
 ruolo: Archeologa, capo della spedizione del 1865
-stato: sconosciuto
+stato: sconosciuta
 legami:
   - chi: Randolph Allen
     come: finanziò la sua spedizione

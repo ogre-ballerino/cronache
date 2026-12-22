@@ -1,7 +1,7 @@
 ---
 titolo: Har-akhti
 ruolo: La signora dei riti, avatar di Nyarlathotep
-stato: sconosciuto
+stato: sconosciuta
 legami:
   - chi: Nyarlathotep
     come: il suo volto femminile
